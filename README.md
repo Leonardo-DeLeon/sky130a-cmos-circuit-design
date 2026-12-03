@@ -6,12 +6,14 @@ El objetivo es practicar diseño jerárquico, dimensionamiento y polarización, 
 
 ## Flujo de diseño y verificación
 
-1. Captura esquemática y testbench en **Xschem**.
-2. Simulación pre-layout en **Ngspice** con análisis DC, AC o transitorio según la actividad.
-3. Layout y verificación **DRC** en **Magic** con las reglas SKY130A.
-4. Extracción de dispositivos para LVS y de parásitos para simulación. **C** indica extracción capacitiva y **RC** incluye resistencia distribuida.
-5. Simulación post-layout y comparación con pre-layout bajo las condiciones documentadas.
-6. Verificación **LVS** con **Netgen** e inspección de la jerarquía y las capas del **GDSII** con **KLayout**.
+1. Captura del esquemático, definición de puertos y preparación del banco de pruebas en **Xschem**.
+2. Simulación pre-layout en **Ngspice** con análisis DC y transitorio, y AC cuando corresponde.
+3. Diseño físico del layout en **Magic** con el PDK SKY130A.
+4. Verificación de reglas de diseño (**DRC**) en **Magic**.
+5. Extracción del netlist de dispositivos para LVS y de los parásitos para simulación. **C** indica extracción capacitiva y **RC** incluye resistencia distribuida.
+6. Simulación post-layout y comparación con pre-layout bajo las condiciones documentadas.
+7. Verificación **LVS** con **Netgen** para comparar la conectividad del layout y el esquemático.
+8. Inspección física del layout, la jerarquía y las capas del **GDSII** con **KLayout**.
 
 Las fichas enlazan las revisiones, datos guardados y variantes didácticas. La [matriz de reproducibilidad](04_Documentacion/MATRIZ_REPRODUCIBILIDAD.csv) documenta el alcance de cada corrida trasladada y el origen de las verificaciones físicas.
 
@@ -73,6 +75,21 @@ Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de l
 
 ![Captura del esquemático del espejo de corriente NMOS](01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/resultados/espejo_corriente.png)
 
+## Descarga desde GitHub
+
+Inicia sesión en GitHub con una cuenta que tenga acceso al repositorio privado.
+
+- Para trabajar con el historial, clona la rama `main`.
+
+  ~~~bash
+  git clone --branch main https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design.git
+  cd sky130a-cmos-circuit-design
+  ~~~
+
+- Para obtener una copia de `v1.0.0` cuando esté publicada, abre su página en **Releases** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
+
+En ambos casos, verifica los archivos desde la raíz con el comando `sha256sum` de la sección siguiente. El manifiesto corresponde a los archivos extraídos de la copia navegable R2. [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
+
 ## Instalación y visor
 
 Trabaja en Linux o WSL2 desde el sistema de archivos de Linux. Instala Python 3.8 o posterior, Xschem, Ngspice, Magic, Netgen y el PDK SKY130A por separado. Para abrir vistas gráficas necesitas una sesión gráfica compatible. KLayout se puede usar como aplicación nativa o configurar mediante `KLAYOUT_EXE`. La [guía de instalación](04_Documentacion/GUIA_INSTALACION_SKY130A.md) detalla versiones y dependencias opcionales de análisis.
@@ -91,12 +108,6 @@ En el visor elige una familia y una actividad. La revisión definitiva ofrece es
 ### Testbenches interactivos
 
 En la actividad elige **2**, selecciona el banco y escribe `REPRODUCIR`. En Xschem pulsa **Netlist** y **Simulate**. Los paneles están debajo del esquemático. Usa **Ctrl+clic** sobre la flecha de **LOAD WAVES** para recargar las ondas si hace falta. El visor guarda las corridas en `02_Simulaciones/Corridas/` o en el destino configurado con `SKY130_RUNS`. R2 verificó la actualización con Xschem 3.4.8RC y Ngspice 47. [Detalles de ejecución](04_Documentacion/GUIA_USO_PORTABLE.md#simulación-interactiva-en-xschem)
-
-## Versión navegable y descarga académica
-
-El repositorio conserva las fichas, los diseños y las evidencias técnicas, incluidos los RAW y las tablas de simulación de gran tamaño. Su manifiesto corresponde a esta copia. La entrega académica completa conserva las huellas originales y se extrae en su propia carpeta `SKY130A_PORTABLE`.
-
-La futura Release `v1.0.0` tiene previstos `PROYECTO_SKY130A_ENTREGA_FINAL_R2.zip` y `PROYECTO_SKY130A_ENTREGA_FINAL_R2.zip.sha256`, sujetos a la revisión de distribución del paquete. Cuando estén disponibles en **Releases**, descarga ambos en la misma carpeta y ejecuta `sha256sum -c PROYECTO_SKY130A_ENTREGA_FINAL_R2.zip.sha256` antes de extraer. [Notas de Release](09_Publicacion/NOTAS_RELEASE.md) · [Plan de publicación](09_Publicacion/PLAN_PUBLICACION.md)
 
 ## Alcance técnico y derechos
 
