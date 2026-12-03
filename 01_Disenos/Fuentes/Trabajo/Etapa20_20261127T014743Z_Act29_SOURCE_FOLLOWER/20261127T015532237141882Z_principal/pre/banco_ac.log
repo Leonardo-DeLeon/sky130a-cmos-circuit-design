@@ -1,0 +1,184 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.xm2.msky130_fd m.xdut.xm1.msky130_fd
+      model xdut.xm2:sky130_fd_pr xdut.xm1:sky130_fd_pr
+          l                 1e-06                 5e-07
+          w                 4e-06                 8e-06
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad              1.16e-12              2.32e-12
+         as              1.16e-12              2.32e-12
+         pd              8.58e-06             1.658e-05
+         ps              8.58e-06             1.658e-05
+        nrd                0.0725               0.03625
+        nrs                0.0725               0.03625
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs           3.62073e-05           4.38038e-05
+         gm           0.000157813           0.000257653
+        gds           1.41434e-06           1.83544e-06
+      vdsat              0.153428             0.0867309
+        vth               0.59425              0.735636
+         id           1.43972e-05           1.43972e-05
+        ibd           -5.7526e-13          -1.80797e-12
+        ibs          -1.17192e-18          -5.79126e-13
+        gbd                 1e-12                 1e-12
+        gbs           1.12275e-12                 1e-12
+       isub            3.5765e-20           2.48932e-11
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs          -1.04379e-06             -0.571157
+        vgs              0.749999              0.778843
+        vds              0.571154               1.22884
+        cgg           2.15932e-14           1.91122e-14
+        cgs          -1.93957e-14          -1.72397e-14
+        cgd           -3.5581e-17           1.91472e-17
+        cbg          -3.75931e-15          -3.63189e-15
+        cbd          -2.05422e-17            7.2934e-19
+        cbs          -3.05125e-15          -1.13524e-15
+        cdg          -7.15962e-15          -6.19436e-15
+        cdd           4.41436e-17          -7.17809e-18
+        cds           8.99117e-15           7.35192e-15
+        csg          -1.06743e-14          -9.28597e-15
+        csd           1.19797e-17          -1.26984e-17
+        css           1.34558e-14            1.1023e-14
+        cgb          -2.16196e-15          -1.89164e-15
+        cdb          -1.87569e-15          -1.15039e-15
+        csb          -2.79345e-15          -1.72437e-15
+        cbb            6.8311e-15           4.76639e-15
+      capbd           2.02625e-15           2.92812e-15
+      capbs           2.67159e-15           4.03121e-15
+         qg           1.83012e-14           1.80552e-14
+         qb          -1.25042e-14          -1.43423e-14
+         qd          -2.32366e-15          -1.48563e-15
+         qs          -3.47339e-15          -2.22733e-15
+       qinv                     0                     0
+       qdef                     0                     0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff              0.152815             0.0559029
+     vdseff              0.149871             0.0859786
+       cgso           9.85254e-16           1.97051e-15
+       cgdo           9.85254e-16           1.97051e-15
+       cgbo           9.80242e-20           4.80242e-20
+       weff           3.95628e-06           7.95628e-06
+       leff           9.76136e-07           4.76136e-07
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v              0.571157
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                 vbias                   vin                  vvdd
+         dc                  0.75                  1.35                   1.8
+      acmag                     0                     1                     0
+      pulse                     -                     -                     -
+        sin                     -                  1.35                     -
+                                                  0.001                      
+                                                  1e+06                      
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i                     0                     0          -1.43972e-05
+          p                     0                     0          -2.59149e-05
+
+binary raw file "op.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_10f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "ac_50f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_100f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "rout.raw"
+ngspice-47 done

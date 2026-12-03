@@ -1,0 +1,271 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.19728e-06 Reference value :  4.64828e-06 Reference value :  6.95928e-06
+No. of Data Rows : 8008
+binary raw file "tran_1mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  3.02928e-06 Reference value :  5.64828e-06
+No. of Data Rows : 8008
+binary raw file "tran_10mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.77177e-06 Reference value :  5.60977e-06
+No. of Data Rows : 8009
+binary raw file "tran_50mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.63334e-06 Reference value :  4.94634e-06 Reference value :  7.49834e-06
+No. of Data Rows : 8009
+binary raw file "tran_100mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  6.61707e-07 Reference value :  3.00671e-06 Reference value :  5.41071e-06 Reference value :  7.99571e-06
+No. of Data Rows : 8010
+binary raw file "tran_200mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  1.19848e-06 Reference value :  3.15448e-06 Reference value :  5.30248e-06 Reference value :  7.66648e-06
+No. of Data Rows : 8010
+binary raw file "tran_280mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.24438e-06 Reference value :  4.69138e-06 Reference value :  7.27538e-06
+No. of Data Rows : 8010
+binary raw file "tran_320mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  1.55220e-07 Reference value :  2.75922e-06 Reference value :  4.98922e-06 Reference value :  7.31322e-06
+No. of Data Rows : 8010
+binary raw file "tran_360mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  9.50511e-08 Reference value :  1.99805e-06 Reference value :  4.13305e-06 Reference value :  5.95305e-06
+No. of Data Rows : 8010
+binary raw file "tran_400mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.66789e-06 Reference value :  4.05989e-06 Reference value :  6.40389e-06
+No. of Data Rows : 8011
+binary raw file "tran_450mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                        1.2
+vout                                  0.444789
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.41977e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.11959e-06 Reference value :  4.55959e-06 Reference value :  6.72559e-06
+No. of Data Rows : 8011
+binary raw file "tran_sobrecarga.raw"
+ngspice-47 done

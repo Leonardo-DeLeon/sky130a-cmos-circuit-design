@@ -1,0 +1,28 @@
+Actividad 31 dc
+.include "../fisico/CURRENT_SOURCE_RC_sim.spice"
+xDUT VBIAS VOUT VDD 0 CURRENT_SOURCE
+VDD VDD 0 1.8 AC 0
+VBIAS VBIAS 0 0.444 AC 0
+CLOAD VOUT 0 10f
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options klu reltol=1e-7 abstol=1e-15 vntol=1e-9
+VCLAMP VOUT 0 .9
+
+
+
+.save v(vout) v(vbias) v(vdd) i(vclamp) i(vdd) @m.xdut.x0.msky130_fd_pr__pfet_01v8[gm] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vth] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.x0.msky130_fd_pr__pfet_01v8[id]
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+op
+wrdata dc_444mV_op.tsv v(vout) v(vbias) v(vdd) i(vclamp) i(vdd) @m.xdut.x0.msky130_fd_pr__pfet_01v8[gm] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vth] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.x0.msky130_fd_pr__pfet_01v8[id]
+dc VCLAMP 0 1.8 .001
+wrdata dc_444mV.tsv v(vout) v(vbias) v(vdd) i(vclamp) i(vdd) @m.xdut.x0.msky130_fd_pr__pfet_01v8[gm] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vth] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.x0.msky130_fd_pr__pfet_01v8[id]
+set filetype=binary
+write dc_444mV.raw
+quit
+.endc
+.end

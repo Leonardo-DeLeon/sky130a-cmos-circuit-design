@@ -1,0 +1,153 @@
+{
+  "puertos": [
+    "VDD",
+    "GND",
+    "OUT"
+  ],
+  "mos": 16,
+  "pares": [
+    {
+      "d": "N1",
+      "g": "N5",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N2",
+      "g": "N1",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N3",
+      "g": "N2",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N4",
+      "g": "N3",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N5",
+      "g": "N4",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "OUT",
+      "g": "N5",
+      "s": "GND",
+      "b": "GND",
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cantidad": 3
+    },
+    {
+      "d": "N1",
+      "g": "N5",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N2",
+      "g": "N1",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N3",
+      "g": "N2",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N4",
+      "g": "N3",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "N5",
+      "g": "N4",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 1
+    },
+    {
+      "d": "OUT",
+      "g": "N5",
+      "s": "VDD",
+      "b": "VDD",
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cantidad": 3
+    }
+  ],
+  "nodos_por_red": {
+    "VDD": 39,
+    "GND": 39,
+    "OUT": 12,
+    "N1": 7,
+    "N2": 7,
+    "N3": 7,
+    "N4": 7,
+    "N5": 16
+  },
+  "resistores": 145,
+  "capacitores": 101,
+  "suma_resistencias_por_red_ohm": {
+    "OUT": 2866.3609559999995,
+    "VDD": 16378.793980000002,
+    "GND": 32594.578028999986,
+    "N4": 1654.4622167000002,
+    "N3": 1654.4622167000002,
+    "N2": 1654.4622167000002,
+    "N1": 1654.4622167000002,
+    "N5": 3744.4494666999994
+  },
+  "maxima_resistencia_segmento_ohm": 2618.84,
+  "capacitancia_agrupada_fF": {
+    "GND\u2013GND": 0.09894,
+    "GND\u2013N1": 0.98878,
+    "GND\u2013N2": 0.96726,
+    "GND\u2013N3": 0.9694,
+    "GND\u2013N4": 0.9783200000000002,
+    "GND\u2013N5": 3.33465,
+    "GND\u2013OUT": 0.87846,
+    "GND\u2013VDD": 4.389689999999999,
+    "N1\u2013N2": 0.11777,
+    "N1\u2013N5": 0.13962,
+    "N1\u2013VDD": 0.13802,
+    "N2\u2013N3": 0.11777,
+    "N2\u2013N5": 0.05295,
+    "N2\u2013VDD": 0.14128,
+    "N3\u2013N4": 0.11777,
+    "N3\u2013N5": 0.05295,
+    "N3\u2013VDD": 0.14128,
+    "N4\u2013N5": 0.1816,
+    "N4\u2013VDD": 0.14128,
+    "N5\u2013OUT": 0.10842,
+    "N5\u2013VDD": 0.34611,
+    "OUT\u2013VDD": 0.27579
+  }
+}

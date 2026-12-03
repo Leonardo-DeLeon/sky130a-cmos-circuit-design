@@ -1,0 +1,27 @@
+* NGSPICE file created from INV.ext - technology: sky130A
+
+.subckt INV input out VDD GND
+X0 out.t0 input.t1 VDD.t1 VDD.t0 sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out.t1 input.t0 GND.t1 GND.t0 sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+R0 out out.t0 694.424
+R1 out out.t1 255.793
+R2 input input.t0 386.846
+R3 input.t0 input.t1 302.053
+R4 VDD VDD.t0 1009.67
+R5 VDD VDD.t1 680.871
+R6 GND.n0 GND.t0 3757.79
+R7 GND.n0 GND.t1 226.429
+R8 GND GND.n0 12.424
+C0 VDD input 0.03575f
+C1 out input 0.01428f
+C2 out VDD 0.02072f
+C3 out GND 0.11318f
+C4 input GND 0.28592f
+C5 VDD GND 0.28452f
+C6 GND.t1 GND 0.00865f
+C7 VDD.t0 GND 0.03194f
+C8 VDD.t1 GND 0.00905f
+C9 out.t0 GND 0.0148f
+C10 out.t1 GND 0.01734f
+.ends
+

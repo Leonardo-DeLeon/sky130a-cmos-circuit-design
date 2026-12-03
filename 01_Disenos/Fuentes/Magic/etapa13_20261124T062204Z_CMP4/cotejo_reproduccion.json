@@ -1,0 +1,281 @@
+{
+  "artefactos_identicos": [
+    "CMP4.spice",
+    "TB_CMP4.spice",
+    "CMP4_lvs.out",
+    "CMP4_lvs.spice",
+    "control_fisico.json",
+    "DC pre/post",
+    "banco Xschem",
+    "est\u00edmulos"
+  ],
+  "gds_sha_original": "b334352f1cee6cdfd15bf57195dcbfeb1e1c9788648ab5d3750babcf118edc71",
+  "gds_sha_reproduccion": "b96e684907a9ae07cec0e768b33ec930041c0324c0cf6f16311921bc6603e53d",
+  "gds_registros": 7898,
+  "gds_geometria_y_jerarquia_identicas": true,
+  "redondeos_cap_RC": 5,
+  "delta_max_cap_RC_fF": 1e-05,
+  "diferencias_maximas_metricas": {
+    "CMP4_pre_medidas.csv": {
+      "min_V": 0.0,
+      "max_V": 0.0,
+      "asentamiento_ps": 0.0,
+      "retardo_ps": 0.0
+    },
+    "CMP4_pre_onehot.csv": {
+      "inicio_ps": 0.0,
+      "fin_ps": 0.0,
+      "ancho_ps": 0.0
+    },
+    "CMP4_pre_cruces.csv": {
+      "ps": 0.0
+    },
+    "CMP4_pre_glitches.csv": {
+      "inicio_ps": 0.0,
+      "fin_ps": 0.0,
+      "ancho_ps": 0.0,
+      "amplitud_V": 0.0,
+      "extremo_V": 0.0
+    },
+    "CMP4_post_medidas.csv": {
+      "min_V": 1.3059999748321616e-09,
+      "max_V": 3.800004755305508e-11,
+      "asentamiento_ps": 2.5890767574310303e-07,
+      "retardo_ps": 2.44705006480217e-07
+    },
+    "CMP4_post_onehot.csv": {
+      "inicio_ps": 2.3655593395233154e-07,
+      "fin_ps": 2.584420144557953e-07,
+      "ancho_ps": 2.5192275643348694e-07
+    },
+    "CMP4_post_cruces.csv": {
+      "ps": 2.584420144557953e-07
+    },
+    "CMP4_post_glitches.csv": {
+      "inicio_ps": 2.1152663975954056e-07,
+      "fin_ps": 2.2404128685593605e-07,
+      "ancho_ps": 1.8812716007232666e-07,
+      "amplitud_V": 9.459988348226034e-11,
+      "extremo_V": 9.45999945045628e-11
+    }
+  },
+  "ondas": {
+    "CMP4_pre_tran_00.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_01.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_02.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_03.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_04.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_05.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_06.tsv": {
+      "identico": true
+    },
+    "CMP4_pre_tran_07.tsv": {
+      "identico": true
+    },
+    "CMP4_post_tran_00.tsv": {
+      "identico": false,
+      "muestras": 64116,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.6315999662452896e-09,
+        "v(EQ)": 3.360001166186066e-11,
+        "v(LT)": 1.475700006636771e-09,
+        "v(xdut.gt_h)": 2.5900015465651904e-10,
+        "v(xdut.eq_h)": 3.558999969732746e-11,
+        "v(xdut.lt_h)": 2.2100010710346396e-10,
+        "v(xdut.gt_l)": 2.899991358162879e-11,
+        "v(xdut.eq_l)": 2.2000179455972102e-11,
+        "v(xdut.lt_l)": 4.699995947987645e-11
+      }
+    },
+    "CMP4_post_tran_01.tsv": {
+      "identico": false,
+      "muestras": 64092,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 6.211000047606774e-10,
+        "v(EQ)": 6.500000537812411e-11,
+        "v(LT)": 1.3874998927576598e-09,
+        "v(xdut.gt_h)": 8.496000430957551e-11,
+        "v(xdut.eq_h)": 2.7170002359078183e-11,
+        "v(xdut.lt_h)": 2.030000612052163e-10,
+        "v(xdut.gt_l)": 3.6000091796495326e-11,
+        "v(xdut.eq_l)": 2.6000090969091616e-11,
+        "v(xdut.lt_l)": 2.9000135626233714e-11
+      }
+    },
+    "CMP4_post_tran_02.tsv": {
+      "identico": false,
+      "muestras": 64092,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.7627000969966389e-09,
+        "v(EQ)": 1.7578999367273695e-09,
+        "v(LT)": 1.777500036048707e-09,
+        "v(xdut.gt_h)": 2.839999346804234e-10,
+        "v(xdut.eq_h)": 2.3100010793086767e-10,
+        "v(xdut.lt_h)": 2.580000657559367e-10,
+        "v(xdut.gt_l)": 4.0999870165592256e-11,
+        "v(xdut.eq_l)": 5.287774899995894e-11,
+        "v(xdut.lt_l)": 2.8000046725651373e-11
+      }
+    },
+    "CMP4_post_tran_03.tsv": {
+      "identico": false,
+      "muestras": 64092,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.6305999883670097e-09,
+        "v(EQ)": 6.430000976109795e-11,
+        "v(LT)": 1.8183000660698667e-09,
+        "v(xdut.gt_h)": 2.5900015465651904e-10,
+        "v(xdut.eq_h)": 3.563999789735206e-11,
+        "v(xdut.lt_h)": 2.6600011082678066e-10,
+        "v(xdut.gt_l)": 3.100009138279347e-11,
+        "v(xdut.eq_l)": 2.6000090969091616e-11,
+        "v(xdut.lt_l)": 2.9000135626233714e-11
+      }
+    },
+    "CMP4_post_tran_04.tsv": {
+      "identico": false,
+      "muestras": 64092,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 6.390999951477738e-10,
+        "v(EQ)": 1.3300005541339033e-10,
+        "v(LT)": 1.4615000321072102e-09,
+        "v(xdut.gt_h)": 8.696000169949869e-11,
+        "v(xdut.eq_h)": 2.3100010793086767e-10,
+        "v(xdut.lt_h)": 2.1300006203262e-10,
+        "v(xdut.gt_l)": 4.8229171000214153e-11,
+        "v(xdut.eq_l)": 4.484514500012086e-11,
+        "v(xdut.lt_l)": 2.9000135626233714e-11
+      }
+    },
+    "CMP4_post_tran_05.tsv": {
+      "identico": false,
+      "muestras": 64182,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.6100003275010266e-11,
+        "v(EQ)": 6.112999551000087e-10,
+        "v(LT)": 1.6152000847924342e-09,
+        "v(xdut.gt_h)": 9.439997394888877e-12,
+        "v(xdut.eq_h)": 6.70001831792888e-11,
+        "v(xdut.lt_h)": 2.3699997520054694e-10,
+        "v(xdut.gt_l)": 3.59998697518904e-11,
+        "v(xdut.eq_l)": 1.3300005541339033e-10,
+        "v(xdut.lt_l)": 2.8000046725651373e-11
+      }
+    },
+    "CMP4_post_tran_06.tsv": {
+      "identico": false,
+      "muestras": 64410,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 9.81299985713946e-10,
+        "v(EQ)": 1.0450007525975025e-10,
+        "v(LT)": 9.800005251747734e-11,
+        "v(xdut.gt_h)": 1.8536999712992497e-10,
+        "v(xdut.eq_h)": 1.3920000707656754e-09,
+        "v(xdut.lt_h)": 1.736500006288555e-10,
+        "v(xdut.gt_l)": 5.4503805000029014e-11,
+        "v(xdut.eq_l)": 6.000000496442226e-11,
+        "v(xdut.lt_l)": 8.600009593351388e-11
+      }
+    },
+    "CMP4_post_tran_07.tsv": {
+      "identico": false,
+      "muestras": 64332,
+      "delta_max": {
+        "time": 0.0,
+        "v(A3)": 0.0,
+        "v(A2)": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B3)": 0.0,
+        "v(B2)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.6405999891944134e-09,
+        "v(EQ)": 1.7655999995369598e-09,
+        "v(LT)": 1.6485000031707386e-09,
+        "v(xdut.gt_h)": 2.610001104130788e-10,
+        "v(xdut.eq_h)": 2.3199997478684509e-10,
+        "v(xdut.lt_h)": 2.4300006451483114e-10,
+        "v(xdut.gt_l)": 2.1400020644435358e-11,
+        "v(xdut.eq_l)": 1.2430001472552021e-10,
+        "v(xdut.lt_l)": 3.000000248221113e-11
+      }
+    }
+  },
+  "inventario_KLayout_identico": true
+}

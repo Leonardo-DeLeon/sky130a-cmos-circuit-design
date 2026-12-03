@@ -1,0 +1,12 @@
+{
+  "cumple": true,
+  "cotejos": 488,
+  "principal": "20261127T035756447924365Z_principal",
+  "reproduccion": "20261127T035826635884872Z_reproduccion",
+  "GDS_SHA256": [
+    "ffc5c21baaae03bb13125a5d03c0b1a408265f76491332d4eeac2b125bc93ebf",
+    "90747ebd3f8e4b330dd1243929513cb5ddfe214ba06fd13ae24048548156e07b"
+  ],
+  "GDS_identidad_binaria": false,
+  "GDS_identidad_geometrica": true
+}

@@ -1,0 +1,57 @@
+OPAMP_2STAGE post ganancia
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "../fisico/OPAMP_2STAGE_RC_sim.spice"
+.temp 27
+.options klu reltol=1e-6 abstol=1e-15 vntol=1e-9
+VDD vdd 0 DC 1.8 AC 0
+IREF vdd iref 4u
+CL vout 0 100f
+XDUT vinp vinn vout vdd 0 iref OPAMP_2STAGE
+VCM cm 0 DC 1.029721360553 AC 0
+VDIFF diff 0 DC 0.0005572788937001 AC 1
+EP vinp cm diff 0 0.5
+EN vinn cm diff 0 -0.5
+ITEST 0 vout DC 0 AC 0
+VCAP ctest 0 AC 1
+XMEAS ctest 0 sky130_fd_pr__cap_mim_m3_1 l=22 w=22
+.nodeset v(vout)=1.03 v(xdut.n1)=0.64 v(xdut.tail)=0.3
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=13
+save v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+op
+wrdata ganancia_op.tsv v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+write ganancia_op.raw v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+ac dec 100 1 10G
+wrdata ganancia.tsv v(vout) v(xdut.n1)
+write ganancia.raw v(vout) v(xdut.n1)
+save i(vcap)
+alter @vdiff[acmag]=0
+alter @vcm[acmag]=1
+ac dec 100 1 10G
+wrdata modo_comun.tsv v(vout)
+write modo_comun.raw v(vout)
+alter @vcm[acmag]=0
+alter @vdd[acmag]=1
+ac dec 100 1 10G
+wrdata psrr_abierto.tsv v(vout)
+write psrr_abierto.raw v(vout)
+alter @vdd[acmag]=0
+alter @itest[acmag]=1
+ac dec 100 1 10G
+wrdata rout.tsv v(vout) i(vcap)
+write rout.raw v(vout) i(vcap)
+dc VDIFF 0.0005572788937001 0.0025572788937 2u
+wrdata diferencial_pos.tsv v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+write diferencial_pos.raw v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+dc VDIFF 0.0005572788937001 -0.0014427211063 -2u
+wrdata diferencial_neg.tsv v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+write diferencial_neg.raw v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+alter VDIFF 0
+op
+wrdata diferencial_cero.tsv v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+quit
+.endc
+.end

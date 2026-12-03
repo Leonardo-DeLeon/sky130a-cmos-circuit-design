@@ -1,0 +1,3 @@
+CWD=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/pre/VDD_1p85
+/usr/local/bin/ngspice -n -b -r ondas.raw banco.spice
+exit=0

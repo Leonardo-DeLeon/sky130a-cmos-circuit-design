@@ -1,0 +1,113 @@
+Netgen 1.5.323 compiled on Tue Sep  1 19:49:56 MDT 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file fisico/DEC38_lvs.spice for fisico/DEC38_lvs.spice DEC38
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading netlist file DEC38.spice for DEC38.spice DEC38
+Call to undefined subcircuit PREDEC_AB
+Creating placeholder cell definition.
+Call to undefined subcircuit inver
+Creating placeholder cell definition.
+Call to undefined subcircuit AND2_COMPACT
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+
+Reading setup file /usr/local/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Comparison output logged to file DEC38_lvs.out
+Logging to file "DEC38_lvs.out" enabled
+Circuit sky130_fd_pr__pfet_01v8 contains no devices.
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'AND2_COMPACT'
+Circuit AND2_COMPACT contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'AND2_COMPACT'
+Circuit AND2_COMPACT contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 7 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'PREDEC_AB'
+Circuit PREDEC_AB contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+  Class: AND2_COMPACT          instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'PREDEC_AB'
+Circuit PREDEC_AB contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+  Class: AND2_COMPACT          instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 10 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'DEC38'
+Circuit DEC38 contains 11 device instances.
+  Class: PREDEC_AB             instances:   1
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+  Class: AND2_COMPACT          instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 18 nets.
+Contents of circuit 2:  Circuit: 'DEC38'
+Circuit DEC38 contains 11 device instances.
+  Class: PREDEC_AB             instances:   1
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+  Class: AND2_COMPACT          instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 18 nets.
+
+Circuit 1 contains 11 devices, Circuit 2 contains 11 devices.
+Circuit 1 contains 18 nets,    Circuit 2 contains 18 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "DEC38_lvs.out" disabled
+LVS Done.

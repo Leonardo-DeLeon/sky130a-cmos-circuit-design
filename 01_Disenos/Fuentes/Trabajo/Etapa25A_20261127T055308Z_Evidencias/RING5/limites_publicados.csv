@@ -1,0 +1,7 @@
+modelo,diferencia,min_V,max_V,fuente
+nfet,VGS,0.0,1.95,SkyWater SKY130 PDK Device Details
+nfet,VDS,0.0,1.95,SkyWater SKY130 PDK Device Details
+nfet,VBS,-1.95,0.3,SkyWater SKY130 PDK Device Details
+pfet,VGS,-1.95,0.0,SkyWater SKY130 PDK Device Details
+pfet,VDS,-1.95,0.0,SkyWater SKY130 PDK Device Details
+pfet,VBS,-0.1,1.95,SkyWater SKY130 PDK Device Details

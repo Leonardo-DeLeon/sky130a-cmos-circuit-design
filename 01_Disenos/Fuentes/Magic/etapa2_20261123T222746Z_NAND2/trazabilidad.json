@@ -1,0 +1,77 @@
+{
+  "requisitos_pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "sha256_pdf": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa2_20261123T222746Z/MANIFIESTO_SHA256.json",
+  "layout_local": "@MAGIC_HISTORICO@/NAND2.mag",
+  "layout_sha256": "37a28a9072392aaf4a74152ec3d853c71f8070a24673cd6a7309381131cd65ce",
+  "esquema_local": "@XSCHEM_HISTORICO@/NAND.sch",
+  "esquema_sha256": "53efa2c5163017307387eb090de3664fee0c86c1f4de264e73ce802b1415b144",
+  "referencia_zip": "auditoria_cmos_2026-11-09/NAND2/NAND.spice",
+  "layout_zip": "auditoria_cmos_2026-11-09/layouts/NAND2/NAND2.mag",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "drc_historico": 0,
+  "lvs_extraccion_equivalente": true,
+  "gds_sha256": "073314568db1a4128e109a00d2de5799142766436b7df4116c622f479084845a",
+  "capacitores": [
+    [
+      "a_680_n800#",
+      "Z",
+      "0.04523f"
+    ],
+    [
+      "a_680_n800#",
+      "B",
+      "0.01372f"
+    ],
+    [
+      "B",
+      "Z",
+      "0.1901f"
+    ],
+    [
+      "A",
+      "a_680_n800#",
+      "0.01295f"
+    ],
+    [
+      "VDD",
+      "Z",
+      "0.44333f"
+    ],
+    [
+      "VDD",
+      "B",
+      "0.48616f"
+    ],
+    [
+      "A",
+      "Z",
+      "0.11876f"
+    ],
+    [
+      "A",
+      "B",
+      "0.04386f"
+    ],
+    [
+      "A",
+      "VDD",
+      "0.6892f"
+    ],
+    [
+      "Z",
+      "GND",
+      "1.56818f"
+    ],
+    [
+      "VDD",
+      "GND",
+      "5.13866f"
+    ],
+    [
+      "a_680_n800#",
+      "GND",
+      "0.04436f"
+    ]
+  ]
+}

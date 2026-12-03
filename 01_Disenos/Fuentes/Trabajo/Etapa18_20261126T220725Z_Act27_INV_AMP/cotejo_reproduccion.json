@@ -1,0 +1,78 @@
+{
+  "principal": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/20261126T221216Z_principal",
+  "reproduccion": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/20261126T221336Z_reproduccion",
+  "tablas": {
+    "comparacion_analogica.csv": {
+      "filas": 27,
+      "exacta": true
+    },
+    "comparacion_cargas.csv": {
+      "filas": 3,
+      "exacta": true
+    },
+    "comparacion_transitorio.csv": {
+      "filas": 20,
+      "exacta": true
+    },
+    "pre/ac_100f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "pre/ac_10f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "pre/ac_50f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "pre/ac_medidas.csv": {
+      "filas": 3,
+      "exacta": true
+    },
+    "pre/dc.csv": {
+      "filas": 18001,
+      "exacta": true
+    },
+    "pre/transitorio_medidas.csv": {
+      "filas": 20,
+      "exacta": true
+    },
+    "post/ac_100f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "post/ac_10f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "post/ac_50f.csv": {
+      "filas": 801,
+      "exacta": true
+    },
+    "post/ac_medidas.csv": {
+      "filas": 3,
+      "exacta": true
+    },
+    "post/dc.csv": {
+      "filas": 18001,
+      "exacta": true
+    },
+    "post/transitorio_medidas.csv": {
+      "filas": 20,
+      "exacta": true
+    }
+  },
+  "archivos": {
+    "inver.spice": true,
+    "TB_INV_AMP.spice": true,
+    "fisico/INV_lvs.spice": true,
+    "fisico/INV_RC.spice": true,
+    "fisico/gds_reimportado/INV_gds_lvs.spice": true,
+    "fisico/INV.gds": true,
+    "fisico/INV.mag": true,
+    "pre/resumen.json": true,
+    "post/resumen.json": true
+  },
+  "coincide": true
+}

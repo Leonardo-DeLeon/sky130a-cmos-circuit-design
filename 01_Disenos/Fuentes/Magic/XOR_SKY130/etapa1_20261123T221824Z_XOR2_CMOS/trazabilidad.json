@@ -1,0 +1,158 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "zip": "@DOCUMENTACION_HISTORICA@/auditorias_work/Auditoria_SKY130A_20261123.zip",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa1_20261123T221824Z/MANIFIESTO_SHA256.json",
+  "modelos": "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice",
+  "esquina": "tt",
+  "temperatura_C": 27,
+  "alimentacion_V": 1.8,
+  "carga_fF": 10,
+  "evidencias": {
+    "XOR_SKY130/XOR2_CMOS.sch": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_CMOS.sch",
+      "local_sha256": "08f9a8ded029e65f826c3e5fd3833d10da615a8f6e9ccc68a6872c4f58d233bf",
+      "zip_sha256": "08f9a8ded029e65f826c3e5fd3833d10da615a8f6e9ccc68a6872c4f58d233bf",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS.mag": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_CMOS.mag",
+      "local_sha256": "6cf3187b8ad9869e6d7a6a33513f0278e45117f22029ac5257b5cd080558992e",
+      "zip_sha256": "6cf3187b8ad9869e6d7a6a33513f0278e45117f22029ac5257b5cd080558992e",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS.gds": {
+      "zip_sha256": "63a9a17b8c174296545ea47da4ac5be39df2a9decba07473d103c64c7133ed62",
+      "revision": "GDSII conservado por Work",
+      "klayout": {
+        "path": "XOR_SKY130/XOR2_CMOS.gds",
+        "sha256": "63a9a17b8c174296545ea47da4ac5be39df2a9decba07473d103c64c7133ed62",
+        "dbu_um": 0.001,
+        "cells": [
+          {
+            "top": "XOR2_CMOS",
+            "bbox_um": "(-0.85,-11.4;92.025,4.85)",
+            "area_bbox_um2": 1509.21875,
+            "channels": 12,
+            "layers": [
+              {
+                "layer": 64,
+                "datatype": 20,
+                "shapes": 6
+              },
+              {
+                "layer": 65,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 65,
+                "datatype": 44,
+                "shapes": 12
+              },
+              {
+                "layer": 94,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 93,
+                "datatype": 44,
+                "shapes": 12
+              },
+              {
+                "layer": 66,
+                "datatype": 20,
+                "shapes": 24
+              },
+              {
+                "layer": 66,
+                "datatype": 44,
+                "shapes": 48
+              },
+              {
+                "layer": 95,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 67,
+                "datatype": 20,
+                "shapes": 48
+              },
+              {
+                "layer": 67,
+                "datatype": 44,
+                "shapes": 48
+              },
+              {
+                "layer": 68,
+                "datatype": 20,
+                "shapes": 48
+              },
+              {
+                "layer": 68,
+                "datatype": 44,
+                "shapes": 48
+              },
+              {
+                "layer": 69,
+                "datatype": 20,
+                "shapes": 10
+              },
+              {
+                "layer": 69,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 69,
+                "datatype": 16,
+                "shapes": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "XOR_SKY130/XOR2_CMOS.spice": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_CMOS.spice",
+      "local_sha256": "7711f608917349fce3fe1b842f181bf359ad7bb49ac8e894c108fd16d649de74",
+      "zip_sha256": "7711f608917349fce3fe1b842f181bf359ad7bb49ac8e894c108fd16d649de74",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS_POST.spice": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_CMOS_POST.spice",
+      "local_sha256": "c86aeb212c45fe5744dd699c09bc63e192cfd49a7736ced3e8c91c4ffaa0a867",
+      "zip_sha256": "c86aeb212c45fe5744dd699c09bc63e192cfd49a7736ced3e8c91c4ffaa0a867",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS_magic.log": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_CMOS_magic.log",
+      "local_sha256": "93cd6fad410a05462552e85baf60d92edb2f5eb7af4a775041f40963f8a616a6",
+      "zip_sha256": "93cd6fad410a05462552e85baf60d92edb2f5eb7af4a775041f40963f8a616a6",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_CMOS_lvs.out",
+      "local_sha256": "b370827cf3ea29a17f28d53a84eeda865b4701d01d995fcce87a05176d675df8",
+      "zip_sha256": "b370827cf3ea29a17f28d53a84eeda865b4701d01d995fcce87a05176d675df8",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS_verify.tcl": {
+      "zip_sha256": "9689860b4a8607fa34b2d09941f398f8edc8289eabfc7987c4d4ff80ee9677c0",
+      "revision": "Conservado en Work"
+    },
+    "XOR_SKY130/XOR2_CMOS_TEST.sch": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_CMOS_TEST.sch",
+      "local_sha256": "44b6cbdca6c4ba4dbb8924031062b388821dca964747c24c074b4fb960a4acea",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_CMOS.sym": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_CMOS.sym",
+      "local_sha256": "bcaa2e2fa0b805006282d7f8471920a5da45d9159beb975249f0bc05e9d55f17",
+      "revision": "SHA-256 idéntico"
+    }
+  }
+}

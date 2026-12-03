@@ -1,0 +1,104 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Compuertas lógicas CMOS ===
+  1) Inversor CMOS (NOT) [COMPLETA]
+  2) NAND de dos entradas [COMPLETA]
+  3) NOR de dos entradas [COMPLETA]
+  4) AND de dos entradas [COMPLETA]
+  5) OR de dos entradas [COMPLETA]
+  6) XOR de dos entradas [COMPLETA]
+  7) XNOR de dos entradas [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · XOR2 CMOS
+Revisión  etapa1_20261123T221824Z_XOR2_CMOS
+Diseño  @MAGIC_HISTORICO@/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS
+Resultados  @MAGIC_HISTORICO@/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS
+Esquemático Xschem  @MAGIC_HISTORICO@/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS/historico_work/XOR2_CMOS.sch
+Layout Magic  @MAGIC_HISTORICO@/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS/historico_work/XOR2_CMOS.mag
+Nominal. TT, 1.8 V, 27 °C. 10 fF en las salidas medidas.
+Alcance. La comparación usa las topologías CMOS 12 MOS y NAND 16 MOS verificadas.
+Copia conciliada con Work y GDSII identificado por su hash de inspección. Conserva el análisis DC nuevo y evidencia transitoria histórica documentada. Extracción capacitiva.
+
+=== 06 · XOR de dos entradas [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Evidencias de los ocho pasos del PDF ===
+  1) Xschem
+  2) Ngspice pre-layout
+  3) Layout Magic
+  4) DRC
+  5) Extracción
+  6) Ngspice post-layout
+  7) LVS Netgen
+  8) GDSII e inspección KLayout
+  0) Volver
+Elige una opción: 
+=== 06 · XOR de dos entradas [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Compuertas lógicas CMOS ===
+  1) Inversor CMOS (NOT) [COMPLETA]
+  2) NAND de dos entradas [COMPLETA]
+  3) NOR de dos entradas [COMPLETA]
+  4) AND de dos entradas [COMPLETA]
+  5) OR de dos entradas [COMPLETA]
+  6) XOR de dos entradas [COMPLETA]
+  7) XNOR de dos entradas [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

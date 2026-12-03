@@ -1,0 +1,35 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@WINDOWS_HISTORICO@/auditoria_cmos_2026-11-09/layouts/NAND2/verify.tcl" from command line.
+Cell NAND2 read from current working directory
+Scaled magic input cell NAND2 geometry by factor of 2
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   8.000 x 9.400   ( 0.000, -5.400), ( 8.000,  4.000)  75.200    
+lambda:   800.00 x 940.00  (  0.00, -540.00), ( 800.00,  400.00)  752000.00 
+internal:   1600 x 1880    (     0, -1080 ), (  1600,  800  )  3008000   
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+AUDIT_DRC=0
+No errors found.
+AUDIT_DETAILS=
+Extracting NAND2 into NAND2.ext:
+Processing NAND2
+exttospice finished.

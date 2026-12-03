@@ -1,0 +1,11 @@
+** sch_path: @WINDOWS_HISTORICO@/Espejo_Corriente_NMOS/espejo_corriente.sch
+.subckt espejo_corriente IREF ID2 GND
+*.iopin IREF
+*.iopin ID2
+*.iopin GND
+XM1 IREF IREF GND GND sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+XM2 ID2 IREF GND GND sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+.ends
+.end

@@ -1,0 +1,85 @@
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/DFF_MS.sch
+.subckt DFF_MS D CLK Q Qbar VDD GND
+*.PININFO D:I CLK:I Q:O Qbar:O VDD:B GND:B
+xClock1 CLK VDD GND DLY1 inver
+xClock2 DLY1 VDD GND DLY2 inver
+xClock3 DLY2 VDD GND DLY3 inver
+xClock4 DLY3 VDD GND DLY4 inver
+xClock5 DLY4 VDD GND DLY5 inver
+xClock6 DLY5 VDD GND DLY6 inver
+xEnableM CLK DLY6 EN_M VDD GND NOR2_COMPACT
+xEnableS CLK DLY6 EN_S VDD GND AND2_COMPACT
+xMaster D EN_M QM QMB VDD GND LATCH_D
+xSlave QM EN_S Q Qbar VDD GND LATCH_D
+.ends
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/inver.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/inver.sch
+.subckt inver input VDD GND out
+*.PININFO input:I out:O VDD:B GND:B
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  NOR2_COMPACT.sym # of pins=5
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/NOR2_COMPACT.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/NOR2_COMPACT.sch
+.subckt NOR2_COMPACT A B Z VDD GND
+*.PININFO A:I B:I Z:O VDD:I GND:I
+XM1 Z A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 Z B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  AND2_COMPACT.sym # of pins=5
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/AND2_COMPACT.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/AND2_COMPACT.sch
+.subckt AND2_COMPACT A B Z VDD GND
+*.PININFO A:I B:I Z:O VDD:I GND:I
+XM1 X A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 X B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z X VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 X A N GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM5 N B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM6 Z X GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  LATCH_D.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_D.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_D.sch
+.subckt LATCH_D D EN Q Qbar VDD GND
+*.PININFO D:I EN:I Q:O Qbar:O VDD:B GND:B
+xNotD D VDD GND DB inver
+xGateS D EN S VDD GND AND2_COMPACT
+xGateR DB EN R VDD GND AND2_COMPACT
+xSR S R Q Qbar VDD GND LATCH_SR
+.ends
+
+
+* expanding   symbol:  LATCH_SR.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_SR.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_SR.sch
+.subckt LATCH_SR S R Q Qbar VDD GND
+*.PININFO S:I R:I Q:O Qbar:O VDD:B GND:B
+xQ R Qbar Q VDD GND NOR2_COMPACT
+xQbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+
+.GLOBAL VDD

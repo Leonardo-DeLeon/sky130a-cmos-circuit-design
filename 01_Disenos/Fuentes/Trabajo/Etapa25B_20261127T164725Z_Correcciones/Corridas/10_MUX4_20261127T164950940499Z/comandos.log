@@ -1,0 +1,7 @@
+cwd=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z
+PDK_ROOT=/usr/local/share/pdk
+PDK=sky130A
+/usr/local/bin/xschem --rcfile xschemrc -x -q -n -s -o @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z -N TB_MUX4.spice TB_MUX4.sch
+código=0, log=xschem.log
+/usr/local/bin/ngspice -n -b -r ondas.raw TB_MUX4.spice
+código=-15, log=ngspice.log

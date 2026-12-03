@@ -1,0 +1,14 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: dc xor2_nand pre_a_b1
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+No. of Data Rows : 181
+ngspice-47 done

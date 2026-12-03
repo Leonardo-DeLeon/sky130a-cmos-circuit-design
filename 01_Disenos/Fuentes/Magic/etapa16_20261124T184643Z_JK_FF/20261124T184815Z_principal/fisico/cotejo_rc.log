@@ -1,0 +1,1 @@
+{'ports': ('j', 'k', 'clk', 'q', 'qbar', 'vdd', 'gnd'), 'mos': 86, 'resistors': 683, 'capacitors': 519, 'resistive_nodes': 628, 'dc_nets': 48, 'body': Counter({'PMOS': 43, 'NMOS': 43}), 'incident_capacitance_ff': {'q': 40.62857, 'qbar': 46.34111, 'clk': 26.995720000000002, 'd_jk': 23.322869999999998}, 'identical_after_resistance_collapse': True}

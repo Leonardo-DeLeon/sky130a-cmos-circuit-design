@@ -1,0 +1,80 @@
+MUX2_post | TT, VDD=1.8, 27 C, CL=10 fF
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "MUX2_post.inc"
+Vsupply VDD 0 1.8
+Xdut D0 D1 S Y VDD 0 MUX2_RC
+Cload Y 0 10f
+VD0 D0 0 0
+VD1 D1 0 0
+VS S 0 0
+.control
+set wr_singlescale
+set numdgt=12
+alter VD0 0
+alter VD1 0
+alter VS 0
+op
+let case_index = 0
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VS 0
+op
+let case_index = 1
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VS 0
+op
+let case_index = 2
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VS 0
+op
+let case_index = 3
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VS 1.8
+op
+let case_index = 4
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VS 1.8
+op
+let case_index = 5
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VS 1.8
+op
+let case_index = 6
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VS 1.8
+op
+let case_index = 7
+setscale case_index
+wrdata MUX2_post_dc.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+set appendwrite
+quit
+.endc
+.end

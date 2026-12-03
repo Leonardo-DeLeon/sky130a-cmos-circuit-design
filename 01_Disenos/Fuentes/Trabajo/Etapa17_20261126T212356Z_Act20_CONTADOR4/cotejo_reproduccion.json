@@ -1,0 +1,36 @@
+{
+  "pre": {
+    "capturas_verificadas": 18,
+    "delta_max_ps": 0.0,
+    "arranque_fijo": {
+      "pass_count": 3,
+      "checked": 3,
+      "ok": true,
+      "errors": [],
+      "first_reset_observed": "0000",
+      "second_reset_observed": "0000"
+    }
+  },
+  "post": {
+    "capturas_verificadas": 18,
+    "delta_max_ps": 0.1644791271360191,
+    "arranque_fijo": {
+      "pass_count": 3,
+      "checked": 3,
+      "ok": true,
+      "errors": [],
+      "first_reset_observed": "0000",
+      "second_reset_observed": "0000"
+    }
+  },
+  "fisico": {
+    "tops": "CONTADOR4",
+    "mos": 394,
+    "puertos": 8,
+    "drc": 0,
+    "lvs": "coincidencia única",
+    "delta_max_capacitancia_ff": 1.0000000003174137e-05,
+    "gds_sha256_sin_fechas": "e6eaefa6b7e65bce68b892f57252213082899ef69206e48d252b8bf72ce240b7",
+    "klayout": "inventarios e instancias iguales"
+  }
+}

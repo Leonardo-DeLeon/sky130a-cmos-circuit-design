@@ -1,0 +1,4 @@
+source $env(PDK_ROOT)/$env(PDK)/libs.tech/xschem/xschemrc
+append XSCHEM_LIBRARY_PATH :[file dirname [file normalize [info script]]]
+set undo_type memory
+set netlist_dir [pwd]

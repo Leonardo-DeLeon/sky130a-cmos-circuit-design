@@ -1,0 +1,55 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: xnor2 post_10ff
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00Note: vb: dc value used for op instead of transient time=0 value.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Note: vb: dc value used for op instead of transient time=0 value.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  1.04000e+00Note: vb: dc value used for op instead of transient time=0 value.
+Note: va: dc value used for op instead of transient time=0 value.
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+y                                          1.8
+xdut.xor_ab                        2.90884e-09
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -1.16195e-11
+
+ Reference value :  3.12140e-09 Reference value :  9.93640e-09 Reference value :  1.70914e-08 Reference value :  2.43375e-08 Reference value :  3.14875e-08 Reference value :  3.76975e-08 Reference value :  4.36625e-08 Reference value :  5.05525e-08 Reference value :  5.60575e-08 Reference value :  6.31475e-08 Reference value :  7.00175e-08 Reference value :  7.64675e-08 Reference value :  8.33675e-08 Reference value :  9.03575e-08 Reference value :  9.74825e-08 Reference value :  1.03793e-07 Reference value :  1.10998e-07 Reference value :  1.18173e-07 Reference value :  1.25363e-07 Reference value :  1.32703e-07 Reference value :  1.40138e-07 Reference value :  1.47283e-07 Reference value :  1.53723e-07 Reference value :  1.61128e-07 Reference value :  1.68748e-07 Reference value :  1.75083e-07 Reference value :  1.81988e-07 Reference value :  1.89293e-07 Reference value :  1.96203e-07 Reference value :  2.03303e-07 Reference value :  2.10448e-07 Reference value :  2.17228e-07
+No. of Data Rows : 44068
+ngspice-47 done

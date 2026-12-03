@@ -1,0 +1,33 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_TRAN.sch
+**.subckt CURRENT_SOURCE_TRAN
+xDUT VBIAS VOUT VDD 0 CURRENT_SOURCE
+VDD VDD 0 1.8
+VBIAS VBIAS 0 PWL(0 .444 20n .444 20.2n .394 40n .394 40.2n .444)
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options klu reltol=1e-7 abstol=1e-15 vntol=1e-9
+VIO VOUT load 0
+VCAP load cap 0
+CLOAD cap 0 10f
+VRSET rset 0 PWL(0 60000 60n 60000 60.2n 45000 80n 45000 80.2n 75000 100n 75000 100.2n 500000 120n 500000 120.2n 60000)
+BLOAD load 0 I=V(load)/V(rset)
+.options method=gear maxord=2 reltol=1e-5 abstol=1e-12 vntol=1e-8
+.tran .01n 140n 0 .02n
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  CURRENT_SOURCE.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE.sch
+.subckt CURRENT_SOURCE VBIAS VOUT VDD GND
+*.ipin VBIAS
+*.opin VOUT
+*.iopin VDD
+*.iopin GND
+XM1 VOUT VBIAS VDD VDD sky130_fd_pr__pfet_01v8 L=2 W=8 nf=1 ad=4 as=4 pd=17 ps=17 nrd=0.0625 nrs=0.0625 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.end

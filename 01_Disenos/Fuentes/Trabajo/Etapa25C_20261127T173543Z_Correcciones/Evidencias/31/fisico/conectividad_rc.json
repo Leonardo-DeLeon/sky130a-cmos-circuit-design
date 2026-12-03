@@ -1,0 +1,45 @@
+{
+  "top": "CURRENT_SOURCE",
+  "orden_esquematico": [
+    "vbias",
+    "vout",
+    "vdd",
+    "gnd"
+  ],
+  "orden_rc": [
+    "vbias",
+    "vout",
+    "vdd",
+    "gnd"
+  ],
+  "dispositivos_DGSB": [
+    {
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "W_um": 8.0,
+      "L_um": 2.0,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vout",
+      "G": "vbias",
+      "S": "vdd",
+      "B": "vdd"
+    }
+  ],
+  "resistores": 230,
+  "capacitores": 65,
+  "nodos_por_red_al_reducir": {
+    "vbias": 2,
+    "vout": 2,
+    "vdd": 67,
+    "gnd": 69
+  },
+  "permutaciones_lvs_por_puerta": [
+    "vbias"
+  ],
+  "permutaciones_rc_por_puerta": [
+    "vbias"
+  ],
+  "rc_sim_sha256": "eab822629f26bc99c7daaef7d798a00afe8db9e642049f44a001622daf485279",
+  "rc_sha256": "a7c80471c9eb9857198897ae526fe51523e30546ec7a8be78849e7d720efcc38"
+}

@@ -1,0 +1,17 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00 Reference value :  1.71600e-01 Reference value :  3.61000e-01 Reference value :  6.03200e-01 Reference value :  8.52400e-01 Reference value :  1.07880e+00 Reference value :  1.30180e+00 Reference value :  1.52440e+00 Reference value :  1.73040e+00
+No. of Data Rows : 9001
+binary raw file "dc.raw"
+ngspice-47 done

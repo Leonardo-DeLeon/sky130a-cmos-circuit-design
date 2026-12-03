@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "scripts/dc.py", line 62, in <module>
+    run_op(args.run,args.mode)
+  File "scripts/dc.py", line 50, in run_op
+    assert logic["qm"]==(logic["q"] if clk else logic["d"]), (mode,key,logic)
+AssertionError: ('pre', 'p001', {'q': 0, 'qb': 1, 'd': 0, 'em': 0, 'es': 1, 'qm': None})

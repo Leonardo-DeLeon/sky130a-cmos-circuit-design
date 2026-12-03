@@ -1,0 +1,93 @@
+{
+  "puertos": [
+    "VINP",
+    "VINN",
+    "VOUT",
+    "VDD",
+    "GND",
+    "IREF"
+  ],
+  "resistores": 1072,
+  "capacitores_parasitos": 429,
+  "mos": 12,
+  "mim": 1,
+  "nodos_RC_por_red": {
+    "VINP": 3,
+    "VINN": 3,
+    "VOUT": 5,
+    "VDD": 410,
+    "GND": 208,
+    "IREF": 7,
+    "NX": 15,
+    "N1": 11,
+    "TAIL": 9
+  },
+  "permutas_D_S": {
+    "X2": "XM3A",
+    "X3": "XM4A",
+    "X4": "XM4B",
+    "X6": "XM3B",
+    "X0": "XM1A",
+    "X5": "XM2A",
+    "X1": "XM2B",
+    "X11": "XM1B",
+    "X12": "XM5",
+    "X8": "XM6",
+    "X9": "XM7",
+    "X7": "XM8"
+  },
+  "correspondencia": {
+    "xm3a": {
+      "element": "x2",
+      "model": "sky130_fd_pr__pfet_01v8"
+    },
+    "xm4a": {
+      "element": "x3",
+      "model": "sky130_fd_pr__pfet_01v8"
+    },
+    "xm4b": {
+      "element": "x4",
+      "model": "sky130_fd_pr__pfet_01v8"
+    },
+    "xm3b": {
+      "element": "x6",
+      "model": "sky130_fd_pr__pfet_01v8"
+    },
+    "xm1a": {
+      "element": "x0",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm2a": {
+      "element": "x5",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm2b": {
+      "element": "x1",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm1b": {
+      "element": "x11",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm5": {
+      "element": "x12",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm6": {
+      "element": "x8",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xm7": {
+      "element": "x9",
+      "model": "sky130_fd_pr__pfet_01v8"
+    },
+    "xm8": {
+      "element": "x7",
+      "model": "sky130_fd_pr__nfet_01v8"
+    },
+    "xcc": {
+      "element": "x10",
+      "model": "sky130_fd_pr__cap_mim_m3_1"
+    }
+  }
+}

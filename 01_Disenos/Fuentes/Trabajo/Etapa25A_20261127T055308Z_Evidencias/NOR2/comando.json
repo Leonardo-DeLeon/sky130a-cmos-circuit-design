@@ -1,0 +1,15 @@
+{
+  "cwd": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/NOR2",
+  "command": [
+    "/usr/local/bin/ngspice",
+    "-n",
+    "-b",
+    "PRE_tt_27.spice"
+  ],
+  "PDK_ROOT": "/usr/local/share/pdk",
+  "PDK": "sky130A",
+  "entrada_sha256": "962ae187111ba4d1b6bb911c24bf6a31e159c3f03d04ab7f6e6a0419ac992121",
+  "utc": "2026-11-27T05:56:59.106067+00:00",
+  "duracion_s": 9.978668,
+  "codigo": 0
+}

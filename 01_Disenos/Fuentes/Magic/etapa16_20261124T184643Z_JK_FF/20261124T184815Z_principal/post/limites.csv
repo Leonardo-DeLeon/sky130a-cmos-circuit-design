@@ -1,0 +1,13 @@
+medida,pin,bit,fallo_ns,pasa_ns,monotono
+high,pulse,0,2,2.5,True
+high,pulse,1,2,2.5,True
+hold,j,0,-1.25,-1,True
+hold,j,1,-1,-0.75,True
+hold,k,0,-1.5,-1.25,True
+hold,k,1,-1,-0.75,True
+low,pulse,0,2,2.5,True
+low,pulse,1,2,2.5,True
+setup,j,0,0.75,1,True
+setup,j,1,1,1.25,True
+setup,k,0,0.75,1,True
+setup,k,1,1.25,1.5,True

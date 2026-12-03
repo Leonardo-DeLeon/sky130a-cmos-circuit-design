@@ -1,0 +1,61 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ngspice transitorio desde xschem
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa25b_20261127t164725z_correcciones/corridas/10_mux4_20261127t165326449255z/tb_mux4.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.x_01.sn                               1.8
+s0                                           0
+vdd                                        1.8
+xdut.x_01.n0                               1.8
+d0                                           0
+xdut.x_01.x_lo.net1                1.22701e-10
+xdut.x_01.n1                               1.8
+d1                                           0
+xdut.x_01.x_hi.net1                   0.022232
+xdut.y01                           2.90893e-09
+xdut.x_01.x_y.net1                 1.45447e-09
+xdut.x_23.sn                               1.8
+xdut.x_23.n0                               1.8
+d2                                           0
+xdut.x_23.x_lo.net1                1.22701e-10
+xdut.x_23.n1                               1.8
+d3                                           0
+xdut.x_23.x_hi.net1                   0.022232
+xdut.y23                           2.90893e-09
+xdut.x_23.x_y.net1                 1.45447e-09
+xdut.x_y.sn                                1.8
+s1                                           0
+xdut.x_y.n0                                1.8
+xdut.x_y.x_lo.net1                 1.22701e-10
+xdut.x_y.n1                                1.8
+xdut.x_y.x_hi.net1                   0.0222316
+y                                  2.90893e-09
+xdut.x_y.x_y.net1                  1.45447e-09
+vs1#branch                                   0
+vs0#branch                                   0
+vd3#branch                                   0
+vd2#branch                                   0
+vd1#branch                                   0
+vd0#branch                                   0
+vsupply#branch                    -2.87884e-11
+
+ Reference value :  0.00000e+00 Reference value :  2.64200e-08 Reference value :  4.87200e-08 Reference value :  7.55000e-08 Reference value :  1.01880e-07 Reference value :  1.27220e-07 Reference value :  1.50220e-07 Reference value :  1.78980e-07 Reference value :  2.01160e-07 Reference value :  2.27420e-07 Reference value :  2.58340e-07 Reference value :  2.85960e-07 Reference value :  3.12050e-07 Reference value :  3.37680e-07 Reference value :  3.82640e-07 Reference value :  4.43040e-07 Reference value :  4.93680e-07 Reference value :  5.53300e-07 Reference value :  6.07980e-07 Reference value :  6.68340e-07 Reference value :  7.27160e-07 Reference value :  7.85280e-07 Reference value :  8.35080e-07 Reference value :  8.90340e-07 Reference value :  9.40380e-07
+No. of Data Rows : 49037
+binary raw file "ondas.raw"
+ngspice-47 done

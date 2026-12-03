@@ -1,0 +1,24 @@
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Using run time directory XSCHEM_SHAREDIR = /usr/local/share/xschem
+Sourcing /usr/local/share/xschem/xschemrc init file
+Sourcing @XSCHEM_HISTORICO@/xschemrc init file
+
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
+
+17c208a699228f5acb87bf59c09c22a4c4d3937b6766b4957737d34e8e075f64  /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
+b54043812f570e711a9bbd2ab9b6c10fc40f52fd25604f90a47b5bb34da49186  /usr/local/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym
+c340f1c03641fb9ff7e2289084a6bac42ceaee2bd4adc985f4ac6225b224b090  /usr/local/share/pdk/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym

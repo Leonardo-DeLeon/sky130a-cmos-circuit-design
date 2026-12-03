@@ -1,0 +1,3 @@
+bit,q_antes_v,qbar_antes_v,pasa,cruces_q,cruces_qbar,t_clk_q_ns,t_clk_qbar_ns,asentamiento_ns
+0,7.3976796455066e-08,1.7999998823726,True,0,0,,,0
+1,5.2821388201771e-07,1.7999998709855,True,1,1,3.982040926213262,2.107555748518294,4.627724773625001

@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Genera los índices y los enlaces administrados desde el catálogo del visor."""
+import argparse
+from collections import Counter
+import os
+from pathlib import Path
+import sys
+from urllib.parse import quote
+
+sys.dont_write_bytecode = True
+from proyecto import CATEGORIAS, DOCS, OPCIONALES, ROOT, RUBROS, VISOR, activity_title, read_catalog
+
+GENERADO = "<!-- Generado por 06_Visor_Circuitos/vistas.py -->"
+DISENOS = ROOT / "01_Disenos"
+SIM = ROOT / "02_Simulaciones"
+VERIF = ROOT / "03_Verificaciones"
+SIM_RUBROS = ("pre", "post", "comparativa", "medidas")
+VERIF_RUBROS = ("layout", "drc", "extraido", "rc", "lvs", "gds", "klayout", "manifiesto", "script")
+DOC_RUBROS = ("informe", "matriz", "procedencia", "similitud")
+
+
+def under(path, parent):
+    return path == parent or parent in path.parents
+
+
+def ref(label, target, parent):
+    url = os.path.relpath(target, parent) if under(target, ROOT) else str(target)
+    return f"[{label.replace('[', '&#91;').replace(']', '&#93;')}]({quote(url, safe='/:@')})"
+
+
+def document(path, sections, check, errors):
+    content = GENERADO + "\n\n" + "\n".join(sections) + "\n"
+    current = path.read_text(encoding="utf-8") if path.is_file() and not path.is_symlink() else None
+    if current == content:
+        return
+    if check:
+        errors.append(f"Índice pendiente de sincronización · {path}")
+        return
+    if path.is_symlink() or (current is not None and not current.startswith(GENERADO)):
+        raise OSError(f"El índice {path} está ocupado por un archivo ajeno al generador.")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8")
+
+
+def alias(path, target, check, errors):
+    if not target.is_dir():
+        errors.append(f"Destino de revisión no disponible · {target}")
+        return
+    wanted = os.path.relpath(target, path.parent) if under(target, ROOT) else str(target)
+    if path.is_symlink() and os.readlink(path) == wanted:
+        return
+    if check:
+        errors.append(f"Enlace pendiente de sincronización · {path}")
+        return
+    if path.exists() or path.is_symlink():
+        raise OSError(f"El nombre administrado {path} ya apunta a otro destino. Revisa el cambio de revisión.")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.symlink_to(wanted, target_is_directory=True)
+
+
+def linked_path(source, aliases):
+    for target, link in aliases:
+        if under(source, target):
+            return link / source.relative_to(target)
+    return source
+
+
+def artifact(item, aliases, parent):
+    source = Path(item["ruta"])
+    label = source.name
+    if item.get("etiqueta"):
+        label += f" ({item['etiqueta']})"
+    if not source.is_file() or not source.stat().st_size or not os.access(source, os.R_OK):
+        return f"{source} (faltante, vacío o inaccesible)"
+    return ref(label, linked_path(source, aliases), parent)
+
+
+def rubros(v, keys, aliases, parent, include_missing=False):
+    lines = []
+    for key in keys:
+        files = v["archivos"].get(key, [])
+        if files:
+            lines.append(f"- **{RUBROS[key]}** · " + " · ".join(artifact(item, aliases, parent) for item in files))
+        elif include_missing and key not in OPCIONALES:
+            lines.append(f"- **{RUBROS[key]}** · sin archivo registrado para esta revisión.")
+    return lines
+
+
+def check_links():
+    count, errors = 0, []
+    for directory, dirs, files in os.walk(ROOT, followlinks=False):
+        for name in dirs + files:
+            link = Path(directory) / name
+            if not link.is_symlink():
+                continue
+            count += 1
+            try:
+                target = link.resolve(strict=True)
+                if target in link.parents:
+                    errors.append(f"Enlace circular a un directorio padre · {link}")
+            except (OSError, RuntimeError) as exc:
+                errors.append(f"Enlace roto o circular · {link} · {exc}")
+    return count, errors
+
+
+def generate(check):
+    catalog = read_catalog()
+    official = sorted(catalog["actividades"], key=lambda act: act["numero"])
+    counts = Counter(act["estado"] for act in official)
+    partial_label = "parcial" if counts["PARCIAL"] == 1 else "parciales"
+    overview = [
+        "# Inventario de las 27 actividades", "",
+        f"{counts['COMPLETA']} completas, {counts['PARCIAL']} {partial_label} y {counts['PENDIENTE']} pendientes.",
+        "Estados obtenidos de [ESTADO_PROYECTO.md](ESTADO_PROYECTO.md) al generar este índice.",
+        ref("Catálogo de archivos y revisiones", VISOR / "catalogo.json", DOCS), "",
+        "| N.º | Actividad | Estado | Revisión o avance |", "|---:|---|---|---|",
+    ]
+    design = ["# Diseños", "", "Cada ficha enlaza su revisión de entrega y enumera los archivos de los ocho pasos.",
+              "[Espacio de trabajo para futuras etapas](Trabajo/README.md)"]
+    sim = ["# Simulaciones guardadas", "", "Los enlaces abren archivos de la revisión y sus carpetas de resultados."]
+    verif = ["# Verificaciones", "", "Consulta evidencias de Magic, DRC, extracción, LVS, GDSII y KLayout."]
+    docs = ["# Informes y matrices por actividad", "",
+            "[PDF oficial](Actividades_diseno_electronico.pdf) · [Estado canónico](ESTADO_PROYECTO.md) · "
+            "[Inventario](INVENTARIO.md) · [Requisitos por página](REQUISITOS_PDF.md) · "
+            "[Auditoría anterior](Auditoria_Lanzador_20261124/INVENTARIO.md)"]
+    missing = [
+        "# Archivos y evidencias faltantes", "",
+        "El inventario indica si el visor dispone de un archivo de la revisión para cada rubro. "
+        "Las decisiones de cierre siguen en [el estado canónico](ESTADO_PROYECTO.md) y en "
+        "[los informes de entrega](INFORMES_Y_MATRICES.md).",
+        "", "- Las actividades 7, 8 y 9 tienen banco Xschem de partida y bancos SPICE de cierre. "
+        "El visor conserva el banco de partida como antecedente.",
+        "- Las actividades 1–9 y 30 documentan extracción capacitiva.",
+        "- El post-layout de las entregas completas se consulta en gráficas comparativas. "
+        "Las gráficas digitales exclusivamente pre-layout catalogadas corresponden a las actividades 10, 12, 13 y 20.",
+        "- PREDEC_AB tiene evidencia física dentro de la actividad 11. "
+        "La simulación del decodificador integrado se consulta en la ficha de DEC38.",
+        "",
+    ]
+    errors = []
+    for category, folder, numbers in CATEGORIAS:
+        section = [f"# {category}", ""]
+        design.extend(["", f"## {category}", ""])
+        for act in (a for a in official if a["numero"] in numbers):
+            number = act["numero"]
+            title = activity_title(act)
+            place = DISENOS / folder / f"{number:02d}"
+            index = place / "README.md"
+            variants = act["variantes"]
+            summaries = ", ".join(dict.fromkeys(v["revision"] for v in variants))
+            overview.append(f"| {number} | {ref(act['nombre'], index, DOCS)} | {act['estado']} | {summaries or 'Sin entrega propia'} |")
+            section.append(f"- {ref(title, index, place.parent)}")
+            design.append(f"- {ref(title, index, DISENOS)}")
+            body = [f"# {title}", "", act["nota_estado"], ""]
+            if not variants:
+                body.append("Sin carpeta de entrega ni artefactos propios registrados.")
+                missing.append(f"- **{number:02d} · {act['nombre']}** · Sin entrega propia. {act['nota_estado']}")
+            for i, variant in enumerate(variants, 1):
+                source, results = map(Path, (variant["carpeta"], variant["resultados"]))
+                revision_link = place / f"Revision_{i:02d}"
+                result_view = SIM / f"{number:02d}" / f"Resultados_{i:02d}"
+                alias(revision_link, source, check, errors)
+                alias(result_view, results, check, errors)
+                paths = [(source, revision_link)]
+                heading = f"{number:02d} · {variant['nombre']}"
+                body.extend(["", f"## {variant['nombre']}", "", f"Revisión **{variant['revision']}** en {source}.",
+                             f"Resultados {results}.", variant.get("nota", ""),
+                             variant.get("alcance_extraccion", ""), "",
+                             f"{ref('Unidad de trabajo', revision_link, place)} · "
+                             f"{ref('Resultados', result_view, place)}", ""])
+                body.extend(rubros(variant, RUBROS, paths, place, include_missing=True))
+                for directory, lines, keys in ((SIM, sim, SIM_RUBROS), (VERIF, verif, VERIF_RUBROS), (DOCS, docs, DOC_RUBROS)):
+                    entries = rubros(variant, keys, paths, directory)
+                    if entries:
+                        lines.extend(["", f"## {heading}", "", ref("Ficha de revisión", index, directory)])
+                        if directory == SIM:
+                            lines.append(ref("Carpeta de resultados", result_view, directory))
+                        lines.extend(["", *entries])
+                absent = [RUBROS[k] for k in RUBROS if k not in OPCIONALES and not variant["archivos"].get(k)]
+                unavailable = [i["ruta"] for items in variant["archivos"].values() for i in items
+                               if not Path(i["ruta"]).is_file()]
+                if absent or unavailable:
+                    missing.append(f"- **{heading}** · " + ", ".join(absent + unavailable) + ".")
+            document(index, body, check, errors)
+        document(DISENOS / folder / "README.md", section, check, errors)
+    for path, lines in ((DISENOS / "README.md", design), (SIM / "README.md", sim), (VERIF / "README.md", verif),
+                        (DOCS / "INFORMES_Y_MATRICES.md", docs), (DOCS / "INVENTARIO.md", overview),
+                        (DOCS / "FALTANTES.md", missing)):
+        document(path, lines, check, errors)
+    count, invalid = check_links()
+    for problem in errors + invalid:
+        print(problem, file=sys.stderr)
+    print(f"{len(official)} fichas oficiales · {count} enlaces en la raíz.")
+    return bool(errors or invalid)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--comprobar", action="store_true", help="comparar índices y enlaces sin escribir")
+    sys.exit(generate(parser.parse_args().comprobar))

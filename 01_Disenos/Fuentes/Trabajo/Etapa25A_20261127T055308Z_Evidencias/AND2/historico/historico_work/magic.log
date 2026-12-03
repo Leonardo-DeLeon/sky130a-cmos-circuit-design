@@ -1,0 +1,32 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "verify.tcl" from command line.
+Cell AND2_COMPACT read from current working directory
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT=0
+No errors found.
+DRC_DETAILS=
+No errors found.
+Extracting AND2_COMPACT into AND2_COMPACT.ext:
+Processing AND2_COMPACT
+exttospice finished.
+exttospice finished.
+   Generating output for cell AND2_COMPACT
+"AND2_COMPACT" has a zero timestamp; it should be written out
+    to establish a correct timestamp.

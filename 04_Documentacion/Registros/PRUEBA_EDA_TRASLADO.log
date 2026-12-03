@@ -1,0 +1,30 @@
+['/usr/local/bin/xschem', '-x', '-n', '-s', '-q', '--rcfile', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Entrega ajena a la raíz/07_Entorno/xschemrc', '--tcl', 'set top_is_subckt 1', '-o', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/esquema', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/esquema/01_Disenos/Fuentes/Magic/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.sch']
+exit=0
+3 esquema DUT NOR2_COMPACT; SHA256 3b2bd35f36a6b75bdabea6d63ce0a42592b5d56607f588401f362ea13ea7547f
+['/usr/local/bin/xschem', '-x', '-n', '-s', '-q', '--rcfile', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Entrega ajena a la raíz/07_Entorno/xschemrc', '--tcl', 'set top_is_subckt 0', '-o', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/banco', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/banco/01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/03_NOR2_COMPACT/TB_NOR2_COMPACT.sch']
+exit=0
+3 banco DUT NOR2_COMPACT; SHA256 b6ba74895cccd3164d09458a08e085a27b9c54b8cbb5ce9cd86392923db9f1ef
+Nueva corrida
+/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/20261127T193447Z_PRE_tt_27_9ftgut2s
+3 pre Ngspice OK; salidas traza.log, SHA256_ENTRADAS.txt, NOR2_pre_waveforms.txt, ngspice.log
+Nueva corrida
+/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/20261127T193455Z_POST_tt_27_gv3zcyij
+3 post Ngspice OK; salidas traza.log, NOR2_waveforms.txt, SHA256_ENTRADAS.txt, ngspice.log
+['/usr/local/bin/magic', '-dnull', '-noconsole', '-rcfile', '/usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act3_ffwpxffo/magic/leer.tcl']
+exit=0
+3 Magic DRC_COUNT 0
+['/usr/local/bin/xschem', '-x', '-n', '-s', '-q', '--rcfile', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Entrega ajena a la raíz/07_Entorno/xschemrc', '--tcl', 'set top_is_subckt 1', '-o', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/esquema', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/esquema/01_Disenos/Fuentes/Magic/etapa15_20261124T164531Z_DFF_MS/diseno/DFF_MS.sch']
+exit=0
+18 esquema DUT DFF_MS; SHA256 9d78d2715421693034fdb5832096abddfca81dcfa5ef72a4c6342fa786b461b6
+['/usr/local/bin/xschem', '-x', '-n', '-s', '-q', '--rcfile', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Entrega ajena a la raíz/07_Entorno/xschemrc', '--tcl', 'set top_is_subckt 0', '-o', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/banco', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/banco/01_Disenos/Fuentes/Magic/etapa15_20261124T164531Z_DFF_MS/diseno/TB_DFF_MS.sch']
+exit=0
+18 banco DUT DFF_MS; SHA256 ef88e8da9eb7813cbc99f42884cd2c72ae29219f743a3daecbb3f9a2b5b82225
+Nueva corrida
+/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/20261127T193503Z_TB_4mhigvte
+18 pre Ngspice OK; salidas ondas.tsv, traza.log, SHA256_ENTRADAS.txt, ngspice.log
+Nueva corrida
+/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/20261127T193515Z_TB_bdj4l78n
+18 post Ngspice OK; salidas ondas.tsv, traza.log, SHA256_ENTRADAS.txt, ngspice.log
+['/usr/local/bin/magic', '-dnull', '-noconsole', '-rcfile', '/usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc', '/tmp/sky130_25d_20261127T192001Z/Copia traslado con espacios/Muestras/Act18_yerobr3u/magic/leer.tcl']
+exit=0
+18 Magic DRC_COUNT 0

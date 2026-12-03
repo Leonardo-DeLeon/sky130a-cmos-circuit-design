@@ -1,0 +1,74 @@
+{
+  "version": "KLayout 0.30.12",
+  "top": "espejo_corriente",
+  "dbu_um": 0.001,
+  "bbox_um": "(-1.125,-0.9;10.125,5.2)",
+  "layers": [
+    {
+      "layer": 65,
+      "datatype": 20,
+      "shapes": 2
+    },
+    {
+      "layer": 65,
+      "datatype": 44,
+      "shapes": 2
+    },
+    {
+      "layer": 94,
+      "datatype": 20,
+      "shapes": 2
+    },
+    {
+      "layer": 93,
+      "datatype": 44,
+      "shapes": 2
+    },
+    {
+      "layer": 66,
+      "datatype": 20,
+      "shapes": 2
+    },
+    {
+      "layer": 66,
+      "datatype": 44,
+      "shapes": 22
+    },
+    {
+      "layer": 95,
+      "datatype": 20,
+      "shapes": 2
+    },
+    {
+      "layer": 67,
+      "datatype": 20,
+      "shapes": 22
+    },
+    {
+      "layer": 67,
+      "datatype": 44,
+      "shapes": 22
+    },
+    {
+      "layer": 68,
+      "datatype": 20,
+      "shapes": 8
+    },
+    {
+      "layer": 68,
+      "datatype": 5,
+      "shapes": 3
+    },
+    {
+      "layer": 68,
+      "datatype": 16,
+      "shapes": 3
+    }
+  ],
+  "channel_count": 2,
+  "channels_dbu": [
+    "(500,0;2500,4000)",
+    "(6500,0;8500,4000)"
+  ],
+  "technology": "sky130"
+}

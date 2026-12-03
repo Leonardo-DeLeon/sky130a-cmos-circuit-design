@@ -1,0 +1,4 @@
+cwd=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/07_XNOR2_20261127T165326386718Z
+$ /usr/local/bin/xschem --rcfile xschemrc -x -q -n -s -o @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/07_XNOR2_20261127T165326386718Z -N TB_XNOR2.spice TB_XNOR2.sch
+Salida de Xschem (stdout/stderr): vacía
+Código de salida: 0

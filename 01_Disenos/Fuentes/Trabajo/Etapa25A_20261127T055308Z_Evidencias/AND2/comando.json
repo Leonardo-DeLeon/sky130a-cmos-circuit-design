@@ -1,0 +1,15 @@
+{
+  "cwd": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/AND2",
+  "command": [
+    "/usr/local/bin/ngspice",
+    "-n",
+    "-b",
+    "PRE_tt_27.spice"
+  ],
+  "PDK_ROOT": "/usr/local/share/pdk",
+  "PDK": "sky130A",
+  "entrada_sha256": "6e62048ec86eeb121491a7aabffc27f5660d221d3bdbb6ed1475f573e9df56bc",
+  "utc": "2026-11-27T05:56:59.104535+00:00",
+  "duracion_s": 9.818668,
+  "codigo": 0
+}

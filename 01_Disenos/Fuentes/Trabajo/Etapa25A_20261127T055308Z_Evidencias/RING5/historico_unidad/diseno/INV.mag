@@ -1,0 +1,89 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1790368208
+<< nwell >>
+rect -36 152 182 450
+<< nmos >>
+rect 58 0 88 84
+<< pmos >>
+rect 58 188 88 272
+<< ndiff >>
+rect 0 59 58 84
+rect 0 25 12 59
+rect 46 25 58 59
+rect 0 0 58 25
+rect 88 59 146 84
+rect 88 25 100 59
+rect 134 25 146 59
+rect 88 0 146 25
+<< pdiff >>
+rect 0 247 58 272
+rect 0 213 12 247
+rect 46 213 58 247
+rect 0 188 58 213
+rect 88 247 146 272
+rect 88 213 100 247
+rect 134 213 146 247
+rect 88 188 146 213
+<< ndiffc >>
+rect 12 25 46 59
+rect 100 25 134 59
+<< pdiffc >>
+rect 12 213 46 247
+rect 100 213 134 247
+<< psubdiff >>
+rect -140 59 -58 72
+rect -140 25 -116 59
+rect -82 25 -58 59
+rect -140 12 -58 25
+<< nsubdiff >>
+rect 0 388 58 412
+rect 0 354 12 388
+rect 46 354 58 388
+rect 0 330 58 354
+<< psubdiffcont >>
+rect -116 25 -82 59
+<< nsubdiffcont >>
+rect 12 354 46 388
+<< poly >>
+rect 58 272 88 298
+rect 58 84 88 188
+rect 58 -80 88 0
+rect 46 -96 100 -80
+rect 46 -130 56 -96
+rect 90 -130 100 -96
+rect 46 -146 100 -130
+<< polycont >>
+rect 56 -130 90 -96
+<< locali >>
+rect 12 388 46 404
+rect 12 247 46 354
+rect 12 197 46 213
+rect 100 247 134 263
+rect -116 59 -82 75
+rect 12 59 46 75
+rect -82 25 12 43
+rect -116 9 46 25
+rect 100 59 134 213
+rect 100 9 134 25
+rect 12 -30 46 9
+rect 56 -96 90 -80
+rect 56 -146 90 -130
+<< viali >>
+rect 56 -130 90 -96
+<< metal1 >>
+rect 46 -96 100 -80
+rect 46 -130 56 -96
+rect 90 -130 100 -96
+rect 46 -146 100 -130
+<< labels >>
+rlabel metal1 46 -146 100 -80 0 input
+port 1 nsew
+rlabel locali 100 120 134 160 0 out
+port 2 nsew
+rlabel locali 12 304 46 334 0 VDD
+port 3 nsew
+rlabel locali 12 -24 46 4 0 GND
+port 4 nsew
+<< end >>

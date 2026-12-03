@@ -1,0 +1,7 @@
+subcircuito,instancia,D,G,S,B,modelo,W_um,L_um
+and2_compact,xm1,x,a,vdd,vdd,sky130_fd_pr__pfet_01v8,0.42,0.15
+and2_compact,xm2,x,b,vdd,vdd,sky130_fd_pr__pfet_01v8,0.42,0.15
+and2_compact,xm3,z,x,vdd,vdd,sky130_fd_pr__pfet_01v8,0.42,0.15
+and2_compact,xm4,x,a,n,gnd,sky130_fd_pr__nfet_01v8,0.42,0.15
+and2_compact,xm5,n,b,gnd,gnd,sky130_fd_pr__nfet_01v8,0.42,0.15
+and2_compact,xm6,z,x,gnd,gnd,sky130_fd_pr__nfet_01v8,0.42,0.15

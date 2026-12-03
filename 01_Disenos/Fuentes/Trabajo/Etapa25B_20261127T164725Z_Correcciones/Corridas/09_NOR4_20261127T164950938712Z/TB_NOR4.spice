@@ -1,0 +1,46 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/09_NOR4_20261127T164950938712Z/TB_NOR4.sch
+**.subckt TB_NOR4
+xDUT VDD A Y 0 B C D NOR4
+VVDD VDD 0 1.8
+VA A 0 DC 0 PWL(0 0 160n 0.0 160.1n 1.8 320n 1.8 320.1n 0.0 340n 0.0 340.1n 1.8 360n 1.8 360.1n 0.0 500n 0.0)
+VB B 0 DC 0 PWL(0 0 80n 0.0 80.1n 1.8 240n 1.8 240.1n 0.0 380n 0.0 380.1n 1.8 400n 1.8 400.1n 0.0 500n 0.0)
+VC C 0 DC 0 PWL(0 0 40n 0.0 40.1n 1.8 120n 1.8 120.1n 0.0 200n 0.0 200.1n 1.8 280n 1.8 280.1n 0.0 420n 0.0 420.1n 1.8 440n 1.8
++ 440.1n 0.0 500n 0.0)
+VD D 0 DC 0 PWL(0 0 20n 0.0 20.1n 1.8 60n 1.8 60.1n 0.0 100n 0.0 100.1n 1.8 140n 1.8 140.1n 0.0 180n 0.0 180.1n 1.8 220n 1.8
++ 220.1n 0.0 260n 0.0 260.1n 1.8 300n 1.8 300.1n 0.0 460n 0.0 460.1n 1.8 480n 1.8 480.1n 0.0 500n 0.0)
+C_Y Y 0 10f
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.tran 10p 500n
+.save v(A) v(B) v(C) v(D) v(Y) v(VDD) i(VVDD)
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  NOR4.sym # of pins=7
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/09_NOR4_20261127T164950938712Z/NOR4.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/09_NOR4_20261127T164950938712Z/NOR4.sch
+.subckt NOR4 VDD A Y GND B C D
+*.ipin A
+*.ipin B
+*.opin Y
+*.ipin C
+*.iopin VDD
+*.iopin GND
+*.ipin D
+XM1 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM2 Y B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM3 net2 B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM5 net3 C net2 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1
+XM6 Y C GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM7 Y D net3 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM8 Y D GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.end

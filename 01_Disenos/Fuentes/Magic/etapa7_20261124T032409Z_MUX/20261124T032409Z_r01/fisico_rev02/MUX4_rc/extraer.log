@@ -1,0 +1,91 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa7_20261124T032409Z_MUX/scripts/extraer_rc.tcl" from command line.
+Cell MUX4 read from current working directory
+Scaled magic input cell MUX4 geometry by factor of 2
+Cell MUX2 read from current working directory
+Cell NAND2 read from current working directory
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  122.480 x 28.550  (-19.780, -5.400), ( 102.700,  23.150)  3496.804  
+lambda:   12248.00 x 2855.00  (-1978.00, -540.00), ( 10270.00,  2315.00)  34968040.00
+internal:  24496 x 5710    ( -3956, -1080 ), ( 20540,  4630 )  139872160 
+The current style is "ngspice()".
+Extracting MUX4_RC into MUX4_RC.ext:
+Processing MUX4_RC
+Processing cell MUX4_RC for resistance extraction.
+Extracting x_01.x_lo.B
+Extracting x_01.x_y.A
+Extracting x_01.x_y.B
+Extracting x_23.x_lo.B
+Extracting x_23.x_y.A
+Extracting x_23.x_y.B
+Extracting x_y.D0
+Extracting x_y.x_lo.B
+Extracting x_y.D1
+Extracting x_y.x_y.A
+Extracting x_y.x_y.B
+Extracting GND
+Extracting VDD
+Extracting D0
+Extracting D1
+Extracting S0
+Extracting D2
+Extracting D3
+Extracting S1
+Extracting Y
+Total Nets: 29
+Nets extracted: 20 (0.689655)
+Nets output: 2 (0.068966)
+Extracting x_01.x_lo.B
+Extracting x_01.x_y.A
+Extracting x_01.x_y.B
+Extracting x_23.x_lo.B
+Extracting x_23.x_y.A
+Extracting x_23.x_y.B
+Extracting x_y.D0
+Extracting x_y.x_lo.B
+Extracting x_y.D1
+Extracting x_y.x_y.A
+Extracting x_y.x_y.B
+Extracting a_680_n800#
+Extracting a_2550_n800#
+Extracting a_4420_n800#
+Extracting a_8280_n800#
+Extracting a_10150_n800#
+Extracting a_12020_n800#
+Extracting a_15880_n800#
+Extracting a_17750_n800#
+Extracting a_19620_n800#
+Extracting GND
+Extracting VDD
+Extracting D0
+Extracting D1
+Extracting S0
+Extracting D2
+Extracting D3
+Extracting S1
+Extracting Y
+Total Nets: 29
+Nets extracted: 29 (1.000000)
+Nets output: 29 (1.000000)
+off
+exttospice finished.

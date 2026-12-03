@@ -1,0 +1,88 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa10_20261124T043549Z_FULL_ADDER/scripts/extraer_rc.tcl" from command line.
+Cell FULL_ADDER read from current working directory
+Cell OR2 read from current working directory
+Cell HALF_ADDER read from current working directory
+Cell XOR2_CMOS read from current working directory
+Scaled magic input cell XOR2_CMOS geometry by factor of 2
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  223.010 x 38.280  (-14.180, -11.400), ( 208.830,  26.880)  8536.822  
+lambda:   22301.00 x 3828.00  (-1418.00, -1140.00), ( 20883.00,  2688.00)  85368224.00
+internal:  44602 x 7656    ( -2836, -2280 ), ( 41766,  5376 )  341472912 
+The current style is "ngspice()".
+Extracting FULL_ADDER_RC into FULL_ADDER_RC.ext:
+Processing FULL_ADDER_RC
+Processing cell FULL_ADDER_RC for resistance extraction.
+Extracting C1
+Extracting C2
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting S1
+Extracting a_22360_0#
+Extracting a_25560_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting a_28760_0#
+Extracting a_34900_0#
+Extracting a_38100_0#
+Extracting GND
+Extracting VDD
+Extracting A
+Extracting B
+Extracting Cin
+Extracting S
+Total Nets: 26
+Nets extracted: 19 (0.730769)
+Nets output: 8 (0.307692)
+Extracting C1
+Extracting C2
+Extracting a_9588_2730#
+Extracting a_9588_2918#
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting S1
+Extracting a_22360_0#
+Extracting a_25560_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting a_19200_0#
+Extracting a_19288_0#
+Extracting a_28760_0#
+Extracting a_34900_0#
+Extracting a_38100_0#
+Extracting a_41300_0#
+Extracting a_41388_0#
+Extracting GND
+Extracting VDD
+Extracting Cout
+Extracting A
+Extracting B
+Extracting Cin
+Extracting S
+Total Nets: 26
+Nets extracted: 26 (1.000000)
+Nets output: 26 (1.000000)
+off
+exttospice finished.

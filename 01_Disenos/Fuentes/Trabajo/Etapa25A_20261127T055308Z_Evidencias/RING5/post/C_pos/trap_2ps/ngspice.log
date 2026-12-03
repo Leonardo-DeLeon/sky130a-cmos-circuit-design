@@ -1,0 +1,169 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ring5 post c_pos
+
+binary raw file "ondas.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 73  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xosc.out.t2                           0.830061
+xosc.n5.t4                            0.831097
+xosc.gnd.t9                         0.00171349
+xosc.gnd.t8                        0.000232354
+xosc.n1.t0                            0.835495
+xosc.n5.t9                            0.831097
+xosc.vdd.t9                            1.79555
+xosc.vdd.t8                            1.79992
+xosc.n3.t1                            0.835507
+xosc.n2.t3                            0.831113
+xosc.vdd.t3                            1.79551
+xosc.vdd.t2                            1.79988
+xosc.out.t1                           0.830061
+xosc.n5.t2                            0.831097
+xosc.gnd.t7                         0.00172492
+xosc.gnd.t6                        0.000240074
+xosc.n4.t1                            0.835514
+xosc.n3.t3                             0.83112
+xosc.vdd.t5                            1.79549
+xosc.vdd.t4                            1.79986
+xosc.out.t0                           0.830061
+xosc.n5.t3                            0.831097
+xosc.gnd.t3                         0.00172112
+xosc.gnd.t2                        0.000238155
+xosc.out.t5                           0.836119
+xosc.n5.t7                            0.831097
+xosc.vdd.t13                           1.79546
+xosc.vdd.t12                           1.79983
+xosc.n3.t0                            0.829447
+xosc.n2.t2                            0.831113
+xosc.gnd.t1                         0.00166738
+xosc.gnd.t0                        0.000191989
+xosc.n5.t0                            0.829424
+xosc.n4.t2                            0.831127
+xosc.gnd.t11                        0.00170193
+xosc.gnd.t10                       0.000222677
+xosc.n5.t1                            0.835483
+xosc.n4.t3                            0.831127
+xosc.vdd.t1                            1.79547
+xosc.vdd.t0                            1.79985
+xosc.n2.t1                             0.82944
+xosc.n1.t2                            0.831106
+xosc.gnd.t13                        0.00164436
+xosc.gnd.t12                        0.00017182
+xosc.n4.t0                            0.829454
+xosc.n3.t2                             0.83112
+xosc.gnd.t5                         0.00168657
+xosc.gnd.t4                        0.000209165
+xosc.out.t4                           0.836119
+xosc.n5.t8                            0.831097
+xosc.vdd.t11                           1.79546
+xosc.vdd.t10                           1.79984
+xosc.n1.t1                            0.829432
+xosc.n5.t5                            0.831097
+xosc.gnd.t15                         0.0016176
+xosc.gnd.t14                       0.000151367
+xosc.n2.t0                            0.835502
+xosc.n1.t3                            0.831106
+xosc.vdd.t15                           1.79553
+xosc.vdd.t14                            1.7999
+xosc.out.t3                           0.836119
+xosc.n5.t6                            0.831097
+xosc.vdd.t7                            1.79545
+xosc.vdd.t6                            1.79983
+xosc.out.n3                           0.831733
+xosc.out.n1                           0.831733
+xosc.out.n0                           0.831733
+xosc.out.n2                           0.831733
+xosc.out.n4                           0.831733
+out                                   0.831733
+xosc.vdd.n19                            1.7999
+xosc.vdd.n17                           1.79988
+xosc.vdd.n12                           1.79986
+xosc.vdd.n11                           1.79985
+xosc.vdd.n9                            1.79984
+xosc.vdd.n4                            1.79983
+xosc.vdd.n3                            1.79983
+xosc.vdd.n2                            1.79983
+xosc.vdd.n5                            1.79983
+xosc.vdd.n8                            1.79984
+xosc.vdd.n10                           1.79985
+xosc.vdd.n13                           1.79986
+xosc.vdd.n16                           1.79988
+xosc.vdd.n18                            1.7999
+xosc.vdd.n20                           1.79993
+xosc.vdd.n6                            1.79989
+xosc.vdd.n21                           1.79999
+xosc.vdd.n0                            1.79996
+xosc.vdd.n15                           1.79994
+xosc.vdd.n14                           1.79992
+xosc.vdd.n1                            1.79991
+xosc.vdd.n7                             1.7999
+xosc.gnd.n20                       0.000133053
+xosc.gnd.n19                       0.000160992
+xosc.gnd.n17                       0.000182396
+xosc.gnd.n12                       0.000201358
+xosc.gnd.n11                        0.00021679
+xosc.gnd.n9                        0.000228425
+xosc.gnd.n4                         0.00023619
+xosc.gnd.n3                        0.000240073
+xosc.gnd.n2                        0.000241757
+xosc.gnd.n5                        0.000237875
+xosc.gnd.n8                        0.000230104
+xosc.gnd.n10                       0.000218438
+xosc.gnd.n13                       0.000202889
+xosc.gnd.n16                       0.000183456
+xosc.gnd.n18                       0.000160155
+xosc.gnd.n6                         0.00011683
+xosc.gnd.n7                        0.000109047
+xosc.gnd.n1                         9.7372e-05
+xosc.gnd.n14                       8.18049e-05
+xosc.gnd.n15                       6.23451e-05
+xosc.gnd.n0                        3.89915e-05
+xosc.gnd.n21                       1.17426e-05
+xosc.n4.n0                            0.831127
+xosc.n4                               0.831127
+xosc.n4.n1                            0.831127
+xosc.n3.n0                             0.83112
+xosc.n3                                0.83112
+xosc.n3.n1                             0.83112
+xosc.n2.n0                            0.831113
+xosc.n2                               0.831113
+xosc.n2.n1                            0.831113
+xosc.n1.n0                            0.831106
+xosc.n1                               0.831106
+xosc.n1.n1                            0.831106
+xosc.n5.n3                            0.831097
+xosc.n5.n2                            0.831097
+xosc.n5.n0                            0.831097
+xosc.n5.n1                            0.831097
+xosc.n5.n4                            0.831097
+xosc.n5                               0.831097
+vvdd#branch                        -5.1262e-05
+
+ Reference value :  6.75000e-10 Reference value :  1.54300e-09 Reference value :  2.35900e-09 Reference value :  3.04100e-09 Reference value :  4.08100e-09 Reference value :  5.15300e-09 Reference value :  6.22700e-09 Reference value :  7.08700e-09 Reference value :  8.10100e-09 Reference value :  8.72900e-09 Reference value :  9.71100e-09 Reference value :  1.04130e-08 Reference value :  1.10790e-08 Reference value :  1.18790e-08 Reference value :  1.27250e-08 Reference value :  1.37690e-08 Reference value :  1.46450e-08 Reference value :  1.56030e-08 Reference value :  1.64330e-08 Reference value :  1.73890e-08 Reference value :  1.80070e-08 Reference value :  1.88330e-08 Reference value :  1.95910e-08 Reference value :  2.05010e-08 Reference value :  2.15090e-08 Reference value :  2.24630e-08 Reference value :  2.34010e-08 Reference value :  2.43350e-08 Reference value :  2.53170e-08 Reference value :  2.63070e-08 Reference value :  2.72430e-08 Reference value :  2.79850e-08 Reference value :  2.87770e-08 Reference value :  2.96190e-08 Reference value :  3.03870e-08 Reference value :  3.13130e-08 Reference value :  3.22690e-08 Reference value :  3.30870e-08 Reference value :  3.40570e-08 Reference value :  3.50190e-08 Reference value :  3.57850e-08 Reference value :  3.64890e-08 Reference value :  3.74670e-08 Reference value :  3.80690e-08 Reference value :  3.89990e-08 Reference value :  3.98590e-08 Reference value :  4.07130e-08 Reference value :  4.12650e-08 Reference value :  4.18550e-08 Reference value :  4.27930e-08 Reference value :  4.37870e-08 Reference value :  4.47430e-08 Reference value :  4.56770e-08 Reference value :  4.66810e-08 Reference value :  4.76710e-08 Reference value :  4.85090e-08 Reference value :  4.93750e-08 Reference value :  5.01070e-08 Reference value :  5.08570e-08 Reference value :  5.16010e-08 Reference value :  5.26350e-08 Reference value :  5.36130e-08 Reference value :  5.43490e-08
+No. of Data Rows : 27520
+
+Total analysis time (seconds) = 2.08813
+
+Total elapsed time (seconds) = 10.334 
+
+Total DRAM available = 15851.121 MB.
+DRAM currently available = 13119.723 MB.
+Maximum ngspice program size =  417.770 MB.
+Current ngspice program size =  347.617 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.113 MB.
+

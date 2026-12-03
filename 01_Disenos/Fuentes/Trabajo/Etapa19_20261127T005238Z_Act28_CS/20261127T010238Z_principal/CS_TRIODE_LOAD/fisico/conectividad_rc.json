@@ -1,0 +1,53 @@
+{
+  "top": "CS_TRIODE_LOAD",
+  "orden_esquematico": [
+    "vin",
+    "vout",
+    "gnd",
+    "vdd",
+    "vload"
+  ],
+  "orden_rc": [
+    "vin",
+    "vout",
+    "gnd",
+    "vdd",
+    "vload"
+  ],
+  "dispositivos_DGSB": [
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "W_um": 10.0,
+      "L_um": 1.0,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vout",
+      "G": "vin",
+      "S": "gnd",
+      "B": "gnd"
+    },
+    {
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "W_um": 2.35,
+      "L_um": 1.0,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vout",
+      "G": "vload",
+      "S": "vdd",
+      "B": "vdd"
+    }
+  ],
+  "resistores": 219,
+  "capacitores": 54,
+  "nodos_por_red_al_reducir": {
+    "vin": 2,
+    "vout": 33,
+    "gnd": 83,
+    "vdd": 18,
+    "vload": 2
+  },
+  "rc_sha256": "d8421d7c0ee5e8f1a49d2dec66b22d6e4d127caeba50f275c2f32efa270a649d"
+}

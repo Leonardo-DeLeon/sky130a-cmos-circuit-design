@@ -1,0 +1,11 @@
+transition,offset_ns,capture,effective,clean,path
+asertar,-5,0000,nuevo,True,reset_asertar_-5
+asertar,-3,0000,nuevo,True,reset_asertar_-3
+asertar,-1.5,0010,anterior,True,reset_asertar_-1.5
+asertar,0,0010,anterior,True,reset_asertar_0
+asertar,1.5,0010,anterior,True,reset_asertar_1.5
+liberar,-5,0001,nuevo,True,reset_liberar_-5
+liberar,-3,0001,nuevo,True,reset_liberar_-3
+liberar,-1.5,0000,anterior,True,reset_liberar_-1.5
+liberar,0,0000,anterior,True,reset_liberar_0
+liberar,1.5,0000,anterior,True,reset_liberar_1.5

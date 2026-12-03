@@ -1,0 +1,77 @@
+
+Note: Compatibility modes selected: hs a
+
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+
+Circuit: ** sch_path: @XSCHEM_HISTORICO@/analogicos_sky130/opamp_1stage/opamp_1stage_test.sch
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Current directory: @XSCHEM_HISTORICO@/Analogicos_SKY130/OPAMP_1STAGE
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+binary raw file "op.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1001
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 901
+binary raw file "ac.raw"
+gain_1k             =  4.13013e+01
+Graficas omitidas en modo batch
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+nx                                    0.627233
+vdd                                        1.8
+vout                                  0.900003
+vinp                                   1.10144
+tail                                  0.335132
+vinn                                   1.09856
+vbias                                 0.805143
+vcm                                        1.1
+vdiff                                0.0028825
+eminus#branch                                0
+eplus#branch                                 0
+vdiff#branch                                 0
+vcm#branch                                   0
+vdd#branch                        -6.07489e-05
+
+
+No. of Data Rows : 25008
+binary raw file "tran.raw"
+input_pp            =  1.00000e-04 from=  2.00000e-03 to=  5.00000e-03
+output_pp           =  1.16159e-02 from=  2.00000e-03 to=  5.00000e-03
+av_pp = 1.161592116159e+02
+Fourier analysis for v(vout):
+  No. Harmonics: 10, THD: 0.101471 %, Gridsize: 200, Interpolation Degree: 1, No. Periods: 1
+
+Harmonic Frequency         Magnitude         Phase             Norm. Mag         Norm. Phase      
+-------- ---------         ---------         -----             ---------         -----------      
+ 0       0                 0.900009355369    0                 0                 0                
+ 1       1000              0.00580798713287  -0.14877398584    1                 0                
+ 2       2000              5.8933566484e-06  -90.598235447     0.00101469864061  -90.449461461    
+ 3       3000              2.93906149141e-08 -0.83367853388    5.06037879247e-06 -0.68490454804   
+ 4       4000              5.6483919425e-10  -91.190037435     9.72521428385e-08 -91.041263449    
+ 5       5000              5.87593266256e-10 -153.13630361     1.0116986364e-07  -152.98752962    
+ 6       6000              5.06160888064e-10 110.910777311     8.71491063055e-08 111.059551296    
+ 7       7000              4.76999376109e-10 176.152823779     8.21281737023e-08 176.301597764    
+ 8       8000              4.60914264596e-10 76.1529090135     7.93586924439e-08 76.3016829993    
+ 9       9000              2.87946282139e-10 154.448097024     4.95776377515e-08 154.596871009    
+
+Graficas omitidas en modo batch
+Note: Simulation executed from .control section 

@@ -1,0 +1,209 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/scripts/extraer_rc.tcl" from command line.
+Cell RCA4 read from current working directory
+Cell FULL_ADDER read from current working directory
+Cell OR2 read from current working directory
+Cell HALF_ADDER read from current working directory
+Cell XOR2_CMOS read from current working directory
+Scaled magic input cell XOR2_CMOS geometry by factor of 2
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  913.010 x 47.550  (-14.180, -11.400), ( 898.830,  36.150)  43413.625 
+lambda:   91301.00 x 4755.00  (-1418.00, -1140.00), ( 89883.00,  3615.00)  434136256.00
+internal: 182602 x 9510    ( -2836, -2280 ), ( 179766,  7230 )  1736545020
+The current style is "ngspice()".
+Extracting RCA4_RC into RCA4_RC.ext:
+Processing RCA4_RC
+Processing cell RCA4_RC for resistance extraction.
+Extracting xFA0.C1
+Extracting xFA0.C2
+Extracting xFA1.C1
+Extracting xFA1.C2
+Extracting xFA2.C1
+Extracting xFA2.C2
+Extracting xFA3.C1
+Extracting xFA3.C2
+Extracting C1
+Extracting C2
+Extracting C3
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting xFA0.S1
+Extracting a_22360_0#
+Extracting a_25560_0#
+Extracting a_46260_0#
+Extracting a_49460_0#
+Extracting xFA1.S1
+Extracting a_68360_0#
+Extracting a_71560_0#
+Extracting a_92260_0#
+Extracting a_95460_0#
+Extracting xFA2.S1
+Extracting a_114360_0#
+Extracting a_117560_0#
+Extracting a_138260_0#
+Extracting a_141460_0#
+Extracting xFA3.S1
+Extracting a_160360_0#
+Extracting a_163560_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting a_28760_0#
+Extracting a_34900_0#
+Extracting a_38100_0#
+Extracting a_52660_0#
+Extracting a_58800_0#
+Extracting a_62000_0#
+Extracting a_74760_0#
+Extracting a_80900_0#
+Extracting a_84100_0#
+Extracting a_98660_0#
+Extracting a_104800_0#
+Extracting a_108000_0#
+Extracting a_120760_0#
+Extracting a_126900_0#
+Extracting a_130100_0#
+Extracting a_144660_0#
+Extracting a_150800_0#
+Extracting a_154000_0#
+Extracting a_166760_0#
+Extracting a_172900_0#
+Extracting a_176100_0#
+Extracting GND
+Extracting VDD
+Extracting A0
+Extracting B0
+Extracting Cin
+Extracting A1
+Extracting B1
+Extracting A2
+Extracting B2
+Extracting A3
+Extracting B3
+Extracting S0
+Extracting S1
+Extracting S2
+Extracting S3
+Total Nets: 95
+Nets extracted: 70 (0.736842)
+Nets output: 29 (0.305263)
+Extracting xFA0.C1
+Extracting xFA0.C2
+Extracting a_9588_2730#
+Extracting xFA1.C1
+Extracting xFA1.C2
+Extracting a_55588_2730#
+Extracting xFA2.C1
+Extracting xFA2.C2
+Extracting a_101588_2730#
+Extracting xFA3.C1
+Extracting xFA3.C2
+Extracting a_147588_2730#
+Extracting a_9588_2918#
+Extracting C1
+Extracting a_55588_2918#
+Extracting C2
+Extracting a_101588_2918#
+Extracting C3
+Extracting a_147588_2918#
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting xFA0.S1
+Extracting a_22360_0#
+Extracting a_25560_0#
+Extracting a_46260_0#
+Extracting a_49460_0#
+Extracting xFA1.S1
+Extracting a_68360_0#
+Extracting a_71560_0#
+Extracting a_92260_0#
+Extracting a_95460_0#
+Extracting xFA2.S1
+Extracting a_114360_0#
+Extracting a_117560_0#
+Extracting a_138260_0#
+Extracting a_141460_0#
+Extracting xFA3.S1
+Extracting a_160360_0#
+Extracting a_163560_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting a_19200_0#
+Extracting a_19288_0#
+Extracting a_28760_0#
+Extracting a_34900_0#
+Extracting a_38100_0#
+Extracting a_41300_0#
+Extracting a_41388_0#
+Extracting a_52660_0#
+Extracting a_58800_0#
+Extracting a_62000_0#
+Extracting a_65200_0#
+Extracting a_65288_0#
+Extracting a_74760_0#
+Extracting a_80900_0#
+Extracting a_84100_0#
+Extracting a_87300_0#
+Extracting a_87388_0#
+Extracting a_98660_0#
+Extracting a_104800_0#
+Extracting a_108000_0#
+Extracting a_111200_0#
+Extracting a_111288_0#
+Extracting a_120760_0#
+Extracting a_126900_0#
+Extracting a_130100_0#
+Extracting a_133300_0#
+Extracting a_133388_0#
+Extracting a_144660_0#
+Extracting a_150800_0#
+Extracting a_154000_0#
+Extracting a_157200_0#
+Extracting a_157288_0#
+Extracting a_166760_0#
+Extracting a_172900_0#
+Extracting a_176100_0#
+Extracting a_179300_0#
+Extracting a_179388_0#
+Extracting GND
+Extracting VDD
+Extracting Cout
+Extracting A0
+Extracting B0
+Extracting Cin
+Extracting A1
+Extracting B1
+Extracting A2
+Extracting B2
+Extracting A3
+Extracting B3
+Extracting S0
+Extracting S1
+Extracting S2
+Extracting S3
+Total Nets: 95
+Nets extracted: 95 (1.000000)
+Nets output: 95 (1.000000)
+off
+exttospice finished.

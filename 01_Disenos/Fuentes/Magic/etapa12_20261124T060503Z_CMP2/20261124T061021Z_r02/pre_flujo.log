@@ -1,0 +1,122 @@
++ date -u +%FT%TZ
+2026-11-24T06:10:21Z
++ env -u DISPLAY /usr/local/bin/xschem -x -v
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
++ /usr/local/bin/ngspice -v
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
++ for cell in CMP2 TB_CMP2
++ subckt=0
++ [[ CMP2 == CMP2 ]]
++ subckt=1
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/diseno/xschemrc --tcl 'set top_is_subckt 1' -o @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/20261124T061021Z_r02 @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/diseno/CMP2.sch
++ printf 'Xschem %s exit=%s\n' CMP2 0
++ test 0 -eq 0
++ test -s CMP2.spice
++ for cell in CMP2 TB_CMP2
++ subckt=0
++ [[ TB_CMP2 == CMP2 ]]
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/diseno/xschemrc --tcl 'set top_is_subckt 0' -o @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/20261124T061021Z_r02 @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/diseno/TB_CMP2.sch
++ printf 'Xschem %s exit=%s\n' TB_CMP2 0
++ test 0 -eq 0
++ test -s TB_CMP2.spice
++ python3 -B @MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/scripts/banco.py pre CMP2.spice
++ benches=(CMP2_pre_dc CMP2_pre_tran_{00,01,02,03} TB_CMP2)
++ pids=()
++ failed=0
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ run_bench CMP2_pre_dc
++ for bench in "${benches[@]}"
++ local bench=CMP2_pre_dc code=0 log=CMP2_pre_dc_ngspice.log wave=CMP2_pre_dc
++ /usr/local/bin/ngspice -n -b CMP2_pre_dc.spice
++ run_bench CMP2_pre_tran_00
++ local bench=CMP2_pre_tran_00 code=0 log=CMP2_pre_tran_00_ngspice.log wave=CMP2_pre_tran_00
++ pids+=("$!")
++ /usr/local/bin/ngspice -n -b CMP2_pre_tran_00.spice
++ for bench in "${benches[@]}"
++ run_bench CMP2_pre_tran_01
++ local bench=CMP2_pre_tran_01 code=0 log=CMP2_pre_tran_01_ngspice.log wave=CMP2_pre_tran_01
++ pids+=("$!")
++ /usr/local/bin/ngspice -n -b CMP2_pre_tran_01.spice
++ for bench in "${benches[@]}"
++ run_bench CMP2_pre_tran_02
++ local bench=CMP2_pre_tran_02 code=0 log=CMP2_pre_tran_02_ngspice.log wave=CMP2_pre_tran_02
++ /usr/local/bin/ngspice -n -b CMP2_pre_tran_02.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for i in "${!pids[@]}"
++ run_bench TB_CMP2
++ wait 29
++ local bench=TB_CMP2 code=0 log=TB_CMP2_ngspice.log wave=TB_CMP2
++ /usr/local/bin/ngspice -n -b TB_CMP2.spice
++ run_bench CMP2_pre_tran_03
++ local bench=CMP2_pre_tran_03 code=0 log=CMP2_pre_tran_03_ngspice.log wave=CMP2_pre_tran_03
++ /usr/local/bin/ngspice -n -b CMP2_pre_tran_03.spice
++ printf 'Ngspice %s exit=%s\n' CMP2_pre_dc 0
++ test 0 -eq 0
++ [[ CMP2_pre_dc == TB_CMP2 ]]
++ test -s CMP2_pre_dc.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP2_pre_dc_ngspice.log
++ cat CMP2_pre_dc.codigo.txt
++ for i in "${!pids[@]}"
++ wait 30
++ printf 'Ngspice %s exit=%s\n' CMP2_pre_tran_03 0
++ test 0 -eq 0
++ [[ CMP2_pre_tran_03 == TB_CMP2 ]]
++ test -s CMP2_pre_tran_03.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP2_pre_tran_03_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP2_pre_tran_02 0
++ test 0 -eq 0
++ [[ CMP2_pre_tran_02 == TB_CMP2 ]]
++ test -s CMP2_pre_tran_02.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP2_pre_tran_02_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP2_pre_tran_01 0
++ test 0 -eq 0
++ [[ CMP2_pre_tran_01 == TB_CMP2 ]]
++ test -s CMP2_pre_tran_01.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP2_pre_tran_01_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP2_pre_tran_00 0
++ test 0 -eq 0
++ [[ CMP2_pre_tran_00 == TB_CMP2 ]]
++ test -s CMP2_pre_tran_00.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP2_pre_tran_00_ngspice.log
++ cat CMP2_pre_tran_00.codigo.txt
++ for i in "${!pids[@]}"
++ wait 31
++ cat CMP2_pre_tran_01.codigo.txt
++ for i in "${!pids[@]}"
++ wait 33
++ cat CMP2_pre_tran_02.codigo.txt
++ for i in "${!pids[@]}"
++ wait 35
++ cat CMP2_pre_tran_03.codigo.txt
++ for i in "${!pids[@]}"
++ wait 38
++ printf 'Ngspice %s exit=%s\n' TB_CMP2 0
++ test 0 -eq 0
++ [[ TB_CMP2 == TB_CMP2 ]]
++ wave=TB_CMP2_tran
++ test -s TB_CMP2_tran.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' TB_CMP2_ngspice.log
++ cat TB_CMP2.codigo.txt
++ test 0 -eq 0
++ date -u +%FT%TZ
+2026-11-24T06:10:54Z

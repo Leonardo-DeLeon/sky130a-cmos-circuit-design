@@ -1,0 +1,7 @@
+* NGSPICE file created from CS_TRIODE_LOAD.ext - technology: sky130A
+
+.subckt CS_TRIODE_LOAD VIN VOUT GND VDD VLOAD
+X0 VOUT VLOAD VDD VDD sky130_fd_pr__pfet_01v8 ad=1.175 pd=5.7 as=1.175 ps=5.7 w=2.35 l=1
+X1 VOUT VIN GND GND sky130_fd_pr__nfet_01v8 ad=5 pd=21 as=5 ps=21 w=10 l=1
+.ends
+

@@ -1,0 +1,10 @@
+Ngspice transitorio desde Xschem
+.control
+set num_threads=1
+source TB_NOR4.spice
+run
+set filetype=binary
+write ondas.raw
+quit
+.endc
+.end

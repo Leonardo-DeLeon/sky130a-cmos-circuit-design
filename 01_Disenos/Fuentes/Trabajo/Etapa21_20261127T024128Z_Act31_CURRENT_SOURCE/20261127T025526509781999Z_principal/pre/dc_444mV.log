@@ -1,0 +1,18 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: actividad 31 dc
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 1801
+binary raw file "dc_444mV.raw"
+ngspice-47 done

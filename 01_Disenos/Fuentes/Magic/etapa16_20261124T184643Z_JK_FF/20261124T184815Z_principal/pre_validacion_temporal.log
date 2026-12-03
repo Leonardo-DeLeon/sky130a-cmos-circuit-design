@@ -1,0 +1,1 @@
+pre all {'flancos': 17, 'filas_excitacion': 8, 'toggles': 6, 'arranques': 2, 'cambios_entradas_por_fase': {'j': {'HIGH': 10, 'LOW': 35}, 'k': {'HIGH': 10, 'LOW': 37}}, 'pulsos_internos': 3, 'secuencia': [0, 0, 1, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 0, 0, 1, 1], 'puntos_temporales': 268}

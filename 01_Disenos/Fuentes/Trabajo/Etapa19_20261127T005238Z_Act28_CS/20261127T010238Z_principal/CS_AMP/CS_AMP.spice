@@ -1,0 +1,6 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_AMP.sch
+.subckt CS_AMP VIN VOUT GND
+*.PININFO VIN:I VOUT:O GND:B
+XM1 VOUT VIN GND GND sky130_fd_pr__nfet_01v8 L=1 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58 nrd=0.028999999999999998
++ nrs=0.028999999999999998 sa=0 sb=0 sd=0 mult=1
+.ends

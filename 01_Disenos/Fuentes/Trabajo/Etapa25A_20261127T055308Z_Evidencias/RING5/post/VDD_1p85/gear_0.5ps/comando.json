@@ -1,0 +1,17 @@
+{
+  "cwd": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/RING5/post/VDD_1p85/gear_0.5ps",
+  "command": [
+    "/usr/local/bin/ngspice",
+    "-n",
+    "-b",
+    "-r",
+    "ondas.raw",
+    "banco.spice"
+  ],
+  "PDK_ROOT": "/usr/local/share/pdk",
+  "PDK": "sky130A",
+  "entrada_sha256": "8a5402fcdf940c7fe09a0696eea1782d6e9710acc1a4b6fc71c009e2badf9605",
+  "utc": "2026-11-27T05:58:08.417783+00:00",
+  "duracion_s": 20.57316,
+  "codigo": 0
+}

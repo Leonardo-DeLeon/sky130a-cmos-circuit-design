@@ -1,0 +1,68 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/TB_OR2.sch
+**.subckt TB_OR2
+xDUT A B Y VDD 0 OR2
+VVDD VDD 0 1.8
+VA A 0 DC 0 PWL(0 0 40n 0 40.1n 1.8 80n 1.8 80.1n 0 100n 0)
+VB B 0 DC 0 PWL(0 0 20n 0 20.1n 1.8 60n 1.8 60.1n 0 100n 0)
+C_Y Y 0 10f
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.tran 10p 100n
+.save v(A) v(B) v(Y) v(VDD) i(VVDD)
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  OR2.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/OR2.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/OR2.sch
+.subckt OR2 A B Y VDD GND
+*.ipin A
+*.ipin B
+*.opin Y
+*.iopin VDD
+*.iopin GND
+xNOR A B NOR_OUT VDD GND NOR2_COMPACT
+xINV NOR_OUT VDD GND Y inver
+.ends
+
+
+* expanding   symbol:  NOR2_COMPACT.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/NOR2_COMPACT.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/NOR2_COMPACT.sch
+.subckt NOR2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 Z A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 Z B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/05_OR2_20261127T164950930035Z/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.GLOBAL VDD
+.end

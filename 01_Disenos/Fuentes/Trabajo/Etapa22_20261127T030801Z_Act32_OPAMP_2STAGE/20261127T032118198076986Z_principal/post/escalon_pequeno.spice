@@ -1,0 +1,25 @@
+OPAMP_2STAGE post escalon_pequeno
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "../fisico/OPAMP_2STAGE_RC_sim.spice"
+.temp 27
+.options klu reltol=1e-6 abstol=1e-15 vntol=1e-9
+VDD vdd 0 DC 1.8 AC 0
+IREF vdd iref 4u
+CL vout 0 100f
+XDUT vinp vinn vout vdd 0 iref OPAMP_2STAGE
+VINPUT vinp 0 PULSE(1.02 1.04 0.5u 0.2n 0.2n 1u 2u)
+VFB vinn vout 0
+
+.nodeset v(vout)=1.03 v(xdut.n1)=0.64 v(xdut.tail)=0.3
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=13
+save v(vinp) v(vinn) v(vout) v(xdut.n1) v(xdut.nx) v(xdut.tail) v(iref) i(vdd)
+tran .25n 2.45u 0 .25n
+wrdata escalon_pequeno.tsv v(vinp) v(vout) v(xdut.n1) i(vdd)
+write escalon_pequeno.raw v(vinp) v(vout) v(xdut.n1) i(vdd)
+quit
+.endc
+.end

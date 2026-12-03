@@ -1,0 +1,27 @@
+dependencia,version,ubicacion_actual,script_utiliza,funcion,instalacion,alternativa_independiente,caracter
+Python base,3.8.10,/usr/bin/python3,"circuitos; DEC38; Act29, 31, 32, 33","visor, análisis estándar y generación",intérprete Ubuntu existente,SKY130_PYTHON,obligatorio para visor/recetas
+CPython gráficos,3.12.12,Entorno_local/interpretes/cpython312,"graficar.py en 29, 31, 32 y 33; caracterizar.py en 32; simular.py en 33",ABI compatible,distribución local o Python instalable aparte,SKY130_MPL_PYTHON en venv de gráficas,obligatorio para esos flujos completos
+NumPy,2.5.5,Entorno_local/graficas; histórico proyecto externo omitido/.venv,caracterizar.py y simular.py; graficar.py,cálculo eléctrico y gráficas,requirements-graficas.txt offline,venv dedicado,obligatorio para pasos indicados
+Matplotlib,3.11.2,Entorno_local/graficas; histórico proyecto externo omitido/.venv,graficar.py; caracterizar.py en 32,renderizado Agg,requirements-graficas.txt offline,venv dedicado,obligatorio para renderizar
+CPython GDS,3.13.18,Entorno_local/interpretes/cpython313,inspeccionar_gds.py,ABI compatible con la rueda local KLayout,distribución Python local,SKY130_KLAYOUT_PYTHON en venv GDS,obligatorio para la API en el flujo completo
+KLayout API,0.30.14,Entorno_local/gds; histórico proyecto externo omitido/.tools,"inspeccionar_gds.py; DEC38, 29, 31, 32, 33","geometría, jerarquía y render",requirements-gds.txt offline,venv GDS dedicado,obligatorio para inspección API
+KLayout GUI Windows,0.30.12 histórico,@WINDOWS_HISTORICO@/AppData/Roaming/KLayout/klayout_app.exe,"klayout_windows.sh, klayout.sh, visor",inspección gráfica,instalación Windows aparte,KLAYOUT_EXE de usuario o KLayout nativo Linux,opcional para flujo programático
+WSL interop,sesión WSL2,"wslpath, cmd.exe, powershell.exe",visor GUI Windows y detección de escritorio,ejecución Windows y conversión de nombres,activar interop en entorno WSL fuera de sandbox,API Linux para inspección; GUI nativa Linux,opcional para consulta; obligatorio para GUI Windows
+WSLg / X11,sin conexión en sesión,DISPLAY / socket X0,"circuitos, Xschem, Magic",GUI,instalación/capacidad de sesión,"ejecución gráfica de otra sesión, o modo batch acreditado",opcional para cálculos
+PDK SKY130A,open_pdks 1.0.607 / 1fa8856ba7699464219b3c76b5345153ae191149,/usr/local/share/pdk/sky130A,todas las actividades EDA,"modelos, reglas, símbolos, capas y setup",instalación PDK existente,PDK_ROOT configurable y huellas por revisión,obligatorio
+Xschem,3.4.8RC,/usr/local/bin/xschem,netlist y esquemáticos,captura y netlist,herramienta EDA instalada aparte,SKY130_XSCHEM,obligatorio en netlist
+Ngspice,47,/usr/local/bin/ngspice,bancos pre/post; scripts auxiliares,simulación,herramienta EDA instalada aparte,SKY130_NGSPICE,obligatorio en simulación
+Magic,8.3.681,/usr/local/bin/magic,"DRC, extracción y GDSII",verificación de diseño,herramienta EDA instalada aparte,SKY130_MAGIC,obligatorio en cierre físico
+Netgen,1.5.323,/usr/local/bin/netgen,LVS,contraste de conectividad y propiedades,herramienta EDA instalada aparte,SKY130_NETGEN,obligatorio en LVS
+Bash / coreutils / ripgrep,sistema,PATH /usr/bin,automatización histórica y copias,"fecha, huellas, lectura y verificación",herramientas de distribución Linux,PATH y rutas configurables,obligatorio para recetas
+Scripts auxiliares,según SHA de revisión,08_Scripts y unidades de origen,"caracterizar, medicion, comparar, graficar, inspeccionar, verificar_rc",pre/post y verificación técnica,"copias de actividad, sin paquetes globales",ejecutar desde directorio fechado,obligatorio según receta
+Temporales de consulta,por sesión,tempfile / TMPDIR,circuitos y renderizadores,copias y capturas aisladas,filesystem Linux escribible,SKY130_RUNS para resultados persistentes,obligatorio disponer de escritura local
+contourpy,1.4.0,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+cycler,0.12.1,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+fonttools,4.68.0,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+kiwisolver,1.5.1,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+packaging,26.4,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+pillow,13.0.0,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+pyparsing,3.3.3,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+python-dateutil,4.0.0,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas
+tzdata,2026.6,Entorno_local/graficas,Matplotlib y su cadena de dependencias,dependencia transitiva,requirements-graficas.txt offline,venv dedicado,obligatorio al instalar gráficas

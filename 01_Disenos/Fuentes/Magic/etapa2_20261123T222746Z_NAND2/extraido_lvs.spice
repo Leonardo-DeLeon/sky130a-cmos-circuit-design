@@ -1,0 +1,9 @@
+* NGSPICE file created from NAND2.ext - technology: sky130A
+
+.subckt NAND2 A B Z VDD GND
+X0 Z B VDD VDD sky130_fd_pr__pfet_01v8 ad=1.7 pd=5.7 as=1.7 ps=5.7 w=2 l=0.3
+X1 GND B a_680_n800# GND sky130_fd_pr__nfet_01v8 ad=1.8 pd=7.2 as=1.8 ps=4.2 w=3 l=0.3
+X2 Z A VDD VDD sky130_fd_pr__pfet_01v8 ad=1.7 pd=5.7 as=1.7 ps=5.7 w=2 l=0.3
+X3 a_680_n800# A Z GND sky130_fd_pr__nfet_01v8 ad=1.8 pd=4.2 as=1.8 ps=7.2 w=3 l=0.3
+.ends
+

@@ -1,0 +1,43 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ring5 pre c_pos
+
+binary raw file "ondas.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 9  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xosc.n1                               0.831729
+xosc.n5                               0.831729
+xosc.n2                               0.831729
+xosc.n3                               0.831729
+xosc.n4                               0.831729
+out                                   0.831729
+vvdd#branch                       -5.29314e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.71000e-10 Reference value :  8.63000e-10 Reference value :  1.71100e-09 Reference value :  1.74500e-09 Reference value :  3.56500e-09 Reference value :  5.09500e-09 Reference value :  6.82900e-09 Reference value :  8.31700e-09 Reference value :  1.00150e-08 Reference value :  1.17890e-08 Reference value :  1.37430e-08 Reference value :  1.58570e-08 Reference value :  1.78770e-08 Reference value :  1.96730e-08 Reference value :  2.17490e-08 Reference value :  2.38770e-08 Reference value :  2.59770e-08 Reference value :  2.79510e-08 Reference value :  3.00990e-08 Reference value :  3.22210e-08 Reference value :  3.43470e-08 Reference value :  3.65650e-08 Reference value :  3.87170e-08 Reference value :  4.04230e-08 Reference value :  4.24050e-08 Reference value :  4.46470e-08 Reference value :  4.66630e-08 Reference value :  4.86050e-08 Reference value :  5.06350e-08 Reference value :  5.27310e-08 Reference value :  5.48270e-08
+No. of Data Rows : 27520
+
+Total analysis time (seconds) = 1.10931
+
+Total elapsed time (seconds) = 10.652 
+
+Total DRAM available = 15851.121 MB.
+DRAM currently available = 13793.152 MB.
+Maximum ngspice program size =  417.762 MB.
+Current ngspice program size =  346.977 MB.
+
+Shared ngspice pages =   10.500 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.105 MB.
+

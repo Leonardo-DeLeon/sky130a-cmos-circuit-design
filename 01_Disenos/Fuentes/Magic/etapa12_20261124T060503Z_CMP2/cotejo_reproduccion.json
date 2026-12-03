@@ -1,0 +1,141 @@
+{
+  "artefactos_identicos": [
+    "CMP2.spice",
+    "TB_CMP2.spice",
+    "CMP2_lvs.out",
+    "CMP2_lvs.spice",
+    "control_fisico.json",
+    "DC pre/post",
+    "banco Xschem",
+    "est\u00edmulos"
+  ],
+  "gds_sha_original": "60f3e68f8da5cd092e65d7f4fd5c6bf952fc2cc5562e93294bbfcc4c2d42b217",
+  "gds_sha_reproduccion": "e4aafee9b86ab544f6fbd874fec2f82d521916d07783b6cfd83ec716901b866d",
+  "gds_registros": 6450,
+  "gds_geometria_y_jerarquia_identicas": true,
+  "redondeos_cap_RC": 1,
+  "delta_max_cap_RC_fF": 1e-05,
+  "diferencias_maximas_metricas": {
+    "CMP2_pre_medidas.csv": {
+      "min_V": 0.0,
+      "max_V": 0.0,
+      "asentamiento_ps": 0.0,
+      "retardo_ps": 0.0
+    },
+    "CMP2_pre_onehot.csv": {
+      "inicio_ps": 0.0,
+      "fin_ps": 0.0,
+      "ancho_ps": 0.0
+    },
+    "CMP2_pre_cruces.csv": {
+      "ps": 0.0
+    },
+    "CMP2_pre_glitches.csv": {
+      "inicio_ps": 0.0,
+      "fin_ps": 0.0,
+      "ancho_ps": 0.0,
+      "amplitud_V": 0.0,
+      "extremo_V": 0.0
+    },
+    "CMP2_post_medidas.csv": {
+      "min_V": 6.363399984721241e-08,
+      "max_V": 9.791999877606372e-09,
+      "asentamiento_ps": 0.0002475515939295292,
+      "retardo_ps": 0.00013875705190002918
+    },
+    "CMP2_post_onehot.csv": {
+      "inicio_ps": 7.99132976680994e-05,
+      "fin_ps": 0.00013893365394324064,
+      "ancho_ps": 0.0001397654414176941
+    },
+    "CMP2_post_cruces.csv": {
+      "ps": 0.00013893365394324064
+    },
+    "CMP2_post_glitches.csv": {
+      "inicio_ps": 8.317874744534492e-07,
+      "fin_ps": 0.00013893365394324064,
+      "ancho_ps": 0.0001397654414176941,
+      "amplitud_V": 6.759313775361875e-09,
+      "extremo_V": 6.759313800027474e-09
+    }
+  },
+  "ondas": {
+    "CMP2_pre_tran_00.tsv": {
+      "identico": true
+    },
+    "CMP2_pre_tran_01.tsv": {
+      "identico": true
+    },
+    "CMP2_pre_tran_02.tsv": {
+      "identico": true
+    },
+    "CMP2_pre_tran_03.tsv": {
+      "identico": true
+    },
+    "CMP2_post_tran_00.tsv": {
+      "identico": false,
+      "muestras": 112338,
+      "delta_max": {
+        "time": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.5257199992291248e-07,
+        "v(EQ)": 1.4570599993213307e-07,
+        "v(LT)": 1.2859199993719983e-07,
+        "v(xdut.e1)": 9.631619990457807e-08,
+        "v(xdut.e0)": 1.5792910000589355e-09
+      }
+    },
+    "CMP2_post_tran_01.tsv": {
+      "identico": false,
+      "muestras": 112338,
+      "delta_max": {
+        "time": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.3468264999788593e-07,
+        "v(EQ)": 1.5742900005832894e-07,
+        "v(LT)": 1.2951200001332097e-07,
+        "v(xdut.e1)": 9.681319995680226e-08,
+        "v(xdut.e0)": 1.6340000463799242e-09
+      }
+    },
+    "CMP2_post_tran_02.tsv": {
+      "identico": false,
+      "muestras": 112554,
+      "delta_max": {
+        "time": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.5278300002918854e-07,
+        "v(EQ)": 1.5738299996570504e-07,
+        "v(LT)": 6.252089999880805e-08,
+        "v(xdut.e1)": 9.685480001353497e-08,
+        "v(xdut.e0)": 1.6319998685787596e-09
+      }
+    },
+    "CMP2_post_tran_03.tsv": {
+      "identico": false,
+      "muestras": 112530,
+      "delta_max": {
+        "time": 0.0,
+        "v(A1)": 0.0,
+        "v(A0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B0)": 0.0,
+        "v(GT)": 1.3181790000510452e-07,
+        "v(EQ)": 2.2039780999804498e-08,
+        "v(LT)": 8.303059995107276e-08,
+        "v(xdut.e1)": 9.556860003367973e-08,
+        "v(xdut.e0)": 1.5535089998262863e-09
+      }
+    }
+  },
+  "inventario_KLayout_identico": true
+}

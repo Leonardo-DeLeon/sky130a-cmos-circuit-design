@@ -1,0 +1,102 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · RING5 · cinco etapas y buffer integrado
+Revisión  20261127T035756447924365Z_principal
+Diseño  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5
+Resultados  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal
+Esquemático Xschem  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/RING5.sch
+Layout Magic  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/fisico/RING5.mag
+Nominal. TT, 1.8 V, 27 °C. 10 fF en OUT en el ensayo nominal.
+Alcance. OUT pierde excursión lógica a 50 y 100 fF. H-25A-01 abierto con clasificación B.
+RING5 sostuvo 1.477865 GHz post-layout RC, periodo de 676.652 ps y retardo medio de 67.665 ps a TT, 1.8 V, 27 °C y 10 fF. DRC cero, LVS único, KLayout, reimportación y reproducción independiente conformes.
+
+=== 33 · Oscilador en anillo [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+  0) Regresar
+Elige una opción: 
+=== Evidencias de los ocho pasos del PDF ===
+  1) Xschem
+  2) Ngspice pre-layout
+  3) Layout Magic
+  4) DRC
+  5) Extracción
+  6) Ngspice post-layout
+  7) LVS Netgen
+  8) GDSII e inspección KLayout
+  0) Volver
+Elige una opción: 
+=== 33 · Oscilador en anillo [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+  0) Regresar
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

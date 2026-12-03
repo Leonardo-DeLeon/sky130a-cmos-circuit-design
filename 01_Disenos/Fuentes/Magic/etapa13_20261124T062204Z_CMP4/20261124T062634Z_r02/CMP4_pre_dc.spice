@@ -1,0 +1,3352 @@
+CMP4 pre TT 27 C 1.8 V
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "CMP4_pre.inc"
+VVDD VDD 0 1.8
+xDUT A3 A2 A1 A0 B3 B2 B1 B0 GT EQ LT VDD 0 CMP4
+CLGT GT 0 10f
+CLEQ EQ 0 10f
+CLLT LT 0 10f
+VA3 A3 0 0
+VA2 A2 0 0
+VA1 A1 0 0
+VA0 A0 0 0
+VB3 B3 0 0
+VB2 B2 0 0
+VB1 B1 0 0
+VB0 B0 0 0
+.control
+set wr_singlescale
+set numdgt=12
+save v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 0
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 1
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 2
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 3
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 4
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 5
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 6
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 7
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 8
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 9
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 10
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 11
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 12
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 13
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 14
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 15
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 16
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 17
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 18
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 19
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 20
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 21
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 22
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 23
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 24
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 25
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 26
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 27
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 28
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 29
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 30
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 31
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 32
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 33
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 34
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 35
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 36
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 37
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 38
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 39
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 40
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 41
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 42
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 43
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 44
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 45
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 46
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 47
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 48
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 49
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 50
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 51
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 52
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 53
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 54
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 55
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 56
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 57
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 58
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 59
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 60
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 61
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 62
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 63
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 64
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 65
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 66
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 67
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 68
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 69
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 70
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 71
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 72
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 73
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 74
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 75
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 76
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 77
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 78
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 79
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 80
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 81
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 82
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 83
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 84
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 85
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 86
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 87
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 88
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 89
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 90
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 91
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 92
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 93
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 94
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 95
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 96
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 97
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 98
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 99
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 100
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 101
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 102
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 103
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 104
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 105
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 106
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 107
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 108
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 109
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 110
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 111
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 112
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 113
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 114
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 115
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 116
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 117
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 118
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 119
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 120
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 121
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 122
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 123
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 124
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 125
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 126
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 0
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 127
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 128
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 129
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 130
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 131
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 132
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 133
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 134
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 135
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 136
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 137
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 138
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 139
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 140
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 141
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 142
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 143
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 144
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 145
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 146
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 147
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 148
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 149
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 150
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 151
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 152
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 153
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 154
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 155
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 156
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 157
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 158
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 159
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 160
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 161
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 162
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 163
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 164
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 165
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 166
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 167
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 168
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 169
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 170
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 171
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 172
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 173
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 174
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 175
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 176
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 177
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 178
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 179
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 180
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 181
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 182
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 183
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 184
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 185
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 186
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 187
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 188
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 189
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 190
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 0
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 191
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 192
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 193
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 194
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 195
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 196
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 197
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 198
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 199
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 200
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 201
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 202
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 203
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 204
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 205
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 206
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 207
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 208
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 209
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 210
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 211
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 212
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 213
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 214
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 215
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 216
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 217
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 218
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 219
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 220
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 221
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 222
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 0
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 223
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 224
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 225
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 226
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 227
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 228
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 229
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 230
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 231
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 232
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 233
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 234
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 235
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 236
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 237
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 238
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 0
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 239
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 240
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 241
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 242
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 243
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 244
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 245
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 246
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 0
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 247
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 248
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 249
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 250
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 251
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 252
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 253
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 254
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+alter VA3 1.8
+alter VA2 1.8
+alter VA1 1.8
+alter VA0 1.8
+alter VB3 1.8
+alter VB2 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 255
+setscale idx
+wrdata CMP4_pre_dc.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set appendwrite
+quit
+.endc
+.end

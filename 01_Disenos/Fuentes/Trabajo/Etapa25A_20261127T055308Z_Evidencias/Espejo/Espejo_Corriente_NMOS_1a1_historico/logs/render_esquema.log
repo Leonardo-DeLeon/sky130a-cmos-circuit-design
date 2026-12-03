@@ -1,0 +1,11 @@
+Using run time directory XSCHEM_SHAREDIR = /usr/local/share/xschem
+Sourcing /usr/local/share/xschem/xschemrc init file
+Sourcing xschemrc init file
+Warning: PDK_ROOT env. var. not found or empty, trying to find an open_pdks install
+open_pdks installation: using /usr/local/share/pdk
+SKYWATER_MODELS: /usr/local/share/pdk/sky130A/libs.tech/combined
+SKYWATER_STDCELLS: /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice
+setup_tcp_bespice: success : listening to TCP port: 2022
+tcleval(): evaluation of script: tk scaling failed
+         : invalid command name "tk"
+

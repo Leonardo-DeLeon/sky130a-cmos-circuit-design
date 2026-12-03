@@ -1,0 +1,32 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/scripts/probar_drc.tcl" from command line.
+Cell RING5 read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  13.695 x 4.175   (-0.700, -1.925), ( 12.995,  2.250)  57.177    
+lambda:   1369.50 x 417.50  (-70.00, -192.50), ( 1299.50,  225.00)  571766.25 
+internal:   2739 x 835     (  -140, -385  ), (  2599,  450  )  2287065   
+DRC style is now "drc(full)"
+Cell INV read from current working directory
+Loading DRC CIF style.
+DRC_COUNT RING5 0
+No errors found.
+DRC_DETAILS RING5 

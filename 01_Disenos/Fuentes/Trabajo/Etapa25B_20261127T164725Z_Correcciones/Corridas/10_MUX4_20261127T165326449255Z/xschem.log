@@ -1,0 +1,4 @@
+cwd=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T165326449255Z
+$ /usr/local/bin/xschem --rcfile xschemrc -x -q -n -s -o @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T165326449255Z -N TB_MUX4.spice TB_MUX4.sch
+Salida de Xschem (stdout/stderr): vacía
+Código de salida: 0

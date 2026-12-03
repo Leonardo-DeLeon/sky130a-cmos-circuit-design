@@ -1,0 +1,18 @@
+{
+  "nombre": "ETAPA_25A_CORRECCIONES_SKY130A.zip",
+  "destino_windows": "@WINDOWS_HISTORICO@/OneDrive\\Escritorio",
+  "sha256": "8e21876a3b653319e1b3dff74dc7e7a9aa70126f99ec8531e0b3f7e8f6c5b1cb",
+  "archivos": 586,
+  "huellas_internas_validas": 585,
+  "referencias_accesibles": 272,
+  "bytes_comprimidos": 160279064,
+  "bytes_sin_comprimir": 368456508,
+  "integridad_crc": "OK",
+  "extraccion_aislada": "OK",
+  "manifiesto_espejo": "137/137",
+  "csv_terminales_completos": 4,
+  "raw_instrumentados_locales": 20,
+  "ruta_zip_wsl": "@WINDOWS_HISTORICO@/OneDrive/Escritorio/ETAPA_25A_CORRECCIONES_SKY130A.zip",
+  "ruta_sha256_wsl": "@WINDOWS_HISTORICO@/OneDrive/Escritorio/ETAPA_25A_CORRECCIONES_SKY130A.zip.sha256",
+  "identidad_con_zip_verificado": "OK"
+}

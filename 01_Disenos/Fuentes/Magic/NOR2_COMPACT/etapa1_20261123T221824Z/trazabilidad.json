@@ -1,0 +1,170 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "zip": "@DOCUMENTACION_HISTORICA@/auditorias_work/Auditoria_SKY130A_20261123.zip",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa1_20261123T221824Z/MANIFIESTO_SHA256.json",
+  "modelos": "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice",
+  "esquina": "tt",
+  "temperatura_C": 27,
+  "alimentacion_V": 1.8,
+  "carga_fF": 10,
+  "evidencias": {
+    "NOR2_SKY130/NOR2_COMPACT.sch": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_COMPACT.sch",
+      "local_sha256": "084addef1a303e3a76db28d454e93605162ac14a12a1fcc6e2c427b15c044e25",
+      "zip_sha256": "084addef1a303e3a76db28d454e93605162ac14a12a1fcc6e2c427b15c044e25",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/NOR2_COMPACT.mag": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_COMPACT.mag",
+      "local_sha256": "24f899367917718341342dcb610f894f1424a6e6f34974ab55bfb5cba6f771fa",
+      "zip_sha256": "faac8514892a3acbddfd4691a19be930510acdd0b009d597f6745baa28fe3049",
+      "revision": "Igual al excluir únicamente fechas"
+    },
+    "NOR2_SKY130/NOR2_COMPACT.gds": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_COMPACT.gds",
+      "local_sha256": "c454174f35d978eac41e883fb6244521fd77e85c9189d9c9baa81ee6e813b597",
+      "zip_sha256": "9d975c2fc6af3c42e0c2f5131c90156db9a3baaea98bfd4afbf1dbdcdb69398e",
+      "revision": "Igual al excluir únicamente fechas",
+      "klayout": {
+        "path": "NOR2_SKY130/NOR2_COMPACT.gds",
+        "sha256": "9d975c2fc6af3c42e0c2f5131c90156db9a3baaea98bfd4afbf1dbdcdb69398e",
+        "dbu_um": 0.001,
+        "cells": [
+          {
+            "top": "NOR2_COMPACT",
+            "bbox_um": "(-0.74,-0.475;1.39,1.6)",
+            "area_bbox_um2": 4.4197500000000005,
+            "channels": 4,
+            "layers": [
+              {
+                "layer": 64,
+                "datatype": 20,
+                "shapes": 1
+              },
+              {
+                "layer": 65,
+                "datatype": 20,
+                "shapes": 2
+              },
+              {
+                "layer": 65,
+                "datatype": 44,
+                "shapes": 2
+              },
+              {
+                "layer": 94,
+                "datatype": 20,
+                "shapes": 7
+              },
+              {
+                "layer": 93,
+                "datatype": 44,
+                "shapes": 7
+              },
+              {
+                "layer": 66,
+                "datatype": 20,
+                "shapes": 4
+              },
+              {
+                "layer": 66,
+                "datatype": 44,
+                "shapes": 9
+              },
+              {
+                "layer": 95,
+                "datatype": 20,
+                "shapes": 1
+              },
+              {
+                "layer": 67,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 67,
+                "datatype": 44,
+                "shapes": 4
+              },
+              {
+                "layer": 68,
+                "datatype": 20,
+                "shapes": 3
+              },
+              {
+                "layer": 68,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 68,
+                "datatype": 16,
+                "shapes": 3
+              },
+              {
+                "layer": 67,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 67,
+                "datatype": 16,
+                "shapes": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "NOR2_SKY130/NOR2_COMPACT.spice": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_COMPACT.spice",
+      "local_sha256": "ae6985eff58df665bdf78c4fdadc6edf46dcac510b851c9c8b74a713451a2525",
+      "zip_sha256": "ae6985eff58df665bdf78c4fdadc6edf46dcac510b851c9c8b74a713451a2525",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/NOR2_POST.spice": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_POST.spice",
+      "local_sha256": "7e363ab9568730c709b1ff282501d5a0caf223a54ebb2dc68e431d59de6a2276",
+      "zip_sha256": "f68e49b91627c9dcc96c235752bb9e850203880d81591667e156dbf93c2935cc",
+      "revision": "Misma red capacitiva; solo cambia enumeración u orden de terminales"
+    },
+    "NOR2_SKY130/magic.log": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/magic.log",
+      "local_sha256": "823712d7819a64c4db1d26431163492631347c093d60c68db19a5c51e5b71c43",
+      "zip_sha256": "6ba9dfbcbd285ca324597562086d77ab9da9bfcbb55365fa95cfa3db751b4359",
+      "revision": "Histórico Work y copia local diferenciados"
+    },
+    "NOR2_SKY130/NOR2_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_lvs.out",
+      "local_sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+      "zip_sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/GDS_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/GDS_lvs.out",
+      "local_sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+      "zip_sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/gds_roundtrip.log": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/gds_roundtrip.log",
+      "local_sha256": "dd18d54e00cd68407ae20ae89d1a022c4d74eaa9e467b20ef5375dc40f120501",
+      "zip_sha256": "dd18d54e00cd68407ae20ae89d1a022c4d74eaa9e467b20ef5375dc40f120501",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/verify.tcl": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/verify.tcl",
+      "local_sha256": "1e42e220746061873af4cc80aa63430b7b9cb4a8ac767fd29033790867ed8603",
+      "zip_sha256": "1e42e220746061873af4cc80aa63430b7b9cb4a8ac767fd29033790867ed8603",
+      "revision": "SHA-256 idéntico"
+    },
+    "NOR2_SKY130/NOR2_REFERENCE.spice": {
+      "local": "@MAGIC_HISTORICO@/NOR2_COMPACT/NOR2_REFERENCE.spice",
+      "local_sha256": "d1e91f8c7cafacc487d54a879454dc3fe3aaa4137d46a46cb35e87f041f96478",
+      "zip_sha256": "d1e91f8c7cafacc487d54a879454dc3fe3aaa4137d46a46cb35e87f041f96478",
+      "revision": "SHA-256 idéntico"
+    }
+  }
+}

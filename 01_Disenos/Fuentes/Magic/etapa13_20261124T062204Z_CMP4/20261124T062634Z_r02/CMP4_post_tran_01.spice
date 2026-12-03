@@ -1,0 +1,29 @@
+CMP4_RC post TT 27 C 1.8 V
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "CMP4_post.inc"
+VVDD VDD 0 1.8
+xDUT A3 A2 A1 A0 B3 B2 B1 B0 GT EQ LT VDD 0 CMP4_RC
+CLGT GT 0 10f
+CLEQ EQ 0 10f
+CLLT LT 0 10f
+VA3 A3 0 PWL(0p 0 128000p 0 128100p 1.8 256000p 1.8 256100p 0 512000p 0 512100p 1.8)
+VA2 A2 0 PWL(0p 1.8 128000p 1.8 128100p 0 384000p 0 384100p 1.8 512000p 1.8 512100p 0)
+VA1 A1 0 PWL(0p 1.8 128000p 1.8 128100p 0 384000p 0 384100p 1.8 512000p 1.8 512100p 0)
+VA0 A0 0 PWL(0p 0 128000p 0 128100p 1.8 256000p 1.8 256100p 0 512000p 0 512100p 1.8)
+VB3 B3 0 PWL(0p 1.8 128000p 1.8 128100p 0 384000p 0 384100p 1.8 512000p 1.8 512100p 0)
+VB2 B2 0 PWL(0p 0 128000p 0 128100p 1.8 256000p 1.8 256100p 0 512000p 0 512100p 1.8)
+VB1 B1 0 PWL(0p 0 128000p 0 128100p 1.8 256000p 1.8 256100p 0 288000p 0 288100p 1.8 352000p 1.8 352100p 0 416000p 0
++ 416100p 1.8 480000p 1.8 480100p 0 544000p 0 544100p 1.8 608000p 1.8 608100p 0)
+VB0 B0 0 PWL(0p 0 32000p 0 32100p 1.8 96000p 1.8 96100p 0 160000p 0 160100p 1.8 224000p 1.8 224100p 0 384000p 0
++ 384100p 1.8 512000p 1.8 512100p 0)
+.control
+save v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+set wr_singlescale
+set numdgt=12
+set wr_vecnames
+tran 10p 640000p 0 10p
+wrdata CMP4_post_tran_01.tsv v(A3) v(A2) v(A1) v(A0) v(B3) v(B2) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.gt_h) v(xdut.eq_h) v(xdut.lt_h) v(xdut.gt_l) v(xdut.eq_l) v(xdut.lt_l)
+quit
+.endc
+.end

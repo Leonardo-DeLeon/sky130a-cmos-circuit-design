@@ -1,0 +1,122 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/scripts/extraer_rc.tcl" from command line.
+Cell JK_FF read from current working directory
+Processing timestamp mismatches.
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Timestamp mismatches found in these cells: OR2.
+Cell DFF_MS read from current working directory
+Cell INV read from current working directory
+Cell NOR2_COMPACT read from current working directory
+Cell AND2_COMPACT read from current working directory
+Cell LATCH_D read from current working directory
+Cell LATCH_SR read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  167.880 x 54.475  (-40.240, -2.575), ( 127.640,  51.900)  9145.263  
+lambda:   16788.00 x 5447.50  (-4024.00, -257.50), ( 12764.00,  5190.00)  91452632.00
+internal:  33576 x 10895   ( -8048, -515  ), ( 25528,  10380)  365810520 
+The current style is "ngspice()".
+Extracting JK_FF_RC into JK_FF_RC.ext:
+Processing JK_FF_RC
+Processing cell JK_FF_RC for resistance extraction.
+Extracting KB
+Extracting J_Qbar
+Extracting KB_Q
+Extracting D_JK
+Extracting State.DLY1
+Extracting State.DLY2
+Extracting State.DLY3
+Extracting State.DLY4
+Extracting State.DLY5
+Extracting State.DLY6
+Extracting State.EN_M
+Extracting State.EN_S
+Extracting State.Master.DB
+Extracting State.Master.S
+Extracting State.Master.R
+Extracting State.Master.Qbar
+Extracting State.QM
+Extracting State.Slave.DB
+Extracting State.Slave.S
+Extracting State.Slave.R
+Extracting GND
+Extracting VDD
+Extracting Qbar
+Extracting Q
+Extracting CLK
+Total Nets: 48
+Nets extracted: 25 (0.520833)
+Nets output: 2 (0.041667)
+Extracting a_n6000_6350#
+Extracting KB
+Extracting a_n4650_6350#
+Extracting J_Qbar
+Extracting KB_Q
+Extracting a_n3212_6350#
+Extracting a_n3212_6538#
+Extracting D_JK
+Extracting a_n5912_6350#
+Extracting a_n4562_6350#
+Extracting State.DLY1
+Extracting State.DLY2
+Extracting State.DLY3
+Extracting State.DLY4
+Extracting State.DLY5
+Extracting State.DLY6
+Extracting a_7700_0#
+Extracting a_6488_188#
+Extracting State.EN_M
+Extracting State.EN_S
+Extracting a_12450_0#
+Extracting State.Master.DB
+Extracting a_13750_0#
+Extracting State.Master.S
+Extracting State.Master.R
+Extracting State.Master.Qbar
+Extracting State.QM
+Extracting a_21050_0#
+Extracting State.Slave.DB
+Extracting a_22350_0#
+Extracting a_15288_188#
+Extracting a_16088_188#
+Extracting State.Slave.S
+Extracting State.Slave.R
+Extracting a_23888_188#
+Extracting a_24688_188#
+Extracting a_7788_0#
+Extracting a_12538_0#
+Extracting a_13838_0#
+Extracting a_21138_0#
+Extracting a_22438_0#
+Extracting GND
+Extracting VDD
+Extracting K
+Extracting J
+Extracting Qbar
+Extracting Q
+Extracting CLK
+Total Nets: 48
+Nets extracted: 48 (1.000000)
+Nets output: 48 (1.000000)
+off
+exttospice finished.

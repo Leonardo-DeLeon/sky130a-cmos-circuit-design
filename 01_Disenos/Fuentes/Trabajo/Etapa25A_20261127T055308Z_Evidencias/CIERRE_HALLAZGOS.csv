@@ -1,0 +1,7 @@
+id,actividad,prioridad,estado,criterios_pdf,resultado,evidencia
+H-01,3,P1,CERRADO,"p. 1 §1 pasos 2 y 6","NOR2 pre 17/17 estados asentados, identidad esquemática y comparación con post histórico acreditadas.",INFORME_NOR2_PRE_TRANSITORIO.md
+H-02,4,P1,CERRADO,"p. 1 §1 pasos 2 y 6","AND2 pre 17/17 estados asentados, NAND más inversor, identidad y comparación con post histórico acreditadas.",INFORME_AND2_PRE_TRANSITORIO.md
+H-03,30,P1,CERRADO,"p. 1 §1 pasos 1–8","136/136 históricos exactos, 16 derivados guardados, GDSII y evidencia física acreditados.",INFORME_RECONCILIACION_ESPEJO.md
+H-15,30,P2,CERRADO,"p. 1 §1 pasos 1–8 y p. 2 §IV","Matriz formal de nueve criterios con rutas 1:1 verificadas.",MATRIZ_ESPEJO_CORRIENTE.md
+H-09,33,P2,CERRADO EN EVIDENCIA,"p. 1 §1 pasos 2 y 6","16 MOS medidos por caso, cuatro condiciones y cinco variantes numéricas por condición. A 1.85 V el pre excede 1.95 V y el RC queda bajo 1.95 V en magnitud.",INFORME_TENSIONES_RING5.md
+H-25A-01,33,P2,NUEVO ABIERTO,"p. 1 §1 pasos 2 y 6","A 1.8 V VGS/VDS cruzan el extremo publicado de 0 V en polaridad inversa durante la conmutación, en pre y RC. Magnitudes bajo 1.95 V. Revisión técnica pendiente de autorización.",INFORME_TENSIONES_RING5.md

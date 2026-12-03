@@ -1,0 +1,108 @@
+{
+  "principal": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/fisico/RING5.gds",
+  "reproduccion": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035826635884872Z_reproduccion/fisico/RING5.gds",
+  "registros": 1134,
+  "sha256": [
+    "ffc5c21baaae03bb13125a5d03c0b1a408265f76491332d4eeac2b125bc93ebf",
+    "90747ebd3f8e4b330dd1243929513cb5ddfe214ba06fd13ae24048548156e07b"
+  ],
+  "solo_fechas": true,
+  "registros_distintos": [
+    {
+      "registro": 2,
+      "tipo": "BGNLIB",
+      "principal": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        21,
+        0,
+        54
+      ],
+      "reproduccion": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        20,
+        59,
+        35
+      ]
+    },
+    {
+      "registro": 5,
+      "tipo": "BGNSTR",
+      "principal": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        21,
+        0,
+        54
+      ],
+      "reproduccion": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        20,
+        59,
+        35
+      ]
+    },
+    {
+      "registro": 212,
+      "tipo": "BGNSTR",
+      "principal": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        21,
+        0,
+        54
+      ],
+      "reproduccion": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        26,
+        20,
+        59,
+        35
+      ]
+    }
+  ]
+}

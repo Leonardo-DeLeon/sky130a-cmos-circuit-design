@@ -1,0 +1,182 @@
+[
+  {
+    "circuit": "AND2",
+    "deck": "POST_ff_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_ff_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_ff_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_fs_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_fs_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_fs_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_sf_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_sf_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_sf_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_ss_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_ss_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_ss_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_tt_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_tt_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "AND2",
+    "deck": "POST_tt_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ff_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ff_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ff_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_fs_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_fs_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_fs_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_sf_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_sf_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_sf_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ss_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ss_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_ss_27.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_tt_-40.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_tt_125.spice",
+    "samples": 17,
+    "passed": 17
+  },
+  {
+    "circuit": "NOR2",
+    "deck": "POST_tt_27.spice",
+    "samples": 17,
+    "passed": 17
+  }
+]

@@ -1,0 +1,644 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.xm2.msky130_fd m.xdut.xm1.msky130_fd
+      model xdut.xm2:sky130_fd_pr xdut.xm1:sky130_fd_pr
+          l                 1e-06                 1e-06
+          w              2.35e-06                 1e-05
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad             6.815e-13               2.9e-12
+         as             6.815e-13               2.9e-12
+         pd              5.28e-06             2.058e-05
+         ps              5.28e-06             2.058e-05
+        nrd              0.123404                 0.029
+        nrs              0.123404                 0.029
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs            1.7143e-05           9.79927e-05
+         gm            5.7168e-05           0.000420694
+        gds           5.99661e-05           1.81036e-06
+      vdsat              0.707366              0.152698
+        vth              0.994981              0.576625
+         id           3.69561e-05           3.69556e-05
+        ibd          -3.89605e-13          -1.42192e-12
+        ibs          -4.77156e-18          -1.38127e-18
+        gbd                 1e-12                 1e-12
+        gbs           1.04627e-12           1.29609e-12
+       isub           7.01466e-26           4.79128e-10
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs          -4.56054e-06          -1.05972e-06
+        vgs                   1.8              0.734199
+        vds              0.387969               1.41202
+        cgg           1.64414e-14           5.38203e-14
+        cgs          -1.23065e-14          -4.78176e-14
+        cgd          -4.35728e-15          -3.69967e-18
+        cbg          -7.62142e-16          -9.36437e-15
+        cbd          -2.34069e-15          -2.07495e-18
+        cbs          -4.62723e-16          -8.51374e-15
+        cdg          -7.53298e-15           -1.7788e-14
+        cdd           4.85734e-15           4.59973e-18
+        cds           4.41925e-15           2.25379e-14
+        csg          -8.14629e-15          -2.66679e-14
+        csd           1.84062e-15           1.17488e-18
+        css           8.34996e-15           3.37935e-14
+        cgb           2.22353e-16          -5.99897e-15
+        cdb          -1.74361e-15          -4.75447e-15
+        csb           -2.0443e-15          -7.12674e-15
+        cbb           3.56555e-15           1.78802e-14
+      capbd            1.1329e-15           3.95717e-15
+      capbs           1.35252e-15           6.64701e-15
+         qg           1.90421e-14           4.72807e-14
+         qb           -7.7404e-15          -3.26299e-14
+         qd          -4.85702e-15          -5.86179e-15
+         qs          -6.44466e-15          -8.78905e-15
+       qinv                     0                     0
+       qdef                    -0                     0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff              0.804986              0.149395
+     vdseff              0.376584              0.151496
+       cgso           1.73984e-16           2.46313e-15
+       cgdo           1.73979e-16           2.46313e-15
+       cgbo                     0           9.80242e-20
+       weff           2.33539e-06           9.95628e-06
+       leff           1.02799e-06           9.76136e-07
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v               1.41202
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                 vbias                   vin                  vvdd
+         dc                     0                0.7342                   1.8
+      acmag                     0                     1                     0
+      pulse                     -                     -                     -
+        sin                     -                0.7342                     -
+                                                 0.0001                      
+                                                  1e+06                      
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i                     0                     0          -3.69561e-05
+          p                     0                     0           -6.6521e-05
+
+binary raw file "op.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_10f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "ac_50f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_100f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "rout.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  6.89280e-07 Reference value :  1.83628e-06 Reference value :  2.40528e-06 Reference value :  2.68528e-06 Reference value :  2.78228e-06 Reference value :  2.80028e-06 Reference value :  2.80328e-06 Reference value :  2.80528e-06 Reference value :  2.81028e-06 Reference value :  2.81228e-06 Reference value :  2.81428e-06 Reference value :  2.81628e-06 Reference value :  2.81828e-06 Reference value :  2.90928e-06 Reference value :  2.91228e-06 Reference value :  2.91428e-06 Reference value :  3.07228e-06 Reference value :  3.08328e-06 Reference value :  3.12128e-06 Reference value :  3.12328e-06 Reference value :  3.14428e-06 Reference value :  3.14728e-06 Reference value :  3.14928e-06 Reference value :  3.15128e-06 Reference value :  3.15328e-06 Reference value :  3.15528e-06 Reference value :  3.16628e-06 Reference value :  3.17028e-06 Reference value :  3.17828e-06 Reference value :  3.18028e-06 Reference value :  3.18428e-06 Reference value :  3.28628e-06 Reference value :  3.38828e-06 Reference value :  3.39228e-06 Reference value :  3.53528e-06 Reference value :  3.62728e-06 Reference value :  3.63028e-06 Reference value :  3.63328e-06 Reference value :  3.63828e-06 Reference value :  3.64928e-06 Reference value :  3.65228e-06 Reference value :  3.66128e-06 Reference value :  3.67228e-06 Reference value :  3.67428e-06 Reference value :  3.80928e-06 Reference value :  3.81928e-06 Reference value :  3.88728e-06 Reference value :  3.94328e-06 Reference value :  3.94528e-06 Reference value :  3.94728e-06 Reference value :  4.00128e-06 Reference value :  4.12328e-06 Reference value :  4.14828e-06 Reference value :  4.19728e-06 Reference value :  4.29728e-06 Reference value :  4.58928e-06 Reference value :  5.64828e-06 Reference value :  6.84828e-06 Reference value :  7.28428e-06 Reference value :  7.72328e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.1mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.67228e-06 Reference value :  3.82428e-06 Reference value :  4.92128e-06 Reference value :  6.30828e-06 Reference value :  6.96728e-06 Reference value :  7.36128e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.25mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.16628e-06 Reference value :  3.57928e-06 Reference value :  5.39628e-06 Reference value :  6.96228e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.17728e-06 Reference value :  2.76128e-06 Reference value :  4.45328e-06 Reference value :  6.22828e-06
+No. of Data Rows : 8008
+binary raw file "tran_1mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  6.31343e-08 Reference value :  7.61343e-08 Reference value :  1.39134e-07 Reference value :  3.08134e-07 Reference value :  3.26134e-07 Reference value :  4.51134e-07 Reference value :  6.61134e-07 Reference value :  6.78134e-07 Reference value :  8.36134e-07 Reference value :  8.38134e-07 Reference value :  8.62134e-07 Reference value :  8.64134e-07 Reference value :  9.59134e-07 Reference value :  9.62134e-07 Reference value :  9.65134e-07 Reference value :  9.77134e-07 Reference value :  9.79134e-07 Reference value :  1.12913e-06 Reference value :  1.23113e-06 Reference value :  1.23313e-06 Reference value :  1.23613e-06 Reference value :  1.27013e-06 Reference value :  1.27113e-06 Reference value :  1.27813e-06 Reference value :  1.28013e-06 Reference value :  1.28413e-06 Reference value :  1.28813e-06 Reference value :  1.40413e-06 Reference value :  1.40713e-06 Reference value :  1.41013e-06 Reference value :  1.44313e-06 Reference value :  1.46413e-06 Reference value :  1.46713e-06 Reference value :  1.59613e-06 Reference value :  1.68013e-06 Reference value :  1.76213e-06 Reference value :  1.76413e-06 Reference value :  1.80513e-06 Reference value :  1.87313e-06 Reference value :  2.12113e-06 Reference value :  2.25813e-06 Reference value :  2.26013e-06 Reference value :  2.26213e-06 Reference value :  2.26413e-06 Reference value :  2.29313e-06 Reference value :  2.37913e-06 Reference value :  2.38113e-06 Reference value :  2.38313e-06 Reference value :  2.39013e-06 Reference value :  2.39213e-06 Reference value :  2.60413e-06 Reference value :  2.63513e-06 Reference value :  2.66113e-06 Reference value :  2.66313e-06 Reference value :  2.67613e-06 Reference value :  2.67813e-06 Reference value :  2.68013e-06 Reference value :  2.85113e-06 Reference value :  2.85313e-06 Reference value :  2.85513e-06 Reference value :  2.85813e-06 Reference value :  2.86013e-06 Reference value :  2.86313e-06 Reference value :  2.86513e-06 Reference value :  2.86913e-06 Reference value :  4.39313e-06 Reference value :  6.01313e-06 Reference value :  7.57913e-06 Reference value :  7.78613e-06 Reference value :  7.85313e-06 Reference value :  7.85513e-06 Reference value :  7.87013e-06 Reference value :  7.87213e-06 Reference value :  7.87413e-06 Reference value :  7.87613e-06 Reference value :  7.87913e-06 Reference value :  7.88113e-06 Reference value :  7.88313e-06
+No. of Data Rows : 8008
+binary raw file "tran_2mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  4.00000e-11 Reference value :  1.34978e-07 Reference value :  1.56978e-07 Reference value :  1.62978e-07 Reference value :  2.18978e-07 Reference value :  2.63978e-07 Reference value :  4.78978e-07 Reference value :  4.80978e-07 Reference value :  4.82978e-07 Reference value :  4.84978e-07 Reference value :  4.86978e-07 Reference value :  4.88978e-07 Reference value :  4.90978e-07 Reference value :  5.03978e-07 Reference value :  5.45978e-07 Reference value :  5.49978e-07 Reference value :  6.02978e-07 Reference value :  6.04978e-07 Reference value :  6.06978e-07 Reference value :  7.87978e-07 Reference value :  8.27978e-07 Reference value :  8.34978e-07 Reference value :  8.39978e-07 Reference value :  8.41978e-07 Reference value :  8.43978e-07 Reference value :  8.45978e-07 Reference value :  8.69978e-07 Reference value :  8.82978e-07 Reference value :  8.85978e-07 Reference value :  8.87978e-07 Reference value :  9.00978e-07 Reference value :  9.16978e-07 Reference value :  9.19978e-07 Reference value :  9.21978e-07 Reference value :  9.22978e-07 Reference value :  9.59978e-07 Reference value :  9.61978e-07 Reference value :  9.64978e-07 Reference value :  1.01798e-06 Reference value :  1.01998e-06 Reference value :  1.02298e-06 Reference value :  1.07998e-06 Reference value :  1.10298e-06 Reference value :  1.18498e-06 Reference value :  1.18698e-06 Reference value :  1.18798e-06 Reference value :  1.24298e-06 Reference value :  1.28798e-06 Reference value :  1.32998e-06 Reference value :  1.33298e-06 Reference value :  1.40998e-06 Reference value :  1.43898e-06 Reference value :  1.48898e-06 Reference value :  1.67098e-06 Reference value :  1.67398e-06 Reference value :  1.77398e-06 Reference value :  1.80898e-06 Reference value :  1.91398e-06 Reference value :  2.02698e-06 Reference value :  2.20298e-06 Reference value :  2.26098e-06 Reference value :  2.26298e-06 Reference value :  2.26598e-06 Reference value :  2.31798e-06 Reference value :  2.33298e-06 Reference value :  2.34998e-06 Reference value :  2.35198e-06 Reference value :  2.35498e-06 Reference value :  2.35698e-06 Reference value :  2.35898e-06 Reference value :  2.38498e-06 Reference value :  2.39398e-06 Reference value :  2.39598e-06 Reference value :  2.51298e-06 Reference value :  2.52798e-06 Reference value :  2.60598e-06 Reference value :  2.60798e-06 Reference value :  2.63198e-06 Reference value :  2.63498e-06 Reference value :  2.65498e-06 Reference value :  2.73198e-06 Reference value :  2.82498e-06 Reference value :  2.83398e-06 Reference value :  2.85098e-06 Reference value :  2.86898e-06 Reference value :  2.89498e-06 Reference value :  2.89698e-06 Reference value :  2.91098e-06 Reference value :  2.91298e-06 Reference value :  2.95898e-06 Reference value :  3.09598e-06 Reference value :  3.09798e-06 Reference value :  3.20398e-06 Reference value :  3.36798e-06 Reference value :  3.37798e-06 Reference value :  3.48298e-06 Reference value :  3.51498e-06 Reference value :  3.51698e-06 Reference value :  3.51898e-06 Reference value :  3.52698e-06 Reference value :  3.52898e-06 Reference value :  3.53098e-06 Reference value :  3.57898e-06 Reference value :  3.58098e-06 Reference value :  3.58298e-06 Reference value :  3.67298e-06 Reference value :  3.67498e-06 Reference value :  3.67698e-06 Reference value :  3.68898e-06 Reference value :  3.69198e-06 Reference value :  3.69398e-06 Reference value :  3.69698e-06 Reference value :  3.71698e-06 Reference value :  3.71998e-06 Reference value :  3.73498e-06 Reference value :  3.73698e-06 Reference value :  3.79898e-06 Reference value :  3.90998e-06 Reference value :  4.02498e-06 Reference value :  4.08898e-06 Reference value :  4.29098e-06 Reference value :  4.29298e-06 Reference value :  4.31398e-06 Reference value :  4.31698e-06 Reference value :  4.32098e-06 Reference value :  4.32398e-06 Reference value :  4.34498e-06 Reference value :  4.36898e-06 Reference value :  4.37098e-06 Reference value :  4.37298e-06 Reference value :  4.37598e-06 Reference value :  4.37798e-06 Reference value :  4.38198e-06 Reference value :  4.43998e-06 Reference value :  4.52798e-06 Reference value :  4.61298e-06 Reference value :  4.61498e-06 Reference value :  4.61698e-06 Reference value :  4.65898e-06 Reference value :  4.66198e-06 Reference value :  4.66398e-06 Reference value :  4.66598e-06 Reference value :  4.71298e-06 Reference value :  4.71998e-06 Reference value :  4.72598e-06 Reference value :  4.79498e-06 Reference value :  4.79698e-06 Reference value :  4.79898e-06 Reference value :  4.86798e-06 Reference value :  4.86998e-06 Reference value :  4.87298e-06 Reference value :  4.87598e-06 Reference value :  4.96698e-06 Reference value :  4.96998e-06 Reference value :  5.03398e-06 Reference value :  5.05998e-06 Reference value :  5.07198e-06 Reference value :  5.07498e-06 Reference value :  5.09998e-06 Reference value :  5.11098e-06 Reference value :  5.11898e-06 Reference value :  5.16198e-06 Reference value :  5.16398e-06 Reference value :  5.16698e-06 Reference value :  5.19698e-06 Reference value :  5.31898e-06 Reference value :  5.32198e-06 Reference value :  5.32398e-06 Reference value :  5.39498e-06 Reference value :  5.40898e-06 Reference value :  5.50598e-06 Reference value :  5.50998e-06 Reference value :  5.51198e-06 Reference value :  5.52498e-06 Reference value :  5.58998e-06 Reference value :  5.59398e-06 Reference value :  5.65698e-06 Reference value :  5.71898e-06 Reference value :  5.78298e-06 Reference value :  5.80598e-06 Reference value :  5.80798e-06 Reference value :  5.80998e-06 Reference value :  5.81298e-06 Reference value :  5.81498e-06 Reference value :  5.81698e-06 Reference value :  5.81898e-06 Reference value :  5.92898e-06 Reference value :  5.94798e-06 Reference value :  6.00998e-06 Reference value :  6.01298e-06 Reference value :  6.01598e-06 Reference value :  6.12998e-06 Reference value :  6.31698e-06 Reference value :  6.33898e-06 Reference value :  6.35898e-06 Reference value :  6.54398e-06 Reference value :  6.55698e-06 Reference value :  6.84698e-06 Reference value :  7.08398e-06 Reference value :  7.10598e-06 Reference value :  7.21998e-06 Reference value :  7.27798e-06 Reference value :  7.28098e-06 Reference value :  7.30498e-06 Reference value :  7.30698e-06 Reference value :  7.47398e-06 Reference value :  7.60798e-06 Reference value :  7.65398e-06 Reference value :  7.65698e-06 Reference value :  7.70998e-06 Reference value :  7.71298e-06 Reference value :  7.71498e-06 Reference value :  7.71598e-06 Reference value :  7.75498e-06 Reference value :  7.75698e-06 Reference value :  7.81998e-06 Reference value :  7.82298e-06 Reference value :  7.86098e-06 Reference value :  7.87798e-06 Reference value :  7.88098e-06 Reference value :  7.88798e-06 Reference value :  7.88998e-06 Reference value :  7.89298e-06 Reference value :  7.89498e-06 Reference value :  7.89698e-06 Reference value :  7.89998e-06 Reference value :  7.90198e-06 Reference value :  7.93198e-06
+No. of Data Rows : 8009
+binary raw file "tran_3mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.78849e-07 Reference value :  5.53849e-07 Reference value :  5.56849e-07 Reference value :  5.59849e-07 Reference value :  5.61849e-07 Reference value :  5.63849e-07 Reference value :  6.15849e-07 Reference value :  6.18849e-07 Reference value :  6.37849e-07 Reference value :  6.39849e-07 Reference value :  6.41849e-07 Reference value :  7.17849e-07 Reference value :  8.72849e-07 Reference value :  8.75849e-07 Reference value :  8.77849e-07 Reference value :  9.72849e-07 Reference value :  9.74849e-07 Reference value :  9.77849e-07 Reference value :  1.03385e-06 Reference value :  1.03585e-06 Reference value :  1.09885e-06 Reference value :  1.11485e-06 Reference value :  1.21785e-06 Reference value :  1.21985e-06 Reference value :  1.22285e-06 Reference value :  1.28685e-06 Reference value :  1.35285e-06 Reference value :  1.40085e-06 Reference value :  1.40485e-06 Reference value :  1.42085e-06 Reference value :  1.42385e-06 Reference value :  1.47585e-06 Reference value :  1.47885e-06 Reference value :  1.48185e-06 Reference value :  1.48485e-06 Reference value :  1.48785e-06 Reference value :  1.49085e-06 Reference value :  1.66085e-06 Reference value :  1.69985e-06 Reference value :  1.71785e-06 Reference value :  1.71985e-06 Reference value :  1.72285e-06 Reference value :  1.72585e-06 Reference value :  1.72885e-06 Reference value :  1.80085e-06 Reference value :  1.80285e-06 Reference value :  1.81185e-06 Reference value :  1.93185e-06 Reference value :  1.93385e-06 Reference value :  1.94185e-06 Reference value :  1.94385e-06 Reference value :  1.95285e-06 Reference value :  1.96685e-06 Reference value :  2.03185e-06 Reference value :  2.04285e-06 Reference value :  2.15985e-06 Reference value :  2.16185e-06 Reference value :  2.16485e-06 Reference value :  2.16685e-06 Reference value :  2.20685e-06 Reference value :  2.22685e-06 Reference value :  2.22885e-06 Reference value :  2.23085e-06 Reference value :  2.23385e-06 Reference value :  2.23685e-06 Reference value :  2.23885e-06 Reference value :  2.24185e-06 Reference value :  2.39485e-06 Reference value :  2.54885e-06 Reference value :  2.58085e-06 Reference value :  2.58385e-06 Reference value :  2.62085e-06 Reference value :  2.80685e-06 Reference value :  2.81085e-06 Reference value :  2.81285e-06 Reference value :  2.84185e-06 Reference value :  2.84385e-06 Reference value :  2.84485e-06 Reference value :  2.84685e-06 Reference value :  2.84885e-06 Reference value :  2.85085e-06 Reference value :  2.95085e-06 Reference value :  2.96785e-06 Reference value :  2.96985e-06 Reference value :  2.97185e-06 Reference value :  2.97385e-06 Reference value :  2.97585e-06 Reference value :  2.97785e-06 Reference value :  3.00285e-06 Reference value :  3.00485e-06 Reference value :  3.00685e-06 Reference value :  3.14785e-06 Reference value :  3.14985e-06 Reference value :  3.15185e-06 Reference value :  3.15385e-06 Reference value :  3.15585e-06 Reference value :  3.24385e-06 Reference value :  3.24685e-06 Reference value :  3.29985e-06 Reference value :  3.30485e-06 Reference value :  3.30685e-06 Reference value :  3.30885e-06 Reference value :  3.36385e-06 Reference value :  3.36585e-06 Reference value :  3.36785e-06 Reference value :  3.36985e-06 Reference value :  3.38985e-06 Reference value :  3.40685e-06 Reference value :  3.51685e-06 Reference value :  3.94385e-06 Reference value :  4.01485e-06 Reference value :  4.01985e-06 Reference value :  4.09385e-06 Reference value :  4.31385e-06 Reference value :  4.31585e-06 Reference value :  4.31785e-06 Reference value :  4.31985e-06 Reference value :  4.32185e-06 Reference value :  4.52585e-06 Reference value :  4.52785e-06 Reference value :  4.54485e-06 Reference value :  4.55285e-06 Reference value :  4.63485e-06 Reference value :  4.63685e-06 Reference value :  4.78285e-06 Reference value :  4.88085e-06 Reference value :  4.95085e-06 Reference value :  4.95385e-06 Reference value :  4.97985e-06 Reference value :  4.98285e-06 Reference value :  5.08985e-06 Reference value :  5.09385e-06 Reference value :  5.09685e-06 Reference value :  5.09985e-06 Reference value :  5.24585e-06 Reference value :  5.32785e-06 Reference value :  5.33185e-06 Reference value :  5.61585e-06 Reference value :  5.73485e-06 Reference value :  5.76385e-06 Reference value :  5.93685e-06 Reference value :  5.94185e-06 Reference value :  5.94385e-06 Reference value :  5.94685e-06 Reference value :  5.99385e-06 Reference value :  5.99685e-06 Reference value :  6.01085e-06 Reference value :  6.02985e-06 Reference value :  6.06585e-06 Reference value :  6.06985e-06 Reference value :  6.09385e-06 Reference value :  6.11085e-06 Reference value :  6.11385e-06 Reference value :  6.11585e-06 Reference value :  6.22485e-06 Reference value :  6.22685e-06 Reference value :  6.22885e-06 Reference value :  6.23085e-06 Reference value :  6.24885e-06 Reference value :  6.25185e-06 Reference value :  6.25585e-06 Reference value :  6.30985e-06 Reference value :  6.33185e-06 Reference value :  6.35385e-06 Reference value :  6.36785e-06 Reference value :  6.41585e-06 Reference value :  6.53485e-06 Reference value :  6.62485e-06 Reference value :  6.62685e-06 Reference value :  6.63585e-06 Reference value :  6.73485e-06 Reference value :  6.79085e-06 Reference value :  6.83385e-06 Reference value :  6.85085e-06 Reference value :  6.87685e-06 Reference value :  6.90685e-06 Reference value :  6.94185e-06 Reference value :  6.96085e-06 Reference value :  6.96385e-06 Reference value :  7.23185e-06 Reference value :  7.38585e-06 Reference value :  7.53585e-06 Reference value :  7.53885e-06 Reference value :  7.64585e-06 Reference value :  7.64885e-06 Reference value :  7.67385e-06 Reference value :  7.68785e-06 Reference value :  7.68985e-06 Reference value :  7.69185e-06 Reference value :  7.69485e-06 Reference value :  7.69785e-06 Reference value :  7.70885e-06 Reference value :  7.78885e-06 Reference value :  7.79185e-06 Reference value :  7.83485e-06 Reference value :  7.83785e-06 Reference value :  7.99185e-06
+No. of Data Rows : 8009
+binary raw file "tran_4mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  5.46247e-08 Reference value :  5.76247e-08 Reference value :  6.06247e-08 Reference value :  1.00625e-07 Reference value :  2.10625e-07 Reference value :  3.56625e-07 Reference value :  4.08625e-07 Reference value :  4.57625e-07 Reference value :  4.59625e-07 Reference value :  6.75625e-07 Reference value :  7.20625e-07 Reference value :  7.78625e-07 Reference value :  7.80625e-07 Reference value :  9.08625e-07 Reference value :  9.13625e-07 Reference value :  9.15625e-07 Reference value :  9.19625e-07 Reference value :  9.61625e-07 Reference value :  1.05262e-06 Reference value :  1.18262e-06 Reference value :  1.24562e-06 Reference value :  1.29762e-06 Reference value :  1.43862e-06 Reference value :  1.45762e-06 Reference value :  1.45962e-06 Reference value :  1.49162e-06 Reference value :  1.49462e-06 Reference value :  1.50362e-06 Reference value :  2.42062e-06 Reference value :  4.37262e-06 Reference value :  6.15962e-06
+No. of Data Rows : 8009
+binary raw file "tran_5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.03446e-06 Reference value :  4.29046e-06 Reference value :  6.24146e-06
+No. of Data Rows : 8009
+binary raw file "tran_6mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.47728e-06 Reference value :  2.40528e-06 Reference value :  4.21528e-06 Reference value :  6.19928e-06 Reference value :  7.93128e-06
+No. of Data Rows : 8009
+binary raw file "tran_7.5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  1.00724e-06 Reference value :  3.42024e-06 Reference value :  5.68524e-06 Reference value :  7.69624e-06
+No. of Data Rows : 8009
+binary raw file "tran_8mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  6.12152e-07 Reference value :  3.22315e-06 Reference value :  5.69015e-06 Reference value :  7.90415e-06
+No. of Data Rows : 8009
+binary raw file "tran_9mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  5.72047e-07 Reference value :  2.81505e-06 Reference value :  4.72505e-06 Reference value :  6.94105e-06
+No. of Data Rows : 8009
+binary raw file "tran_10mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  1.93195e-06 Reference value :  4.28895e-06 Reference value :  6.45995e-06
+No. of Data Rows : 8010
+binary raw file "tran_11mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.32086e-06 Reference value :  4.64986e-06 Reference value :  7.01886e-06
+No. of Data Rows : 8010
+binary raw file "tran_12mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  2.95661e-07 Reference value :  2.28366e-06 Reference value :  4.39066e-06 Reference value :  6.20966e-06 Reference value :  7.89366e-06
+No. of Data Rows : 8010
+binary raw file "tran_15mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  6.68184e-07 Reference value :  2.34818e-06 Reference value :  4.46918e-06 Reference value :  6.45918e-06
+No. of Data Rows : 8010
+binary raw file "tran_20mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.03664e-06 Reference value :  4.12364e-06 Reference value :  6.29964e-06
+No. of Data Rows : 8011
+binary raw file "tran_30mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                   1.41202
+vin                                     0.7342
+vload                                        0
+vdd                                        1.8
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -3.69561e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.00664e-06 Reference value :  4.14516e-06 Reference value :  5.94375e-06 Reference value :  7.62365e-06
+No. of Data Rows : 8052
+binary raw file "tran_50mV.raw"
+ngspice-47 done

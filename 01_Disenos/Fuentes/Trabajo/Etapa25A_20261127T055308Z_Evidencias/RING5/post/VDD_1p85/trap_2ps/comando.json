@@ -1,0 +1,17 @@
+{
+  "cwd": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/RING5/post/VDD_1p85/trap_2ps",
+  "command": [
+    "/usr/local/bin/ngspice",
+    "-n",
+    "-b",
+    "-r",
+    "ondas.raw",
+    "banco.spice"
+  ],
+  "PDK_ROOT": "/usr/local/share/pdk",
+  "PDK": "sky130A",
+  "entrada_sha256": "4e84169ae9f88769ab6f171827197e5c94f4f5d68287efcdd2bb89eef6188fbb",
+  "utc": "2026-11-27T05:57:52.374807+00:00",
+  "duracion_s": 16.042161,
+  "codigo": 0
+}

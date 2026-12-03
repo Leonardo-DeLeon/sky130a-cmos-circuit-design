@@ -1,0 +1,7 @@
+cwd=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/04_AND2_COMPACT_20261127T165326455926Z
+PDK_ROOT=/usr/local/share/pdk
+PDK=sky130A
+/usr/local/bin/xschem --rcfile xschemrc -x -q -n -s -o @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/04_AND2_COMPACT_20261127T165326455926Z -N TB_AND2_COMPACT.spice TB_AND2_COMPACT.sch
+código=0, log=xschem.log
+/usr/local/bin/ngspice -n -b control_tran.spice
+código=0, log=ngspice.log

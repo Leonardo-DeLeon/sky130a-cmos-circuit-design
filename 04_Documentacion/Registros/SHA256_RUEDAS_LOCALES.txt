@@ -1,0 +1,12 @@
+787ea9aa89992a7567396fc40f787bbdc6f8a5e5c76561febba4b89fbc7e4348  contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.whl
+7df4859d2880e221a626c65463ccb45380ba74701efa3b3d160d1b92144d6e8e  fonttools-4.68.0-cp312-cp312-manylinux_2_17_x86_64.whl
+4f8169d0f97f1fa3774a1aaddc0e85ba1d5ee0c947ceafb59363648b41c43fff  kiwisolver-1.5.1-cp312-cp312-manylinux_2_17_x86_64.whl
+b39d765b9ee054d2bf5355b4d102af44d6980ab5591531266b30a6a1c6864c86  klayout-0.30.14-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+4d2c81a43eb4880786d48ccbb9626295145fe16bdaadf00bab2d83a3735d23a2  matplotlib-3.11.2-cp312-cp312-manylinux_2_17_x86_64.whl
+f51d571f313932dd555728dec548ed4e6d28eda12fa48ad77aac3a4e3a5883d4  numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.whl
+f31f9d594e60bdd8190155226bcdd73e3802d606ad56c37cf41bc2eb82c8d5f0  pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.whl
+0f3e5b71a3ee243d497a4315e7ab09f92a996a9e19f4e4a1ddb0d9676119aec7  cycler-0.12.1-py3-none-any.whl
+0fb7ab859d77988f0c0969fa589d75c5f6855ea438a527c66a3e6d9a0706c1e7  packaging-26.4-py3-none-any.whl
+fbfa1c5324f1f752a8af6abbbaff312e08fc4ab832bdb84f0e5d9c265464cc4e  pyparsing-3.3.3-py3-none-any.whl
+bb519fabcf2b4d98d9fbb213da0315d7dd0109c8a8e10700824143771ba08c57  python_dateutil-4.0.0-py3-none-any.whl
+e57a76adad9dae3678e5354feb984059b099e9eef21be28b481e07a2e9b5a8cd  tzdata-2026.6-py3-none-any.whl

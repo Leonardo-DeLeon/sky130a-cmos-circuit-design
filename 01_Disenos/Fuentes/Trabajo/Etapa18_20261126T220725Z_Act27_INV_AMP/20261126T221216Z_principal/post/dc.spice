@@ -1,0 +1,38 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/TB_INV_AMP.sch
+**.subckt TB_INV_AMP
+xDUT VIN VOUT VDD 0 INV
+VVDD VDD 0 1.8
+VIN VIN 0 DC 'VB' AC 'VAC' SIN('VB' 'VA' 'FTR')
+CLOAD VOUT 0 'CL'
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-7 abstol=1e-15 vntol=1e-9
+.param VB=0.8191 VAC=1 VA=0.001 FTR=1e6 CL=10f
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/inver.sch
+
+
+.include "../fisico/INV_RC.spice"
+
+.param IAC=0
+IINJECT 0 VOUT DC 0 AC 'IAC'
+
+.save v(vin) v(vout) i(vvdd) @m.xdut.x1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.x1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.x1.msky130_fd_pr__nfet_01v8[id] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gm] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vth] @m.xdut.x0.msky130_fd_pr__pfet_01v8[id]
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+dc VIN 0 1.8 0.0001
+wrdata dc_original.tsv v(vin) v(vout) i(vvdd) @m.xdut.x1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.x1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.x1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.x1.msky130_fd_pr__nfet_01v8[id] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gm] @m.xdut.x0.msky130_fd_pr__pfet_01v8[gds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vth] @m.xdut.x0.msky130_fd_pr__pfet_01v8[id]
+write dc.raw v(vin) v(vout) i(vvdd)
+destroy all
+quit
+.endc
+.end

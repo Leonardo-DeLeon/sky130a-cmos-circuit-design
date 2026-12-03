@@ -1,0 +1,181 @@
++ date -u +%FT%TZ
+2026-11-24T06:28:36Z
++ rcfile=/usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc
++ mkdir fisico
++ cd fisico
++ python3 -B @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/fisico.py
++ magic_batch generar generar.tcl
++ local stage=generar command=generar.tcl code=0
++ /usr/local/bin/magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc generar.tcl
++ printf 'Magic %s exit=%s\n' generar 0
++ test 0 -eq 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp AND2_COMPACT.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/AND2_COMPACT.mag
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp INV.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/INV.mag
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp OR2.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/OR2.mag
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp XNOR2.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/XNOR2.mag
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp CMP1.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/CMP1.mag
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2
++ cmp CMP2.mag @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/../layout_fuente/CMP2.mag
++ magic_batch drc @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/drc.tcl
++ local stage=drc command=@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/drc.tcl code=0
++ /usr/local/bin/magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/drc.tcl
++ printf 'Magic %s exit=%s\n' drc 0
++ test 0 -eq 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT AND2_COMPACT 0' drc.log
+DRC_COUNT AND2_COMPACT 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT INV 0' drc.log
+DRC_COUNT INV 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT OR2 0' drc.log
+DRC_COUNT OR2 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT XNOR2 0' drc.log
+DRC_COUNT XNOR2 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT CMP1 0' drc.log
+DRC_COUNT CMP1 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT CMP2 0' drc.log
+DRC_COUNT CMP2 0
++ for cell in AND2_COMPACT INV OR2 XNOR2 CMP1 CMP2 CMP4
++ grep -Fx 'DRC_COUNT CMP4 0' drc.log
+DRC_COUNT CMP4 0
++ magic_batch extraer_lvs @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_lvs.tcl
++ local stage=extraer_lvs command=@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_lvs.tcl code=0
++ /usr/local/bin/magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_lvs.tcl
++ printf 'Magic %s exit=%s\n' extraer_lvs 0
++ test 0 -eq 0
++ test -s CMP4_lvs.spice
++ mkdir rc
++ cp -- AND2_COMPACT.mag CMP1.mag CMP2.mag CMP4.mag INV.mag OR2.mag XNOR2.mag rc/
++ cd rc
++ magic_batch extraer_rc @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_rc.tcl
++ local stage=extraer_rc command=@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_rc.tcl code=0
++ /usr/local/bin/magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_rc.tcl
++ printf 'Magic %s exit=%s\n' extraer_rc 0
++ test 0 -eq 0
++ test -s CMP4_RC.spice
++ cp CMP4_RC.spice @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/20261124T062634Z_r02/CMP4_parasitos.spice
++ cd @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/20261124T062634Z_r02
++ python3 -B @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/banco.py post CMP4_parasitos.spice
++ benches=(CMP4_post_dc CMP4_post_tran_{00,01,02,03,04,05,06,07})
++ pids=()
++ failed=0
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_dc
++ local bench=CMP4_post_dc code=0 log=CMP4_post_dc_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_dc.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ run_bench CMP4_post_tran_00
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_tran_01
++ local bench=CMP4_post_tran_00 code=0 log=CMP4_post_tran_00_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_00.spice
++ local bench=CMP4_post_tran_01 code=0 log=CMP4_post_tran_01_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_01.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_tran_02
++ local bench=CMP4_post_tran_02 code=0 log=CMP4_post_tran_02_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_02.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_tran_03
++ local bench=CMP4_post_tran_03 code=0 log=CMP4_post_tran_03_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_03.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_tran_04
++ local bench=CMP4_post_tran_04 code=0 log=CMP4_post_tran_04_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_04.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_post_tran_06
++ local bench=CMP4_post_tran_06 code=0 log=CMP4_post_tran_06_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_06.spice
++ pids+=("$!")
++ run_bench CMP4_post_tran_05
++ for i in "${!pids[@]}"
++ wait 117
++ local bench=CMP4_post_tran_05 code=0 log=CMP4_post_tran_05_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_05.spice
++ run_bench CMP4_post_tran_07
++ local bench=CMP4_post_tran_07 code=0 log=CMP4_post_tran_07_ngspice.log
++ /usr/local/bin/ngspice -n -b CMP4_post_tran_07.spice
++ printf 'Ngspice %s exit=%s\n' CMP4_post_dc 0
++ test 0 -eq 0
++ test -s CMP4_post_dc.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_dc_ngspice.log
++ cat CMP4_post_dc.codigo.txt
++ for i in "${!pids[@]}"
++ wait 118
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_02 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_02.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_02_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_05 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_05.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_05_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_01 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_01.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_01_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_00 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_00.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_00_ngspice.log
++ cat CMP4_post_tran_00.codigo.txt
++ for i in "${!pids[@]}"
++ wait 120
++ cat CMP4_post_tran_01.codigo.txt
++ for i in "${!pids[@]}"
++ wait 121
++ cat CMP4_post_tran_02.codigo.txt
++ for i in "${!pids[@]}"
++ wait 123
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_04 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_04.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_04_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_03 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_03.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_03_ngspice.log
++ cat CMP4_post_tran_03.codigo.txt
++ for i in "${!pids[@]}"
++ wait 126
++ cat CMP4_post_tran_04.codigo.txt
++ for i in "${!pids[@]}"
++ wait 128
++ cat CMP4_post_tran_05.codigo.txt
++ for i in "${!pids[@]}"
++ wait 130
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_07 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_07.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_07_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_post_tran_06 0
++ test 0 -eq 0
++ test -s CMP4_post_tran_06.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_post_tran_06_ngspice.log
++ cat CMP4_post_tran_06.codigo.txt
++ for i in "${!pids[@]}"
++ wait 131
++ cat CMP4_post_tran_07.codigo.txt
++ test 0 -eq 0
++ date -u +%FT%TZ
+2026-11-24T06:36:03Z

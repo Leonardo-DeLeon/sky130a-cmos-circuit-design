@@ -1,0 +1,44 @@
+# Paquetes de distribución y comprobantes externos
+/PROYECTO_SKY130A_ENTREGA_FINAL_R2.zip
+/PROYECTO_SKY130A_ENTREGA_FINAL_R2.zip.sha256
+/ETAPA_29AB_PREPARACION_GITHUB_SKY130A.zip
+/ETAPA_29AB_PREPARACION_GITHUB_SKY130A.zip.sha256
+Actividades_diseno_electronico.pdf
+
+# Corridas y entorno de trabajo local
+/02_Simulaciones/Corridas/
+/.entorno-local/
+/.venv/
+/venv/
+/Entorno_local/
+/pdk/
+/tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.whl
+*.swp
+*.swo
+*~
+.clipboard.sch
+
+# Configuración privada y metadatos de escritorio
+.env
+.env.*
+.aws/
+.ssh/
+.codex/
+.gh/
+credentials
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+Desktop.ini

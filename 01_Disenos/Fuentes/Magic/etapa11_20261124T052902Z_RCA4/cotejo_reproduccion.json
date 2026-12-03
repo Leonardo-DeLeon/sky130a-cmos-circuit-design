@@ -1,0 +1,164 @@
+{
+  "artefactos_identicos": [
+    "RCA4.spice",
+    "TB_RCA4.spice",
+    "RCA4_lvs.out",
+    "RCA4_lvs.spice",
+    "control_fisico.json",
+    "DC pre/post",
+    "referencia FA",
+    "banco Xschem",
+    "est\u00edmulos"
+  ],
+  "gds_sha_original": "2f62d3ea1e00797180de9b146057d449e1ddea3f6605880fb2c8f489da0e5c75",
+  "gds_sha_reproduccion": "c800189387631969055959e8cb28eae248e94ed3c6baa74d52245506373652fd",
+  "gds_registros": 4241,
+  "gds_geometria_y_jerarquia_identicas": true,
+  "redondeos_cap_RC": 5,
+  "delta_max_cap_RC_fF": 1e-05,
+  "diferencias_maximas_metricas": {
+    "RCA4_pre_medidas.csv": {
+      "min_V": 0.0,
+      "max_V": 0.0,
+      "asentamiento_ps": 0.0,
+      "retardo_ps": 0.0
+    },
+    "RCA4_pre_cruces.csv": {
+      "ps": 0.0
+    },
+    "RCA4_pre_glitches.csv": {
+      "inicio_ps": 0.0,
+      "fin_ps": 0.0,
+      "ancho_ps": 0.0,
+      "amplitud_V": 0.0,
+      "extremo_V": 0.0
+    },
+    "RCA4_post_medidas.csv": {
+      "min_V": 1.5776709999613253e-08,
+      "max_V": 9.512800014377376e-08,
+      "asentamiento_ps": 0.0002810847945511341,
+      "retardo_ps": 0.0002681068144738674
+    },
+    "RCA4_post_cruces.csv": {
+      "ps": 0.00027785799466073513
+    },
+    "RCA4_post_glitches.csv": {
+      "inicio_ps": 1.0174699127674103e-06,
+      "fin_ps": 0.00027785799466073513,
+      "ancho_ps": 0.00027865380980074406,
+      "amplitud_V": 9.512800014377376e-08,
+      "extremo_V": 9.512800014377376e-08
+    }
+  },
+  "ondas": {
+    "RCA4_pre_tran_00.tsv": {
+      "identico": true
+    },
+    "RCA4_pre_tran_01.tsv": {
+      "identico": true
+    },
+    "RCA4_pre_tran_02.tsv": {
+      "identico": true
+    },
+    "RCA4_pre_tran_03.tsv": {
+      "identico": true
+    },
+    "RCA4_post_tran_00.tsv": {
+      "identico": false,
+      "muestras": 100230,
+      "delta_max": {
+        "time": 0.0,
+        "v(A0)": 0.0,
+        "v(A1)": 0.0,
+        "v(A2)": 0.0,
+        "v(A3)": 0.0,
+        "v(B0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B2)": 0.0,
+        "v(B3)": 0.0,
+        "v(Cin)": 0.0,
+        "v(S0)": 6.400699970043888e-09,
+        "v(S1)": 1.6699996940872097e-10,
+        "v(S2)": 2.01629999155295e-10,
+        "v(S3)": 2.812830002252298e-08,
+        "v(Cout)": 7.332700002748993e-09,
+        "v(xdut.c1)": 2.740001558976246e-10,
+        "v(xdut.c2)": 2.5300006534223485e-10,
+        "v(xdut.c3)": 1.1790000087330554e-09
+      }
+    },
+    "RCA4_post_tran_01.tsv": {
+      "identico": false,
+      "muestras": 100266,
+      "delta_max": {
+        "time": 0.0,
+        "v(A0)": 0.0,
+        "v(A1)": 0.0,
+        "v(A2)": 0.0,
+        "v(A3)": 0.0,
+        "v(B0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B2)": 0.0,
+        "v(B3)": 0.0,
+        "v(Cin)": 0.0,
+        "v(S0)": 7.13102100036167e-07,
+        "v(S1)": 7.260447000279058e-07,
+        "v(S2)": 6.547094000275422e-07,
+        "v(S3)": 6.388933999623703e-07,
+        "v(Cout)": 2.613886900038054e-06,
+        "v(xdut.c1)": 2.0860817000201148e-07,
+        "v(xdut.c2)": 2.0176862999821132e-07,
+        "v(xdut.c3)": 1.9406752001238647e-07
+      }
+    },
+    "RCA4_post_tran_02.tsv": {
+      "identico": false,
+      "muestras": 100230,
+      "delta_max": {
+        "time": 0.0,
+        "v(A0)": 0.0,
+        "v(A1)": 0.0,
+        "v(A2)": 0.0,
+        "v(A3)": 0.0,
+        "v(B0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B2)": 0.0,
+        "v(B3)": 0.0,
+        "v(Cin)": 0.0,
+        "v(S0)": 7.137063999795856e-07,
+        "v(S1)": 7.307471999729032e-07,
+        "v(S2)": 6.57235100010034e-07,
+        "v(S3)": 6.409603000578912e-07,
+        "v(Cout)": 1.3084248000061471e-06,
+        "v(xdut.c1)": 2.0862978000746324e-07,
+        "v(xdut.c2)": 2.0217066999672628e-07,
+        "v(xdut.c3)": 1.946344099917896e-07
+      }
+    },
+    "RCA4_post_tran_03.tsv": {
+      "identico": false,
+      "muestras": 101010,
+      "delta_max": {
+        "time": 0.0,
+        "v(A0)": 0.0,
+        "v(A1)": 0.0,
+        "v(A2)": 0.0,
+        "v(A3)": 0.0,
+        "v(B0)": 0.0,
+        "v(B1)": 0.0,
+        "v(B2)": 0.0,
+        "v(B3)": 0.0,
+        "v(Cin)": 0.0,
+        "v(S0)": 5.459242999883429e-07,
+        "v(S1)": 6.101717000550622e-07,
+        "v(S2)": 6.122328000124355e-07,
+        "v(S3)": 5.952880000048566e-07,
+        "v(Cout)": 2.6337753000760245e-06,
+        "v(xdut.c1)": 2.0077866000334232e-07,
+        "v(xdut.c2)": 1.9196652999153851e-07,
+        "v(xdut.c3)": 1.8143974999523804e-07
+      }
+    }
+  },
+  "inventario_KLayout_identico": true
+}

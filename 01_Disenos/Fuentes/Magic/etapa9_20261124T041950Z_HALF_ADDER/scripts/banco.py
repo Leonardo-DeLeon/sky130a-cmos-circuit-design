@@ -1,0 +1,108 @@
+"""Write equivalent electrical benches and define the test stimuli."""
+import argparse
+import csv
+import io
+from itertools import permutations
+import os
+from pathlib import Path
+import re
+
+INPUTS = ('A','B')
+OUTPUTS = ('S','C')
+PORTS = (*INPUTS,*OUTPUTS,'VDD','GND')
+VDD = 1.8
+LOAD_FF = 10
+EDGE_PS = 100
+SKEW_PS = 120
+STATE_PS = 8000
+STEP_PS = 5
+MODELS = Path(os.environ['PDK_ROOT'])/os.environ['PDK']/'libs.tech/ngspice/sky130.lib.spice'
+VECTORS = 'v(A) v(B) v(S) v(C) i(VVDD)'
+
+
+def bits(code):
+    return code>>1,code&1
+
+
+def expected(code):
+    a,b = bits(code)
+    return a^b,a&b
+
+
+def prep_stimuli():
+    schedule = []
+    for mode in ('alineado','A_primera','B_primera'):
+        for old,new in permutations(range(4),2):
+            changed = [i for i,(a,b) in enumerate(zip(bits(old),bits(new))) if a!=b]
+            if mode!='alineado' and len(changed)!=2:
+                continue
+            offsets = {i:0 for i in changed}
+            if mode!='alineado':
+                offsets[int(mode=='A_primera')] = SKEW_PS
+            schedule.append((old,new,mode,offsets))
+    points = [[(0,b)] for b in bits(schedule[0][0])]
+    previous = bits(schedule[0][0])
+    stream = io.StringIO()
+    csvout = csv.writer(stream,lineterminator='\n')
+    csvout.writerow(['caso','origen','destino','modo','hamming','inicio_ps',
+                     'muestra_origen_ps','muestra_destino_ps','offset_A_ps','offset_B_ps'])
+    for i,(old,new,mode,offsets) in enumerate(schedule):
+        reset = i*2*STATE_PS
+        t = reset+STATE_PS
+        csvout.writerow([i,f'{old:02b}',f'{new:02b}',mode,len(offsets),t,t-1000,t+STATE_PS-1000,
+                         offsets.get(0,''),offsets.get(1,'')])
+        start,finish = bits(old),bits(new)
+        for j,trace in enumerate(points):
+            if previous[j]!=start[j]:
+                trace.extend([(reset,previous[j]),(reset+EDGE_PS,start[j])])
+            if j in offsets:
+                edge = t+offsets[j]
+                trace.extend([(edge,start[j]),(edge+EDGE_PS,finish[j])])
+        previous = finish
+    return stream.getvalue(),points,len(schedule)*2*STATE_PS
+
+
+def pwl(points):
+    return 'PWL('+' '.join(f'{t}p {v*VDD:g}' for t,v in points)+')'
+
+
+def tran_control(stop, data):
+    return ['.control','set wr_singlescale','set numdgt=12','set wr_vecnames',
+            f'tran {STEP_PS}p {stop}p 0 {STEP_PS}p',f'wrdata {data} {VECTORS}','quit','.endc']
+
+
+def generate(phase, source):
+    prefix = f'HA_{phase}'
+    netlist = source.read_text()
+    top = re.search(r'^\.subckt (HALF_ADDER(?:_RC)?) (.+)$',netlist,re.I|re.M)
+    pins = top[2].upper().split() if top else []
+    if sorted(pins)!=sorted(PORTS):
+        raise ValueError(f'{source}: interfaz inesperada {pins}')
+    Path(f'{prefix}.inc').write_text(re.sub(r'(?mi)^\.end\s*$','',netlist))
+    common = [f'Half Adder {phase}, 10 fF por salida',
+              f'.lib "{MODELS}" tt','.temp 27',f'.include {prefix}.inc','VVDD VDD 0 1.8',
+              f'xDUT {" ".join("0" if p=="GND" else p for p in pins)} {top[1]}',
+              'CLS S 0 10f','CLC C 0 10f']
+    dc = [*common,'VA A 0 0','VB B 0 0','.control','set wr_singlescale','set numdgt=12']
+    for i in range(4):
+        dc.extend(f'alter V{p} {val*VDD:g}' for p,val in zip(INPUTS,bits(i)))
+        dc.extend(['op',f'let idx = {i}','setscale idx',f'wrdata {prefix}_dc.tsv {VECTORS}','set appendwrite'])
+    dc.extend(['quit','.endc','.end'])
+    Path(f'{prefix}_dc.spice').write_text('\n'.join(dc)+'\n')
+    stim,points,stop = prep_stimuli()
+    table = Path('estimulos.csv')
+    if phase=='pre':
+        table.write_text(stim)
+    elif table.read_text()!=stim:
+        raise ValueError('Los dos bancos deben usar los mismos estímulos.')
+    dynamic = [*common,*(f'V{pin} {pin} 0 {pwl(w)}' for pin,w in zip(INPUTS,points)),
+               *tran_control(stop,f'{prefix}_tran.tsv'),'.end']
+    Path(f'{prefix}_tran.spice').write_text('\n'.join(dynamic)+'\n')
+
+
+if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('phase',choices=['pre','post'])
+    parser.add_argument('source',type=Path)
+    args = parser.parse_args()
+    generate(args.phase,args.source)

@@ -1,0 +1,35 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+Flattening unmatched subcell NAND in circuit XNOR2 (1)(4 instances)
+Flattening unmatched subcell inver in circuit XNOR2 (1)(1 instance)
+
+Subcircuit summary:
+Circuit 1: XNOR2                           |Circuit 2: XNOR2                           
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (9)                |sky130_fd_pr__pfet_01v8 (9)                
+sky130_fd_pr__nfet_01v8 (9)                |sky130_fd_pr__nfet_01v8 (9)                
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: XNOR2                           |Circuit 2: XNOR2                           
+-------------------------------------------|-------------------------------------------
+GND                                        |GND                                        
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+A                                          |A                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes XNOR2 and XNOR2 are equivalent.
+
+Final result: Circuits match uniquely.
+.

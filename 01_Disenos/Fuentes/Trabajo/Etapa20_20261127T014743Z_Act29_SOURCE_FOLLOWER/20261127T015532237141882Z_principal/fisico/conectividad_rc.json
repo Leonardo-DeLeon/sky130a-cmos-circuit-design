@@ -1,0 +1,60 @@
+{
+  "top": "SOURCE_FOLLOWER",
+  "orden_esquematico": [
+    "vin",
+    "vout",
+    "gnd",
+    "vdd",
+    "vbias"
+  ],
+  "orden_rc": [
+    "vin",
+    "vout",
+    "gnd",
+    "vdd",
+    "vbias"
+  ],
+  "dispositivos_DGSB": [
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "W_um": 4.0,
+      "L_um": 1.0,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vout",
+      "G": "vbias",
+      "S": "gnd",
+      "B": "gnd"
+    },
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "W_um": 8.0,
+      "L_um": 0.5,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vdd",
+      "G": "vin",
+      "S": "vout",
+      "B": "gnd"
+    }
+  ],
+  "resistores": 166,
+  "capacitores": 14,
+  "nodos_por_red_al_reducir": {
+    "vin": 2,
+    "vout": 3,
+    "gnd": 97,
+    "vdd": 2,
+    "vbias": 2
+  },
+  "permutaciones_lvs_por_puerta": [
+    "vin"
+  ],
+  "permutaciones_rc_por_puerta": [
+    "vin"
+  ],
+  "rc_sim_sha256": "63eb667088539d7659bbb477c184f9da4bf3e0272f2e66533ffe9e42904cedf3",
+  "rc_sha256": "5225c4dd48e1c5707101f675cda1b6915702d4e5e1c3c97ea824462ed2637e8c"
+}

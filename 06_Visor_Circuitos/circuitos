@@ -1,0 +1,588 @@
+#!/usr/bin/env python3
+"""Menú de consulta y reproducción explícita de las entregas SKY130A."""
+import argparse
+import base64
+import gzip
+import hashlib
+import json
+import os
+from pathlib import Path, PureWindowsPath
+import shutil
+import shlex
+import subprocess
+import sys
+import tempfile
+from datetime import datetime, timezone
+from itertools import islice
+
+sys.dont_write_bytecode = True
+from proyecto import (
+    ANALISIS, CATEGORIAS, DOCS, ESTADO, EVIDENCIA, OPCIONALES, PARASITOS, PDF,
+    ROLES, ROOT, RUBROS, activity_title, read_catalog,
+)
+from graficas import is_table, plot_table
+
+PDK_ROOT = Path(os.environ.get("PDK_ROOT", "/usr/local/share/pdk"))
+PDK = os.environ.get("PDK", "sky130A")
+TECH = PDK_ROOT / PDK / "libs.tech"
+XRC = TECH / "xschem/xschemrc"
+MRC = TECH / "magic/sky130A.magicrc"
+CAPAS = TECH / "klayout/tech/sky130A.lyp"
+KLAYOUT = os.environ.get("KLAYOUT_EXE") or shutil.which("klayout")
+ENV = dict(os.environ, PDK_ROOT=str(PDK_ROOT), PDK=PDK, PYTHONNOUSERSITE="1", PYTHONDONTWRITEBYTECODE="1")
+for key in ("PYTHONPATH", "PYTHONHOME", "XSCHEM_USER_LIBRARY_PATH"):
+    ENV.pop(key, None)
+from ejecucion import ejecutar_banco, validar_banco
+from interactivo import BANKS, open_bank, open_schematic
+
+
+
+def menu(title, options, back="Volver"):
+    while True:
+        print(f"\n=== {title} ===")
+        for number, label in options.items():
+            print(f"{number:>3}) {label}")
+        print(f"  0) {back}")
+        try:
+            answer = input("Elige una opción: ").strip()
+        except EOFError:
+            return None
+        if answer == "0":
+            return None
+        for number in options:
+            if answer == str(number):
+                return number
+        print("Opción inválida.")
+
+
+def items(v, *keys):
+    return [item for key in keys for item in v["archivos"].get(key, [])]
+
+
+def check_file(path):
+    try:
+        return path.is_file() and path.stat().st_size > 0 and os.access(str(path), os.R_OK)
+    except OSError:
+        return False
+
+
+def path_of(item):
+    path = Path(item["ruta"])
+    if not check_file(path):
+        raise OSError(f"Falta, no se puede leer o está vacío\n{path}")
+    return path
+
+
+def item_name(item):
+    path = Path(item["ruta"])
+    name = item.get("etiqueta")
+    label = f"{name} · {path.name}" if name else f"{path.parent.name}/{path.name}"
+    source = item.get("origen")
+    return f"{label} [{source}]" if source else label
+
+
+def action(title, files, opener):
+    unique = {item["ruta"]: item for item in reversed(files)}
+    options = list(reversed(unique.values()))
+    if not options:
+        print(f"{title} pendiente. Falta un archivo vinculado a esta revisión.")
+        return
+    if len(options) == 1:
+        opener(options[0])
+        return
+    while True:
+        sel = menu(title, dict(enumerate((item_name(file) for file in options), 1)))
+        if sel is None:
+            return
+        safe_open(lambda: opener(options[sel - 1]))
+
+
+def program(name):
+    preferred = Path(os.environ.get("SKY130_" + name.upper(), "/usr/local/bin/" + name))
+    found = str(preferred) if os.access(str(preferred), os.X_OK) else shutil.which(name)
+    if found:
+        return found
+    raise OSError(f"Falta el ejecutable {name}.")
+
+
+def run(command, **kwargs):
+    return subprocess.run([str(arg) for arg in command], check=True, **kwargs)
+
+
+def safe_open(operation):
+    try:
+        operation()
+    except subprocess.CalledProcessError as exc:
+        print(f"{Path(exc.cmd[0]).name} terminó con código {exc.returncode}. "
+              "Consulta la ruta y los mensajes anteriores.", file=sys.stderr)
+    except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired) as exc:
+        print(exc, file=sys.stderr)
+
+
+def x_connected():
+    if not ENV.get("DISPLAY"):
+        return False
+    tester = shutil.which("xdpyinfo")
+    if not tester:
+        return True
+    try:
+        return subprocess.run([tester], env=ENV, stdout=subprocess.DEVNULL,
+                              stderr=subprocess.DEVNULL, timeout=3).returncode == 0
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+
+
+def require_x():
+    if not x_connected():
+        raise OSError("WSLg no ofrece un servidor X accesible. "
+                      "Puedes consultar las vistas exportadas desde el inventario cuando estén disponibles.")
+
+
+def open_xschem(item, v):
+    path = path_of(item)
+    print(f"Esquemático original\n{path}")
+    require_x()
+    open_schematic(path, ENV)
+
+
+def open_interactive_bank(item, v):
+    if v.get("rol") != "definitiva":
+        return open_xschem(item, v)
+    path = path_of(item)
+    require_x()
+    try:
+        answer = input("Escribe REPRODUCIR para habilitar Simulate en esta sesión: ").strip()
+    except EOFError:
+        answer = ""
+    if answer != "REPRODUCIR":
+        print("Simulación cancelada.")
+        return
+    print("En Xschem, pulsa Netlist y Simulate. Ctrl+clic en LOAD WAVES recarga las ondas.")
+    open_bank(path, ENV)
+
+
+def open_magic(item):
+    path = path_of(item)
+    print(f"Layout original\n{path}")
+    require_x()
+    with tempfile.TemporaryDirectory(prefix="circuitos_magic_") as tmp:
+        work = Path(tmp)
+        for source in path.parent.glob("*.mag"):
+            if source.is_file():
+                shutil.copyfile(source, work / source.name)
+        rc = work / "consulta.tcl"
+        rc.write_text('source $env(CIRCUITOS_MRC)\ndrc off\n')
+        load = work / "cargar.tcl"
+        load.write_text(
+            'load $env(CIRCUITOS_CELDA) -dereference -fail\n'
+            'foreach cell [cellname list allcells] {cellname writeable $cell false}\n'
+        )
+        env = dict(ENV, CIRCUITOS_MRC=str(MRC), CIRCUITOS_CELDA=path.stem)
+        run([program("magic"), "-noconsole", "-rcfile", rc, load.name], cwd=work, env=env)
+
+
+def win_path(path):
+    result = run([program("wslpath"), "-w", path], stdout=subprocess.PIPE, text=True, timeout=5)
+    return result.stdout.rstrip("\r\n")
+
+
+def open_klayout(item, v):
+    path = path_of(item)
+    print(f"GDSII de entrega\n{path}")
+    if not KLAYOUT:
+        raise OSError("Define KLAYOUT_EXE para abrir la GUI o consulta el informe guardado.")
+    exe = Path(KLAYOUT).resolve(strict=True)
+    layers = items(v, "capas")
+    layers = path_of(layers[0]) if layers else CAPAS
+    convert = win_path if exe.suffix.lower()==".exe" else str
+    command = [exe, "-ne", "-nc"]
+    if check_file(layers):
+        command += ["-l", convert(layers)]
+    run(command + [convert(path)], cwd=path.parent, env=ENV)
+
+
+def open_desktop(path):
+    print(f"Ruta\n{path}")
+    if path.is_file() and path.suffix.lower() in (".txt",".csv",".md",".tsv",".log",".spice",".out",".json"):
+        read_text(path)
+        return
+    configured = ENV.get("SKY130_OPEN")
+    if configured:
+        run([configured, path], env=ENV)
+        return
+    for name in ("xdg-open", "wslview"):
+        opener = shutil.which(name)
+        if opener and subprocess.run([opener, path], env=ENV).returncode == 0:
+            return
+    raise OSError("Abre la ruta indicada con el visor de tu escritorio.")
+
+
+def read_text(path):
+    print(f"\n{path}\n", flush=True)
+    less = shutil.which("less")
+    if path.suffix != ".gz" and less and sys.stdin.isatty() and sys.stdout.isatty():
+        run([less, "-F", "-X", "--", path], env=dict(ENV, LESSSECURE="1"))
+        return
+    open_data = gzip.open if path.suffix == ".gz" else open
+    with open_data(path, "rt", encoding="utf-8", errors="replace") as source:
+        for line in islice(source, 24):
+            print(line, end="")
+        if next(source, None) is not None:
+            print("\n[Vista previa de 24 líneas. La ruta anterior contiene el archivo completo.]")
+
+
+def open_raw(path):
+    print(f"Ondas guardadas de Ngspice\n{path}\n"
+          "Usa display para listar señales, plot <señal> para graficar con WSLg, "
+          "asciiplot <señal> para la terminal y quit para volver.", flush=True)
+    with tempfile.TemporaryDirectory(prefix="circuitos_ondas_") as tmp:
+        work = Path(tmp)
+        (work / "onda.raw").symlink_to(path)
+        init = work / ".spiceinit"
+        commands = "set history=0\nload onda.raw\n"
+        env = dict(ENV, SPICE_USERINIT_DIR=str(work))
+        if sys.stdin.isatty():
+            init.write_text(commands)
+            run([program("ngspice"), "-i"], cwd=work, env=env)
+        else:
+            init.write_text(commands + "display\nquit\n")
+            run([program("ngspice"), "-b"], cwd=work, env=env, stdin=subprocess.DEVNULL)
+
+
+def open_file(item):
+    path = path_of(item)
+    if item.get("tipo") == "raw" or path.suffix == ".raw":
+        open_raw(path)
+    elif path.suffix.lower() in (".svg", ".png", ".pdf", ".html", ".zip"):
+        open_desktop(path)
+    else:
+        read_text(path)
+
+
+def open_folder(v):
+    folder = Path(v["resultados"])
+    if not folder.is_dir():
+        raise OSError(f"La carpeta de resultados no está disponible\n{folder}")
+    open_desktop(folder)
+
+
+def wave_menu(v, phase):
+    label = "Pre-layout" if phase == "pre" else "Post-layout"
+    files = available(v, phase)
+    groups = [(title, [i for i in files if i.get("analisis", "complementario") == key], open_file)
+              for key, title in ANALISIS.items()]
+    groups.extend([
+        (RUBROS[f"bancos_{phase}"], available(v, f"bancos_{phase}"), read_artifact),
+        ("Graficar dos columnas de una tabla guardada",
+         [i for i in files if i.get("tipo") == "datos" and is_table(Path(i["ruta"]))],
+         lambda item: plot_table(path_of(item), menu, open_desktop)),
+    ])
+    grouped_actions(label, groups)
+
+
+def read_artifact(item):
+    read_text(path_of(item))
+
+
+def grouped_actions(title, groups):
+    options = {n: label for n, (label, files, _) in enumerate(groups, 1) if files}
+    if not options:
+        print(f"{title} · sin archivos disponibles.")
+        return
+    while True:
+        sel = menu(title, options)
+        if sel is None:
+            return
+        label, files, opener = groups[sel - 1]
+        safe_open(lambda: action(label, files, opener))
+
+
+def grouped_files(v, title, keys):
+    grouped_actions(title, [(RUBROS[key], available(v, key), open_file) for key in keys])
+
+
+def reproduction_menu(v):
+    tasks = list(v.get("reproducir", []))
+    for phase in ("pre", "post"):
+        for bank in items(v, f"bancos_{phase}"):
+            name = path_of(bank).name
+            tasks.append(dict(tipo="banco", nombre=f"{phase} · {name}", ruta=bank["ruta"]))
+    if not tasks:
+        print("Reproducción pendiente. Falta un flujo ejecutable para esta revisión.")
+        return
+    sel = menu("Reproducción", dict(enumerate((task["nombre"] for task in tasks), 1)))
+    if sel is None:
+        return
+    task = tasks[sel - 1]
+    print(f"{task['nombre']}\nÁrea de trabajo\n{v['carpeta']}\n"
+          "Se ejecutarán herramientas EDA y se escribirán resultados en una corrida nueva.")
+    try:
+        agreed = input("Escribe REPRODUCIR para confirmar: ")
+    except EOFError:
+        agreed = ""
+    if agreed != "REPRODUCIR":
+        print("Reproducción cancelada.")
+        return
+    path = path_of(task)
+    runs = Path(ENV.get("SKY130_RUNS", ROOT/"02_Simulaciones/Corridas")).resolve()
+    if task["tipo"]=="banco":
+        ejecutar_banco(path,runs,program("ngspice"),ENV)
+    else:
+        run([program("bash"),path],cwd=ROOT,env=dict(ENV,SKY130_RUNS=str(runs)))
+
+
+def show_inventory(v):
+    show_revision(v)
+    if v.get("alcance_extraccion"):
+        print(v["alcance_extraccion"])
+    for field, title in RUBROS.items():
+        files = items(v, field)
+        if files:
+            print(f"\n{title}")
+            for item in files:
+                suffix = "" if check_file(Path(item["ruta"])) else " [FALTA O INACCESIBLE]"
+                print(f"  {item_name(item)} · {item['ruta']}{suffix}")
+        elif field not in OPCIONALES:
+            print(f"{title} · sin archivo registrado")
+    for task in v.get("reproducir", []):
+        print(f"Reproducción disponible · {task['nombre']}")
+
+
+def available(v, *keys):
+    return [item for item in items(v, *keys) if check_file(Path(item["ruta"]))]
+
+
+def show_revision(v):
+    print(f"\n{ROLES.get(v.get('rol'), ROLES['historica'])} · {v['nombre']}\n"
+          f"Revisión  {v.get('revision', v['nombre'])}\n"
+          f"Diseño  {v['carpeta']}\nResultados  {v['resultados']}")
+    for key in ("esquema", "layout"):
+        files = items(v, key)
+        if files:
+            print(f"{RUBROS[key]}  {files[0]['ruta']}")
+    for field in ("condiciones_nominales", "limitaciones", "nota"):
+        if v.get(field):
+            print(v[field])
+
+
+def evidence_menu(v):
+    def inspect(item):
+        suffix = Path(item["ruta"]).suffix.lower()
+        if suffix == ".gds":
+            open_klayout(item, v)
+        elif suffix == ".mag":
+            open_magic(item)
+        elif suffix == ".sch":
+            open_xschem(item, v)
+        else:
+            open_file(item)
+
+    while True:
+        groups = {number: (title, available(v, *keys))
+                  for number, (title, keys) in enumerate(EVIDENCIA, 1)}
+        selected = menu("Evidencias de los ocho pasos del PDF", {
+            number: label if files else f"{label} · sin archivo disponible"
+            for number, (label, files) in groups.items()
+        })
+        if selected is None:
+            return
+        title, files = groups[selected]
+        safe_open(lambda: action(title, files, inspect))
+
+
+def circuit_menu(v, title, alternatives=()):
+    def files(label, keys, opener=open_file):
+        return label, lambda: action(label, available(v, *keys), opener), bool(available(v, *keys))
+
+    def grouped(label, keys):
+        return label, lambda: grouped_files(v, label, keys), bool(available(v, *keys))
+
+    def choose_variant():
+        while True:
+            selected = menu("Otras revisiones, variantes y subceldas", {
+                n: f"{ROLES[other['rol']]} · {other['nombre']} · {other['revision']}"
+                for n, other in enumerate(alternatives, 1)
+            })
+            if selected is None:
+                return
+            other = alternatives[selected - 1]
+            circuit_menu(other, title)
+
+    show_revision(v)
+    while True:
+        actions = {
+            1: files("Abrir esquemático en Xschem", ("esquema",), lambda item: open_xschem(item, v)),
+            2: files("Abrir testbench Xschem", ("banco",), lambda item: open_interactive_bank(item, v)),
+            3: ("Consultar resultados pre-layout", lambda: wave_menu(v, "pre"),
+                bool(available(v, "pre", "bancos_pre"))),
+            4: ("Consultar resultados post-layout", lambda: wave_menu(v, "post"),
+                bool(available(v, "post", "bancos_post"))),
+            5: grouped("Comparativas, mediciones y caracterización complementaria",
+                       ("comparativa", "medidas", "caracterizacion")),
+            6: files("Abrir layout en Magic", ("layout",), open_magic),
+            7: files("Abrir GDSII en KLayout", ("gds",), lambda item: open_klayout(item, v)),
+            8: files("Consultar DRC", ("drc",)),
+            9: files("Consultar LVS", ("lvs",)),
+            10: grouped("Consultar extracción · C, RC distribuida y dispositivos para LVS",
+                        (*PARASITOS, "extraido")),
+            11: grouped("Informes, limitaciones e incidencias",
+                        ("informe", "complementos", "procedencia", "similitud", "manifiesto")),
+            12: files("Consultar matriz de cumplimiento", ("matriz",)),
+            13: ("Consultar evidencias de los ocho pasos del PDF", lambda: evidence_menu(v), True),
+            14: ("Abrir carpeta de resultados", lambda: open_folder(v), Path(v["resultados"]).is_dir()),
+            15: ("Reproducir verificaciones con confirmación explícita",
+                 lambda: reproduction_menu(v), bool(v.get("reproducir") or available(v, "bancos_pre", "bancos_post"))),
+            16: ("Consultar inventario y archivos faltantes", lambda: show_inventory(v), True),
+            17: files("Abrir testbench histórico en Xschem", ("banco_antecedente",),
+                      lambda item: open_xschem(item, v)),
+            18: grouped("Símbolos, bancos SPICE y dependencias",
+                        ("simbolo", "bancos_pre", "bancos_post", "dependencias", "config")),
+            19: files("Consultar capturas físicas e inspección KLayout", ("klayout",)),
+            20: ("Otras revisiones, variantes y subceldas", choose_variant, bool(alternatives)),
+        }
+        selected = menu(title, {n: label for n, (label, _, present) in actions.items() if present},
+                        back="Regresar")
+        if selected is None:
+            return
+        safe_open(actions[selected][1])
+
+
+def activity_menu(activity):
+    title = activity_title(activity)
+    variants = activity["variantes"]
+    if not variants:
+        print(f"\n{title}\n{activity['nota_estado']}\nSin carpeta de entrega ni archivos propios registrados.")
+        return
+    variant = next(v for v in variants if v["rol"] == "definitiva")
+    alternatives = [v for v in variants if v is not variant] + activity["antecedentes"]
+    circuit_menu(variant, title, alternatives)
+
+
+def check(catalog):
+    broken = []
+    paths = {Path(p) for p in catalog["fuentes"] + [catalog["respaldo"], str(DOCS / "INVENTARIO.md")]}
+    paths.update(Path(i["ruta"]) for i in catalog.get("documentacion", []))
+    variants = [v for activity in catalog["actividades"] for v in activity["variantes"]]
+    for v in variants + catalog["accesos_previos"]:
+        for key in ("carpeta", "resultados"):
+            folder = Path(v[key])
+            if not folder.is_dir():
+                broken.append(str(folder))
+        paths.update(Path(item["ruta"]) for group in v["archivos"].values() for item in group)
+        for phase in ("pre", "post"):
+            other = "post" if phase == "pre" else "pre"
+            forbidden = {i["ruta"] for i in items(v, other, f"bancos_{other}", "comparativa")}
+            broken.extend(f"Fase {phase} ambigua · {i['ruta']}" for i in items(v, phase, f"bancos_{phase}")
+                          if i["ruta"] in forbidden or i.get("analisis", "complementario") not in ANALISIS)
+        for task in v.get("reproducir", []):
+            paths.update(Path(v["carpeta"]) / name for name in task.get("entradas", []))
+            if "analizador" in task:
+                paths.add(Path(task["analizador"]))
+    paths.update((XRC, MRC, CAPAS, ROOT/"07_Entorno/xschemrc", BANKS,
+                  ROOT/"07_Entorno/interactivo.tcl", ROOT/"06_Visor_Circuitos/interactivo.py"))
+    interactive_paths = set(json.loads(BANKS.read_text()))
+    definitive_banks = {str(Path(item["ruta"]).relative_to(ROOT)) for v in variants
+                        if v["rol"] == "definitiva" for item in items(v, "banco")}
+    broken.extend(f"Banco interactivo sin correspondencia · {rel}"
+                  for rel in sorted(definitive_banks ^ interactive_paths))
+    paths.update(ROOT/"01_Disenos"/f"{a['numero']:02d}.md" for a in catalog["actividades"])
+    paths.update(Path(t["ruta"]) for v in variants for t in v.get("reproducir",[]))
+    broken.extend(str(p) for p in sorted(paths) if not check_file(p))
+    for executable in ("xschem", "magic", "ngspice", "netgen"):
+        try:
+            print(f"OK {executable} · {program(executable)}")
+        except OSError as exc:
+            broken.append(str(exc))
+    paths.update((ROOT/"07_Entorno/xschemrc",))
+    optional = KLAYOUT if KLAYOUT else "GUI opcional sin configurar"
+    print(f"KLayout · {optional}")
+    links=[]
+    for path in ROOT.rglob("*"):
+        if path.is_symlink():
+            links.append(path)
+            if Path(os.readlink(path)).is_absolute() or ROOT not in path.resolve().parents or not path.exists():
+                broken.append(str(path))
+    print(f"{len(catalog['actividades'])} actividades oficiales y {len(paths)} rutas de archivo comprobadas.")
+    print(f"{len(links)} enlaces internos comprobados.")
+    for problem in dict.fromkeys(broken):
+        print(f"FALTA o inaccesible · {problem}")
+    print(f"Problemas de rutas y herramientas · {len(set(broken))}")
+    return bool(broken)
+
+
+def documentation(catalog):
+    paths = {1: ESTADO, 2: PDF, 3: DOCS / "INVENTARIO.md", 4: ROOT / "README.md",
+             5: DOCS / "INFORME_ORGANIZACION.md", 8: DOCS / "FALTANTES.md"}
+    options = {i: path.name for i, path in paths.items()}
+    options.update({6: "Comprobar instalación y archivos",
+                    7: "Accesos históricos y variantes",
+                    9: "Guías, matrices e informes de entrega"})
+    while True:
+        selected = menu("Estado y documentación general", dict(sorted(options.items())))
+        if selected is None:
+            return
+        if selected == 6:
+            check(catalog)
+        elif selected == 7:
+            legacy = catalog["accesos_previos"]
+            while True:
+                index = menu("Accesos históricos y variantes", dict(enumerate((v["nombre"] for v in legacy), 1)))
+                if index is None:
+                    break
+                circuit_menu(legacy[index - 1], legacy[index - 1]["nombre"])
+        elif selected == 9:
+            safe_open(lambda: action(options[9], catalog.get("documentacion", []), open_file))
+        else:
+            safe_open(lambda: open_file({"ruta": str(paths[selected])}))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--comprobar", action="store_true", help="verificar herramientas, rutas y enlaces")
+    mode.add_argument("--inventario", action="store_true", help="listar las actividades y los archivos enlazados")
+    args = parser.parse_args()
+    try:
+        catalog = read_catalog()
+    except (OSError, ValueError, KeyError) as exc:
+        parser.exit(1, f"Error al leer el catálogo o el estado canónico. {exc}\n")
+    if args.comprobar:
+        return int(check(catalog))
+    if args.inventario:
+        for act in catalog["actividades"]:
+            print(f"\n{activity_title(act)}\n{act['nota_estado']}")
+            if not act["variantes"]:
+                print("Sin archivos de revisión registrados.")
+            variants = sorted(act["variantes"], key=lambda v: v["rol"] != "definitiva")
+            for v in variants + act["antecedentes"]:
+                show_inventory(v)
+        return 0
+    options = {i: category[0] for i, category in enumerate(CATEGORIAS, 1)}
+    options.update({5: "Actividades parciales y pendientes", 6: "Estado y documentación general"})
+    while True:
+        selected = menu("Circuitos SKY130A", options, back="Salir")
+        if selected is None:
+            return 0
+        if selected == 6:
+            documentation(catalog)
+            continue
+        if selected == 5:
+            category = {a["numero"]: a for a in catalog["actividades"] if a["estado"] != "COMPLETA"}
+        else:
+            numbers = CATEGORIAS[selected - 1][2]
+            category = {a["numero"]: a for a in catalog["actividades"] if a["numero"] in numbers}
+        choices = {n: f"{a['nombre']} [{a['estado']}]" for n, a in category.items()}
+        while True:
+            number = menu(options[selected], choices, back="Regresar")
+            if number is None:
+                break
+            activity_menu(category[number])
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except KeyboardInterrupt:
+        print("\nConsulta interrumpida.", file=sys.stderr)
+        sys.exit(130)
+

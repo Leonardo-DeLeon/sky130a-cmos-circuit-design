@@ -1,0 +1,215 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/TB_CONTADOR4.sch
+**.subckt TB_CONTADOR4
+xDUT CLK RST Q0 Q1 Q2 Q3 VDD 0 CONTADOR4
+VCLK CLK 0 PWL(0 0.0 23.95n 0.0 24.05n 1.8 36.95n 1.8 37.05n 0.0 49.95n 0.0 50.05n 1.8 62.95n 1.8 63.05n 0.0 75.95n 0.0 76.05n 1.8
++ 88.95n 1.8 89.05n 0.0 101.95n 0.0 102.05n 1.8 114.95n 1.8 115.05n 0.0 127.95n 0.0 128.05n 1.8 140.95n 1.8 141.05n 0.0 153.95n 0.0
++ 154.05n 1.8 166.95n 1.8 167.05n 0.0 179.95n 0.0 180.05n 1.8 192.95n 1.8 193.05n 0.0 205.95n 0.0 206.05n 1.8 218.95n 1.8 219.05n 0.0
++ 231.95n 0.0 232.05n 1.8 244.95n 1.8 245.05n 0.0 257.95n 0.0 258.05n 1.8 270.95n 1.8 271.05n 0.0 283.95n 0.0 284.05n 1.8 296.95n 1.8
++ 297.05n 0.0 309.95n 0.0 310.05n 1.8 322.95n 1.8 323.05n 0.0 335.95n 0.0 336.05n 1.8 348.95n 1.8 349.05n 0.0 361.95n 0.0 362.05n 1.8
++ 374.95n 1.8 375.05n 0.0 387.95n 0.0 388.05n 1.8 400.95n 1.8 401.05n 0.0 413.95n 0.0 414.05n 1.8 426.95n 1.8 427.05n 0.0 439.95n 0.0
++ 440.05n 1.8 452.95n 1.8 453.05n 0.0 465.95n 0.0 466.05n 1.8 478.95n 1.8 479.05n 0.0 491.95n 0.0 492.05n 1.8 504.95n 1.8 505.05n 0.0
++ 517.95n 0.0 518.05n 1.8 530.95n 1.8 531.05n 0.0 543.95n 0.0 544.05n 1.8 556.95n 1.8 557.05n 0.0 569.95n 0.0 570.05n 1.8 582.95n 1.8
++ 583.05n 0.0 595.95n 0.0 596.05n 1.8 608.95n 1.8 609.05n 0.0 621.95n 0.0 622.05n 1.8 634.95n 1.8 635.05n 0.0 647.95n 0.0 648.05n 1.8
++ 660.95n 1.8 661.05n 0.0 673.95n 0.0 674.05n 1.8 686.95n 1.8 687.05n 0.0 699.95n 0.0 700.05n 1.8 712.95n 1.8 713.05n 0.0 725.95n 0.0
++ 726.05n 1.8 738.95n 1.8 739.05n 0.0 751.95n 0.0 752.05n 1.8 764.95n 1.8 765.05n 0.0 777.95n 0.0 778.05n 1.8 790.95n 1.8 791.05n 0.0
++ 803.95n 0.0 804.05n 1.8 816.95n 1.8 817.05n 0.0 829.95n 0.0 830.05n 1.8 842.95n 1.8 843.05n 0.0 855.95n 0.0 856.05n 1.8 868.95n 1.8
++ 869.05n 0.0 881.95n 0.0 882.05n 1.8 894.95n 1.8 895.05n 0.0 907.95n 0.0 908.05n 1.8 920.95n 1.8 921.05n 0.0 933.95n 0.0 934.05n 1.8
++ 946.95n 1.8 947.05n 0.0 959.95n 0.0 960.05n 1.8 972.95n 1.8 973.05n 0.0 985.95n 0.0 986.05n 1.8 998.95n 1.8 999.05n 0.0 1011.95n 0.0
++ 1012.05n 1.8 1024.95n 1.8 1025.05n 0.0 1037.95n 0.0 1038.05n 1.8 1050.95n 1.8 1051.05n 0.0 1063.95n 0.0 1064.05n 1.8 1076.95n 1.8 1077.05n
++ 0.0 1089.95n 0.0 1090.05n 1.8 1102.95n 1.8 1103.05n 0.0 1115.95n 0.0 1116.05n 1.8 1128.95n 1.8 1129.05n 0.0 1141.95n 0.0 1142.05n 1.8
++ 1154.95n 1.8 1155.05n 0.0 1167.95n 0.0 1168.05n 1.8 1220.95n 1.8 1221.05n 0.0 1246.95n 0.0 1247.05n 1.8 1259.95n 1.8 1260.05n 0.0 1327.95n
++ 0.0 1328.05n 1.8 1340.95n 1.8 1341.05n 0.0)
+VRST RST 0 PWL(0 1.8 67.95n 1.8 68.05n 0.0 924.95n 0.0 925.05n 1.8 950.95n 1.8 951.05n 0.0 1184.95n 0.0 1185.05n 1.8 1319.95n 1.8
++ 1320.05n 0.0)
+VVDD VDD 0 1.8
+CQ0 Q0 0 10f
+CQ1 Q1 0 10f
+CQ2 Q2 0 10f
+CQ3 Q3 0 10f
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options klu reltol=1e-5 abstol=1e-13 vntol=1e-7
+.save v(clk) v(rst) v(q0) v(q1) v(q2) v(q3)
+.tran 50p 1357.0n 0 50p
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  CONTADOR4.sym # of pins=8
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/CONTADOR4.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/CONTADOR4.sch
+.subckt CONTADOR4 CLK RST Q0 Q1 Q2 Q3 VDD GND
+*.ipin CLK
+*.ipin RST
+*.opin Q0
+*.opin Q1
+*.opin Q2
+*.opin Q3
+*.iopin VDD
+*.iopin GND
+xNotReset RST VDD GND NRST inver
+xBit0 NRST VDD CLK Q0 QB0 VDD GND JK_FF
+xSet1 NRST Q0 J1 VDD GND AND2_COMPACT
+xReset1 RST Q0 K1 VDD GND OR2
+xBit1 J1 K1 CLK Q1 QB1 VDD GND JK_FF
+xT2 Q0 Q1 T2 VDD GND AND2_COMPACT
+xSet2 NRST T2 J2 VDD GND AND2_COMPACT
+xReset2 RST T2 K2 VDD GND OR2
+xBit2 J2 K2 CLK Q2 QB2 VDD GND JK_FF
+xT3 T2 Q2 T3 VDD GND AND2_COMPACT
+xSet3 NRST T3 J3 VDD GND AND2_COMPACT
+xReset3 RST T3 K3 VDD GND OR2
+xBit3 J3 K3 CLK Q3 QB3 VDD GND JK_FF
+.ends
+
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  JK_FF.sym # of pins=7
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/JK_FF.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/JK_FF.sch
+.subckt JK_FF J K CLK Q Qbar VDD GND
+*.ipin J
+*.ipin K
+*.ipin CLK
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xNotK K VDD GND KB inver
+xSetTerm J Qbar J_Qbar VDD GND AND2_COMPACT
+xHoldTerm KB Q KB_Q VDD GND AND2_COMPACT
+xNext J_Qbar KB_Q D_JK VDD GND OR2
+xState D_JK CLK Q Qbar VDD GND DFF_MS
+.ends
+
+
+* expanding   symbol:  AND2_COMPACT.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/AND2_COMPACT.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/AND2_COMPACT.sch
+.subckt AND2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 X A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 X B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z X VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 X A N GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM5 N B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM6 Z X GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  OR2.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/OR2.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/OR2.sch
+.subckt OR2 A B Y VDD GND
+*.ipin A
+*.ipin B
+*.opin Y
+*.iopin VDD
+*.iopin GND
+xNOR A B NOR_OUT VDD GND NOR2_COMPACT
+xINV NOR_OUT VDD GND Y inver
+.ends
+
+
+* expanding   symbol:  DFF_MS.sym # of pins=6
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/DFF_MS.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/DFF_MS.sch
+.subckt DFF_MS D CLK Q Qbar VDD GND
+*.ipin D
+*.ipin CLK
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xClock1 CLK VDD GND DLY1 inver
+xClock2 DLY1 VDD GND DLY2 inver
+xClock3 DLY2 VDD GND DLY3 inver
+xClock4 DLY3 VDD GND DLY4 inver
+xClock5 DLY4 VDD GND DLY5 inver
+xClock6 DLY5 VDD GND DLY6 inver
+xEnableM CLK DLY6 EN_M VDD GND NOR2_COMPACT
+xEnableS CLK DLY6 EN_S VDD GND AND2_COMPACT
+xMaster D EN_M QM QMB VDD GND LATCH_D
+xSlave QM EN_S Q Qbar VDD GND LATCH_D
+.ends
+
+
+* expanding   symbol:  NOR2_COMPACT.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/NOR2_COMPACT.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/NOR2_COMPACT.sch
+.subckt NOR2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 Z A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 Z B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  LATCH_D.sym # of pins=6
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/LATCH_D.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/LATCH_D.sch
+.subckt LATCH_D D EN Q Qbar VDD GND
+*.ipin D
+*.ipin EN
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xNotD D VDD GND DB inver
+xGateS D EN S VDD GND AND2_COMPACT
+xGateR DB EN R VDD GND AND2_COMPACT
+xSR S R Q Qbar VDD GND LATCH_SR
+.ends
+
+
+* expanding   symbol:  LATCH_SR.sym # of pins=6
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/LATCH_SR.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/LATCH_SR.sch
+.subckt LATCH_SR S R Q Qbar VDD GND
+*.ipin S
+*.ipin R
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xQ R Qbar Q VDD GND NOR2_COMPACT
+xQbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+
+.GLOBAL VDD
+.end

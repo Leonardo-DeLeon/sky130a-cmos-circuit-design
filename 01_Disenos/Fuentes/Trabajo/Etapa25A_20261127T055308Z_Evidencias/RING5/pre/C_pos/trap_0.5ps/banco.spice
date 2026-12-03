@@ -1,0 +1,12 @@
+RING5 pre C_pos
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-05 abstol=1e-13 vntol=1e-7 plotwinsize=0 method=trap
+.include "../../../historico/xschem/RING5.spice"
+VVDD VDD 0 1.8
+xosc VDD 0 OUT RING5
+CLOAD OUT 0 10f
+IARR 0 xosc.n5 PWL(0 0 0.100n 0 0.105n 1u 0.135n 1u 0.140n 0)
+.save v(vdd) i(vvdd) v(xosc.n1) v(xosc.n2) v(xosc.n3) v(xosc.n4) v(xosc.n5) v(out)
+.tran 0.5p 55n 0 0.5p
+.end

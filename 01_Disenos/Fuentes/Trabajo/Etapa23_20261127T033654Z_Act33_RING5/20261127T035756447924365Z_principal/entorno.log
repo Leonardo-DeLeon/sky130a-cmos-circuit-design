@@ -1,0 +1,96 @@
+Fri Nov 27 03:57:56 UTC 2026
+PDK_ROOT=/usr/local/share/pdk
+PDK=sky130A
+OMP_THREAD_LIMIT=1
+OMP_WAIT_POLICY=PASSIVE
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
+8.3.681
+3.12.12 (main, Feb 12 2026, 00:42:14) [Clang 21.1.4 ] 2.5.5 3.11.2
+0.30.14
+{
+    "foundry": "SW",
+    "foundry-name": "SkyWater",
+    "node": "sky130A",
+    "feature-size": "130nm",
+    "status": "active",
+    "description": "Skywater 0.13um CMOS, local interconnect + high-resistance poly + 5 metal layer backend stack + MiM caps + redistribution layer 1",
+    "options": [
+        "METAL5",
+        "MIM",
+        "REDISTRIBUTION"
+    ],
+    "stdcells": {
+        "sky130_fd_sc_hd": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+        "sky130_fd_sc_hdll": "0ff13a5cac33fa6443c542323e74220113295310",
+        "sky130_fd_sc_hs": "c3d7991a9bcb4fc33cbd43262b44bb5560d6fdd0",
+        "sky130_fd_sc_hvl": "e5413e01fa071029ba84d9faa98d9acd80e75a38",
+        "sky130_fd_sc_lp": "091cb454662cc662a14b6c9d48567ada50288591",
+        "sky130_fd_sc_ls": "4283919deb7eb4ed195c2b6e95431a812491f6d0",
+        "sky130_fd_sc_ms": "29650994547dd83610ccd0a29bae14d665a9e556",
+        "sky130_osu_sc_t12": "unknown",
+        "sky130_osu_sc_t15": "unknown",
+        "sky130_osu_sc_t18": "unknown"
+    },
+    "iocells": {
+        "sky130_fd_io": "3ea30515f909f1c2f7e6ee887e83bd7fb4a78b90"
+    },
+    "primitive": {
+        "sky130_fd_pr": "403964dc7f9cca5ec1a8cc7b4f2a6f532b781676",
+        "sky130_fd_pr_reram": "unknown"
+    },
+    "memory": {
+        "sky130_sram_macros": "unknown",
+        "sky130_fd_bd_sram": "SRAM_BUILD_COMMIT"
+    },
+    "other": {
+        "sky130_ml_xx_hd": "6eb3b0718552b034f1bf1870285ff135e3fb2dcb",
+        "xschem_sky130": "95cbdad0ec5fa457ffb360b6ef5596802c8900ee",
+        "klayout_sky130": "4ea0975391feacbdac697bf07029d8908d292613",
+        "precheck_sky130": "86b7362dacd931bf1fd957c84501bfbe7955fa7c"
+    },
+    "build": {
+        "open_pdks": "1.0.607",
+        "magic": "8.3.681"
+    },
+    "commit": {
+        "open_pdks": "1fa8856ba7699464219b3c76b5345153ae191149",
+        "magic": "4432d7ec00ca744f5c9c3312662dece73ffbe83a"
+    },
+    "reference": {
+        "open_pdks": "026824c7969ce6f4fc9678e6ca04b0a06a596c4b",
+        "magic": "d157eea7f3c397271a0b6d1e5a98b06101284a13",
+        "sky130_fd_pr": "403964dc7f9cca5ec1a8cc7b4f2a6f532b781676",
+        "sky130_fd_io": "3ea30515f909f1c2f7e6ee887e83bd7fb4a78b90",
+        "sky130_fd_sc_hs": "c3d7991a9bcb4fc33cbd43262b44bb5560d6fdd0",
+        "sky130_fd_sc_ms": "29650994547dd83610ccd0a29bae14d665a9e556",
+        "sky130_fd_sc_ls": "4283919deb7eb4ed195c2b6e95431a812491f6d0",
+        "sky130_fd_sc_lp": "091cb454662cc662a14b6c9d48567ada50288591",
+        "sky130_fd_sc_hd": "9cb2d7cb8ed4619094263614039a61b6b2d22a88",
+        "sky130_fd_sc_hdll": "517176b400d616334326c102d9320cff7170a4f6",
+        "sky130_fd_sc_hvl": "e5413e01fa071029ba84d9faa98d9acd80e75a38",
+        "sky130_osu_sc_t12": "unknown",
+        "sky130_osu_sc_t15": "unknown",
+        "sky130_osu_sc_t18": "unknown",
+        "sky130_sram_macros": "unknown",
+        "sky130_fd_bd_sram": "be33adbcf188fdeab5c061699847d9d440f7a084",
+        "sky130_fd_pr_reram": "unknown",
+        "sky130_ml_xx_hd": "6eb3b0718552b034f1bf1870285ff135e3fb2dcb",
+        "xschem_sky130": "95cbdad0ec5fa457ffb360b6ef5596802c8900ee",
+        "klayout_sky130": "4ea0975391feacbdac697bf07029d8908d292613",
+        "precheck_sky130": "86b7362dacd931bf1fd957c84501bfbe7955fa7c"
+    }
+}

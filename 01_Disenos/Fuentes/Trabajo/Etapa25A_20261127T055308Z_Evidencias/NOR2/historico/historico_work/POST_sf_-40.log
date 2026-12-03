@@ -1,0 +1,68 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * nor2 extracted capacitances, 10 ff, sf, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+z                                          1.8
+b                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -3.62222e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  3.72100e-08
+ Reference value :  8.40100e-08
+ Reference value :  1.27829e-07
+ Reference value :  1.71570e-07
+ Reference value :  2.22990e-07
+ Reference value :  2.70670e-07
+ Reference value :  3.26950e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  1.80000e+00
+z01                 =  1.80000e+00
+z02                 =  3.39243e-09
+z03                 =  1.80000e+00
+z04                 =  1.52433e-06
+z05                 =  1.80000e+00
+z06                 =  8.35697e-10
+z07                 =  2.59006e-09
+z08                 =  2.59075e-09
+z09                 =  1.52277e-06
+z10                 =  2.59174e-09
+z11                 =  1.29328e-09
+z12                 =  1.52265e-06
+z13                 =  5.71187e-07
+z14                 =  1.32656e-09
+z15                 =  1.30584e-09
+z16                 =  1.80000e+00
+
+
+Total analysis time (seconds) = 0.248216
+
+Total elapsed time (seconds) = 10.655 
+
+Total DRAM available = 15851.133 MB.
+DRAM currently available = 14781.684 MB.
+Maximum ngspice program size =  417.742 MB.
+Current ngspice program size =  347.035 MB.
+
+Shared ngspice pages =   10.281 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.086 MB.
+

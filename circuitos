@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+exec "${SKY130_PYTHON:-python3}" -E -s -B "$root/06_Visor_Circuitos/circuitos" "$@"

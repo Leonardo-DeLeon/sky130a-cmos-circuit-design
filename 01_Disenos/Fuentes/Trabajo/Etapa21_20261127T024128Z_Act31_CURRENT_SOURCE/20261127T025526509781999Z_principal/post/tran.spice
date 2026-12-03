@@ -1,0 +1,30 @@
+Actividad 31 tran
+.include "../fisico/CURRENT_SOURCE_RC_sim.spice"
+xDUT VBIAS VOUT VDD 0 CURRENT_SOURCE
+VDD VDD 0 1.8 AC 0
+VBIAS VBIAS 0 PWL(0 .444 20n .444 20.2n .394 40n .394 40.2n .444)
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options klu reltol=1e-7 abstol=1e-15 vntol=1e-9
+VIO VOUT load 0
+VCAP load cap 0
+CLOAD cap 0 10f
+VRSET rset 0 PWL(0 60000 60n 60000 60.2n 45000 80n 45000 80.2n 75000 100n 75000 100.2n 500000 120n 500000 120.2n 60000)
+BLOAD load 0 I=V(load)/V(rset)
+.options method=gear maxord=2 reltol=1e-5 abstol=1e-12 vntol=1e-8
+
+
+
+.save v(vout) v(vbias) v(rset) i(vio) i(vcap) i(vdd) @m.xdut.x0.msky130_fd_pr__pfet_01v8[id] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat]
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+tran .01n 140n 0 .02n
+wrdata tran.tsv v(vout) v(vbias) v(rset) i(vio) i(vcap) i(vdd) @m.xdut.x0.msky130_fd_pr__pfet_01v8[id] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vds] @m.xdut.x0.msky130_fd_pr__pfet_01v8[vdsat]
+set filetype=binary
+write tran.raw
+quit
+.endc
+.end

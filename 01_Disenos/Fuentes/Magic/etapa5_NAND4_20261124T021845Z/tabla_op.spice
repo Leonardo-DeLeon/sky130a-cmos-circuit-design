@@ -1,0 +1,118 @@
+NAND4 tabla DC completa
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include final.inc
+.include tabla_extraido.inc
+.temp 27
+VVDD vdd 0 1.8
+VA a 0 0
+VB b 0 0
+VC c 0 0
+VD d 0 0
+XF vdd y_pre a b c d 0 NAND4
+XP a b c d y_post vdd 0 NAND4_EXTRACTED
+Cpre y_pre 0 10f
+Cpost y_post 0 10f
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+op
+wrdata tabla_op_0000.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=1.8
+op
+wrdata tabla_op_0001.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=1.8
+alter VD DC=0.0
+op
+wrdata tabla_op_0010.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=1.8
+alter VD DC=1.8
+op
+wrdata tabla_op_0011.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=1.8
+alter VC DC=0.0
+alter VD DC=0.0
+op
+wrdata tabla_op_0100.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=1.8
+alter VC DC=0.0
+alter VD DC=1.8
+op
+wrdata tabla_op_0101.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=0.0
+op
+wrdata tabla_op_0110.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=0.0
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+op
+wrdata tabla_op_0111.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+op
+wrdata tabla_op_1000.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=1.8
+op
+wrdata tabla_op_1001.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=0.0
+alter VC DC=1.8
+alter VD DC=0.0
+op
+wrdata tabla_op_1010.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=0.0
+alter VC DC=1.8
+alter VD DC=1.8
+op
+wrdata tabla_op_1011.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=0.0
+alter VD DC=0.0
+op
+wrdata tabla_op_1100.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=0.0
+alter VD DC=1.8
+op
+wrdata tabla_op_1101.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=0.0
+op
+wrdata tabla_op_1110.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+op
+wrdata tabla_op_1111.tsv v(a) v(b) v(c) v(d) v(y_pre) v(y_post)
+quit
+.endc
+.end

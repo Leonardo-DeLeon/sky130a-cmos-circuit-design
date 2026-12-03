@@ -1,0 +1,33 @@
+OR2 SKY130A post
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "post.inc"
+.temp 27
+VVDD vdd 0 1.8
+VA a 0 DC 0 PWL(0 0 40n 0 40.1n 1.8 80n 1.8 80.1n 0 100n 0)
+VB b 0 DC 0 PWL(0 0 20n 0 20.1n 1.8 60n 1.8 60.1n 0 100n 0)
+XDUT a b y vdd 0 OR2
+CLOAD y 0 10f
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+alter VB DC=0
+dc VA 0 1.8 0.005
+wrdata post_dc_a0.tsv v(a) v(b) v(y) i(vvdd)
+alter VB DC=1.8
+dc VA 0 1.8 0.005
+wrdata post_dc_a1.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=0
+dc VB 0 1.8 0.005
+wrdata post_dc_b0.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=1.8
+dc VB 0 1.8 0.005
+wrdata post_dc_b1.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=0
+alter VB DC=0
+tran 10p 100n
+wrdata post_tran.tsv v(a) v(b) v(y) i(vvdd)
+quit
+.endc
+.end

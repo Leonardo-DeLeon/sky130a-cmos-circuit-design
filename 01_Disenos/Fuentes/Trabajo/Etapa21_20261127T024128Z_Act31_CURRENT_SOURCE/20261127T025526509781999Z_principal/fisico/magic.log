@@ -1,0 +1,54 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/scripts/fisico.tcl" from command line.
+Cell CURRENT_SOURCE read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   5.350 x 9.275   (-0.850, -0.775), ( 4.500,  8.500)  49.621    
+lambda:   535.00 x 927.50  (-85.00, -77.50), ( 450.00,  850.00)  496212.50 
+internal:   1070 x 1855    (  -170, -155  ), (   900,  1700 )  1984850   
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT CURRENT_SOURCE 0
+No errors found.
+DRC_DETAILS CURRENT_SOURCE 
+The current style is "ngspice()".
+Extracting CURRENT_SOURCE into CURRENT_SOURCE.ext:
+Processing CURRENT_SOURCE
+exttospice finished.
+Extracting CURRENT_SOURCE into CURRENT_SOURCE.ext:
+Processing CURRENT_SOURCE
+Processing cell CURRENT_SOURCE for resistance extraction.
+Extracting GND
+Warning:  Orphaned node "GND" arbitrarily attached to "GND.n0"
+Extracting VDD
+Extracting VOUT
+Total Nets: 4
+Nets extracted: 3 (0.750000)
+Nets output: 1 (0.250000)
+Extracting GND
+Extracting VDD
+Extracting VBIAS
+Extracting VOUT
+Total Nets: 4
+Nets extracted: 4 (1.000000)
+Nets output: 4 (1.000000)
+off
+exttospice finished.

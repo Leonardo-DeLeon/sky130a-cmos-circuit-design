@@ -1,0 +1,723 @@
+MUX4_pre | TT, VDD=1.8, 27 C, CL=10 fF
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "MUX4_pre.inc"
+Vsupply VDD 0 1.8
+Xdut D0 D1 D2 D3 S0 S1 Y VDD 0 MUX4
+Cload Y 0 10f
+VD0 D0 0 0
+VD1 D1 0 0
+VD2 D2 0 0
+VD3 D3 0 0
+VS0 S0 0 0
+VS1 S1 0 0
+.control
+set wr_singlescale
+set numdgt=12
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 0
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 1
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 2
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 3
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 4
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 5
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 6
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let case_index = 7
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 8
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 9
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 10
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 11
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 12
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 13
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 14
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let case_index = 15
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 16
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 17
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 18
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 19
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 20
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 21
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 22
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 23
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 24
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 25
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 26
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 27
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 28
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 29
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 30
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let case_index = 31
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 32
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 33
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 34
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 35
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 36
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 37
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 38
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 39
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 40
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 41
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 42
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 43
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 44
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 45
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 46
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let case_index = 47
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 48
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 49
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 50
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 51
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 52
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 53
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 54
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 55
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 56
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 57
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 58
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 59
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 60
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 61
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 62
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let case_index = 63
+setscale case_index
+wrdata MUX4_pre_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) i(Vsupply)
+set appendwrite
+quit
+.endc
+.end

@@ -1,0 +1,9 @@
+* NGSPICE file created from espejo_corriente.ext - technology: sky130A
+
+.subckt espejo_corriente IREF ID2 GND
+X0 ID2 IREF GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=9 as=2 ps=9 w=4 l=2
+X1 IREF IREF GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=9 as=2 ps=9 w=4 l=2
+C0 ID2 IREF 0.1552f
+C1 ID2 GND 1.42591f
+.ends
+

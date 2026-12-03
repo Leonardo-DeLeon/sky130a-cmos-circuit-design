@@ -1,0 +1,5 @@
+CWD=@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/referencias
+@WINDOWS_HISTORICO@/AppData/Roaming/KLayout/klayout_app.exe -ne -nc -z -rx -r @PERFIL_HISTORICO@\\Proyectos\\SKY130A\\01_Disenos\\Trabajo\\Etapa23_20261127T033654Z_Act33_RING5\\referencias\\inspeccionar_windows.rb -rd gds=@PERFIL_HISTORICO@\\Proyectos\\SKY130A\\01_Disenos\\Trabajo\\Etapa23_20261127T033654Z_Act33_RING5\\20261127T035756447924365Z_principal\\fisico\\RING5.gds 
+ffc5c21baaae03bb13125a5d03c0b1a408265f76491332d4eeac2b125bc93ebf  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/fisico/RING5.gds
+KLAYOUT_WINDOWS_OK RING5, 2 celdas, (-825,-1925;12995,2250)
+exit=0

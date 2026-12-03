@@ -1,0 +1,25 @@
+* NGSPICE file created from PREDEC_AB.ext - technology: sky130A
+
+.subckt AND2_COMPACT A B Z VDD GND
+X0 VDD B a_0_0# VDD sky130_fd_pr__pfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+X1 Z a_0_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X2 a_0_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 Z a_0_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X4 a_88_0# A a_0_0# GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt INV input out VDD GND
+X0 out input VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out input GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt PREDEC_AB A B P0 P1 P2 P3 VDD GND
+Xx_p0 x_p1/A x_p2/B P0 VDD GND AND2_COMPACT
+Xx_p1 x_p1/A B P1 VDD GND AND2_COMPACT
+Xx_p2 A x_p2/B P2 VDD GND AND2_COMPACT
+Xx_p3 A B P3 VDD GND AND2_COMPACT
+Xx_inv_a A x_p1/A VDD GND INV
+Xx_inv_b B x_p2/B VDD GND INV
+.ends
+

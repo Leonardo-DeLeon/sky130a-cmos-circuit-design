@@ -1,0 +1,7 @@
+actividad,fase,banco,muestras,comparacion,registro,resultado
+19,pre,01_Disenos/Fuentes/Magic/etapa16_20261124T184643Z_JK_FF/20261124T184815Z_principal/pre/functional/TB.spice,18121,33 ns=0101; 59 ns=0001; 85 ns=1010,19/pre,OK
+19,post,01_Disenos/Fuentes/Magic/etapa16_20261124T184643Z_JK_FF/20261124T184815Z_principal/post/functional/TB.spice,18176,33 ns=0101; 59 ns=0001; 85 ns=1010,19/post,OK
+20,pre,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/pre/nominal/TB.spice,3847,33 ns=0000; 59 ns=0000; 85 ns=0001; 111 ns=0010; 137 ns=0011,20/pre,OK
+20,post,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/post/nominal/TB.spice,4188,33 ns=0000; 59 ns=0000; 85 ns=0001; 111 ns=0010; 137 ns=0011,20/post,OK
+33,pre,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/pre/C_pos/banco.spice,27520,3.078926580 GHz; referencia 3.078926580 GHz,33/pre/20261127T210814Z_banco_0fqzy9n4,OK
+33,post,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/post/C_pos/banco.spice,27520,1.477865239 GHz; referencia 1.477865239 GHz,33/post/20261127T210817Z_banco_90qldbxt,OK

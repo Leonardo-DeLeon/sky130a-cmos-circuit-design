@@ -1,0 +1,86 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Estado y documentación general ===
+  1) ESTADO_PROYECTO.md
+  2) Actividades_diseno_electronico.pdf
+  3) INVENTARIO.md
+  4) README.md
+  5) INFORME_ORGANIZACION.md
+  6) Comprobar instalación y archivos
+  7) Accesos históricos y variantes
+  8) FALTANTES.md
+  9) Matriz actualizada, hallazgos y guías de las etapas 25A–25C
+  0) Volver
+Elige una opción: 
+=== Matriz actualizada, hallazgos y guías de las etapas 25A–25C ===
+  1) Matriz de los 243 criterios · MATRIZ_CUMPLIMIENTO_ACTUALIZADA.csv
+  2) Seguimiento de hallazgos · CIERRE_HALLAZGOS.csv
+  3) Guía de uso · GUIA_USO_CIRCUITOS.md
+  4) Guía de demostración · GUIA_DEMOSTRACION_27_ACTIVIDADES.md
+  5) Resumen 25C · RESUMEN_EJECUTIVO_ETAPA25C.md
+  6) Resumen 25B · RESUMEN_EJECUTIVO_ETAPA25B.md
+  7) Resumen 25A · RESUMEN_EJECUTIVO_ETAPA25A.md
+  0) Volver
+Elige una opción: 
+@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25C_20261127T173543Z_Correcciones/CIERRE_HALLAZGOS.csv
+
+id,actividad,prioridad,estado,criterios_pdf,resultado,evidencia
+H-01,3,P1,CERRADO,p. 1 §1 pasos 2 y 6,"NOR2 pre 17/17 estados asentados, identidad esquemática y comparación con post histórico acreditadas.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/INFORME_NOR2_PRE_TRANSITORIO.md
+H-02,4,P1,CERRADO,p. 1 §1 pasos 2 y 6,"AND2 pre 17/17 estados asentados, NAND más inversor, identidad y comparación con post histórico acreditadas.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/INFORME_AND2_PRE_TRANSITORIO.md
+H-03,30,P1,CERRADO,p. 1 §1 pasos 1–8,"136/136 históricos exactos, 16 derivados guardados, GDSII y evidencia física acreditados.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/INFORME_RECONCILIACION_ESPEJO.md
+H-04,"3,4,5,10,11",P2,CERRADO,p. 1 §1 pasos 1 y 2,"Cinco testbenches de los DUT definitivos. Identidad DUT, netlist, Ngspice, estados asentados, ondas y apertura desde circuitos verificados.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/INFORME_CORRECCIONES_ETAPA25B.md | @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/INVENTARIO_TESTBENCHES_XSCHEM.csv | @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Integracion/Apertura_Xschem_WSLg.log
+H-05,"7,8,9",P2,CERRADO,p. 1 §1 pasos 1 y 2,"Tres testbenches definitivos con sus antecedentes conservados. Identidad DUT, netlist, Ngspice, estados asentados, ondas y apertura desde circuitos verificados.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/INFORME_CORRECCIONES_ETAPA25B.md | @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/INVENTARIO_TESTBENCHES_XSCHEM.csv | @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Integracion/Apertura_Xschem_WSLg.log
+H-06,"13,14,15,16",P3,CERRADO DOCUMENTAL,p. 1 §1 pasos 2 y 6 y §2.II,"Cerrado documentalmente. Los hazards de FA, RCA4, CMP2, CMP4, XNOR2 y DEC38 quedan acotados por sus condiciones y cruces. La función asentada y los fenómenos transitorios conservan sus resultados.",INFORME_LIMITACIONES_DIGITALES.md
+H-07,"17,18,19,20",P3,CERRADO DOCUMENTAL,p. 1 §1 pasos 2 y 6 y §2.III,"Cerrado documentalmente. Se documentaron arranque, inicialización, captura, retención y casos temporales TT, con guiones de demostración sobre bancos existentes.",INFORME_LIMITACIONES_DIGITALES.md
+H-08,31,P3,CERRADO DOCUMENTAL,p. 1 §1 paso 2 y p. 2 §IV,Cerrado documentalmente. Fila de magnitud Vth reparada y comprobada con los OP de Ngspice pre/post y el CSV nominal. Se verificó la tabla completa.,CORRECCION_DOCUMENTAL_ACT31.md | Registros/VERIFICACION_VTH.log
+H-09,33,P2,CERRADO EN EVIDENCIA,p. 1 §1 pasos 2 y 6,"16 MOS medidos por caso, cuatro condiciones y cinco variantes numéricas por condición. A 1.85 V el pre excede 1.95 V y el RC queda bajo 1.95 V en magnitud.",@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/INFORME_TENSIONES_RING5.md
+H-10,33,P3,CERRADO DOCUMENTAL,p. 1 §1 pasos 2 y 6 y p. 2 §IV,"Cerrado documentalmente. Se registraron oscilación interna, arranque y excursión insuficiente en OUT con 50 y 100 fF. H-25A-01 sigue abierto B.",INFORME_LIMITACIONES_ANALOGICAS.md
+H-11,32,P3,CERRADO DOCUMENTAL,p. 1 §1 pasos 2 y 6 y p. 2 §IV,"Cerrado documentalmente. Se acotaron ganancia abierta, cruce de lazo, estabilidad, IREF externa, ABBA y ventana de salida.",INFORME_LIMITACIONES_ANALOGICAS.md
+H-12,"29,31,32,33",P2,ABIERTO,,La automatización toma Python con Matplotlib/NumPy y KLayout desde proyecto externo omitido o proyecto externo omitido si falta el intérprete por defecto. Pendiente para la Etapa 25D.,@PROYECTO_HISTORICO@/04_Documentacion/Auditorias/2026-11-26_ETAPA_24/HALLAZGOS.csv
+H-13,Proyecto,P2,ABIERTO,,Los respaldos parciales contienen manifiestos de árboles completos y huellas de estados históricos posteriores modificados legítimamente. Pendiente para la Etapa 25D.,@PROYECTO_HISTORICO@/04_Documentacion/Auditorias/2026-11-26_ETAPA_24/HALLAZGOS.csv
+H-14,Proyecto,P2,CERRADO EN VISOR,p. 1 §1 pasos 1–8,"Cerrado en visor. Revisión priorizada, accesos por fase y tipo de extracción, bancos y documentación con navegación y consultas comprobadas.",INFORME_MEJORAS_VISOR.md | REGISTRO_PRUEBAS.md
+H-15,30,P2,CERRADO,p. 1 §1 pasos 1–8 y p. 2 §IV,Matriz formal de nueve criterios con rutas 1:1 verificadas.,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/MATRIZ_ESPEJO_CORRIENTE.md
+H-16,Proyecto,P2,ABIERTO,,"Las fichas enlazan activos de magic_practicas, .xschem y el volumen Windows. Pendiente para la Etapa 25D.",@PROYECTO_HISTORICO@/04_Documentacion/Auditorias/2026-11-26_ETAPA_24/HALLAZGOS.csv
+H-17,11,P2,ABIERTO,,Se conserva el cierre r03 y la receta de reproducción. No se localizó una corrida independiente completa distinta para DEC38. Pendiente para la Etapa 25D.,@PROYECTO_HISTORICO@/04_Documentacion/Auditorias/2026-11-26_ETAPA_24/HALLAZGOS.csv
+H-18,31,P3,CERRADO DOCUMENTAL,"p. 1 §1 pasos 5, 6, 7 y 8","Cerrado documentalmente. Se distinguió identidad binaria, geometría, reducción de redes, segmentación y cotejo eléctrico dentro de tolerancias. Se conservaron los RC.",INFORME_LIMITACIONES_ANALOGICAS.md | Registros/COTEJO_EXTRACCIONES.csv
+H-25A-01,33,P2,ABIERTO · B,p. 1 §1 pasos 2 y 6,Evaluación complementaria completada. Consecuencia física y exactitud en régimen inverso indeterminadas. Persiste la observación de validez SPICE.,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/INFORME_EVALUACION_RING5.md | @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Registros/RING5_REFERENCIA_D_S.csv
+
+=== Matriz actualizada, hallazgos y guías de las etapas 25A–25C ===
+  1) Matriz de los 243 criterios · MATRIZ_CUMPLIMIENTO_ACTUALIZADA.csv
+  2) Seguimiento de hallazgos · CIERRE_HALLAZGOS.csv
+  3) Guía de uso · GUIA_USO_CIRCUITOS.md
+  4) Guía de demostración · GUIA_DEMOSTRACION_27_ACTIVIDADES.md
+  5) Resumen 25C · RESUMEN_EJECUTIVO_ETAPA25C.md
+  6) Resumen 25B · RESUMEN_EJECUTIVO_ETAPA25B.md
+  7) Resumen 25A · RESUMEN_EJECUTIVO_ETAPA25A.md
+  0) Volver
+Elige una opción: 
+=== Estado y documentación general ===
+  1) ESTADO_PROYECTO.md
+  2) Actividades_diseno_electronico.pdf
+  3) INVENTARIO.md
+  4) README.md
+  5) INFORME_ORGANIZACION.md
+  6) Comprobar instalación y archivos
+  7) Accesos históricos y variantes
+  8) FALTANTES.md
+  9) Matriz actualizada, hallazgos y guías de las etapas 25A–25C
+  0) Volver
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

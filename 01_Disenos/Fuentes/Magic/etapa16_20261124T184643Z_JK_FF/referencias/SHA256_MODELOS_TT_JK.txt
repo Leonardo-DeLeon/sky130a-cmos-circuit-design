@@ -1,0 +1,9 @@
+24a3b29d7d7f26f99098811c31eb5497950a3aed520ab83768a96f35467fe818  /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8__mismatch.corner.spice
+459eca963a134574cf7c842ad6d3814e7e0752bfb5de8e581c2f483534b5ad06  /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__nfet_01v8__tt.pm3.spice
+f4d560668712678ea60641de923fce7691e64acda951949f840986837c31741a  /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice
+641d251a08bf9ddcfc67ba4bd4698ae1978d09447eb6ebf90055fdf3d21917ab  /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.corner.spice
+c943246ce012ea3db2777e3f4633ddccdfee7c8f1bf4dca79af9f7ff17b3d51f  /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.pm3.spice
+ada86dba53017af314dfa04dac253c8424e0941158cf476a7ca191c55aea3bbb  /usr/local/share/pdk/sky130A/libs.tech/ngspice/all.spice
+961b2e4f381bb8a6306a16840afacd8772b400b42cd4dee6c284d58e03983d9d  /usr/local/share/pdk/sky130A/libs.tech/ngspice/corners/tt.spice
+6200b50c14eebb68d8009ca68e452d4c045e2d25d7438ee417c155883527fd7c  /usr/local/share/pdk/sky130A/libs.tech/ngspice/parameters/lod.spice
+17c208a699228f5acb87bf59c09c22a4c4d3937b6766b4957737d34e8e075f64  /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice

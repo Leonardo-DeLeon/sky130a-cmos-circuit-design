@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="700" version="1.1">
+<style type="text/css">
+.l0{
+  fill: #000000;
+  stroke: #000000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l1{
+  fill: #00ddff;
+  stroke: #00ddff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l2{
+  fill: #4f4f4f; fill-opacity: 0.2;
+  stroke: #4f4f4f;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l3{
+  fill: #cccccc; fill-opacity: 0.5;
+  stroke: #cccccc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l4{
+  fill: #88dd00;
+  stroke: #88dd00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l5{
+  fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l6{
+  fill: #00aaff; fill-opacity: 0.5;
+  stroke: #00aaff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l7{
+  fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l8{
+  fill: #ffff00; fill-opacity: 0.5;
+  stroke: #ffff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l9{
+  fill: #ffffff; fill-opacity: 0.5;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l10{
+  fill: #ff00ff;
+  stroke: #ff00ff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l11{
+  fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l12{
+  fill: #0044ff; fill-opacity: 0.5;
+  stroke: #0044ff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l13{
+  fill: #aaaa00; fill-opacity: 0.5;
+  stroke: #aaaa00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l14{
+  fill: #aaccaa; fill-opacity: 0.2;
+  stroke: #aaccaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l15{
+  fill: #ff7777; fill-opacity: 0.5;
+  stroke: #ff7777;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l16{
+  fill: #bfff81; fill-opacity: 0.5;
+  stroke: #bfff81;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l17{
+  fill: #00ffcc; fill-opacity: 0.2;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l18{
+  fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l19{
+  fill: #d2d46b; fill-opacity: 0.2;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l20{
+  fill: #ef6158; fill-opacity: 0.2;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+.l21{
+  fill: #fdb200; fill-opacity: 0.2;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 2.84211;
+}
+text {font-family: Sans-Serif;}
+</style>
+<rect class="l0" x="0" y="0" width="1000" height="700"/>
+<path class="l4" d="M432.368 211.546L432.368 306.283"/>
+<path class="l4" d="M458.684 195.757L458.684 222.072"/>
+<path class="l4" d="M458.684 295.757L458.684 322.072"/>
+<path class="l4" d="M421.842 227.336L421.842 290.493"/>
+<path class="l4" d="M432.368 295.757L458.684 295.757"/>
+<path class="l4" d="M442.895 222.072L458.684 222.072"/>
+<path class="l4" d="M374.474 258.914L400.789 258.914"/>
+<path class="l4" d="M442.895 216.809L432.368 222.072L442.895 227.336L442.895 216.809"/>
+<circle class="l4" cx="411.316" cy="258.914" r="10.5263" style="fill:none;" />
+<path class="l5" d="M153.421 258.914L163.947 258.914"/>
+<path class="l5" d="M153.421 258.914L145.526 248.388L127.105 248.388L135 258.914L127.105 269.441L145.526 269.441L153.421 258.914"/>
+<path class="l5" d="M161.316 256.283L166.579 256.283L166.579 261.546L161.316 261.546L161.316 256.283z"/>
+<path class="l5" d="M837.632 469.441L856.053 469.441"/>
+<path class="l5" d="M874.474 469.441L866.579 458.914L848.158 458.914L856.053 469.441L848.158 479.967L866.579 479.967L874.474 469.441"/>
+<path class="l5" d="M835 466.809L840.263 466.809L840.263 472.072L835 472.072L835 466.809z"/>
+<path class="l5" d="M458.684 69.4408L465.263 69.4408"/>
+<path class="l5" d="M487.632 79.9671L495.526 69.4408L487.632 58.9145L473.158 58.9145L465.263 69.4408L473.158 79.9671L487.632 79.9671"/>
+<path class="l5" d="M456.053 66.8092L461.316 66.8092L461.316 72.0724L456.053 72.0724L456.053 66.8092z"/>
+<path class="l5" d="M585 616.809L591.579 616.809"/>
+<path class="l5" d="M613.947 627.336L621.842 616.809L613.947 606.283L599.474 606.283L591.579 616.809L599.474 627.336L613.947 627.336"/>
+<path class="l5" d="M582.368 614.178L587.632 614.178L587.632 619.441L582.368 619.441L582.368 614.178z"/>
+<path class="l5" d="M448.158 253.651L458.684 258.914L448.158 264.178L448.158 253.651"/>
+<path class="l5" d="M453.421 316.809L463.947 316.809L463.947 327.336L453.421 327.336L453.421 316.809z"/>
+<path class="l5" d="M369.211 253.651L379.737 253.651L379.737 264.178L369.211 264.178L369.211 253.651z"/>
+<path class="l5" d="M453.421 190.493L463.947 190.493L463.947 201.02L453.421 201.02L453.421 190.493z"/>
+<path class="l5" d="M458.52 258.75L458.849 258.75L458.849 259.079L458.52 259.079L458.52 258.75z"/>
+<text fill="#00ddff"  xml:space="preserve" font-size="36.1263" transform="translate(15.4737, 273.296)" >VBIAS</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="36.1263" transform="translate(879.737, 483.822)" >VOUT</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="36.1263" transform="translate(500.461, 82.5066)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="36.1263" transform="translate(626.776, 629.875)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="21.8947" transform="translate(394.105, 215.637)" >M1</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="16.4211" transform="translate(463.947, 310.667)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="16.4211" transform="translate(463.947, 218.148)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="16.4211" transform="translate(458.684, 252.772)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="16.4211" transform="translate(382.526, 252.772)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="21.8947" transform="translate(479.737, 235.261)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="21.8947" transform="translate(482.368, 307.742)" >1 x 8 / 2</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="21.8947" transform="translate(482.368, 281.426)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="16.4211" transform="translate(479.737, 210.667)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="16.4211" transform="translate(479.737, 252.772)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="7.66316" transform="translate(398.105, 302.715)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="7.66316" transform="translate(398.105, 311.504)" >vds= -  </text>
+<path class="l1" d="M163.947 258.914L374.474 258.914"/>
+<path class="l1" d="M458.684 69.4408L458.684 143.125"/>
+<path class="l1" d="M458.684 143.125L458.684 195.757"/>
+<path class="l1" d="M458.684 143.125L616.579 143.125"/>
+<path class="l1" d="M616.579 143.125L616.579 258.914"/>
+<path class="l1" d="M458.684 258.914L616.579 258.914"/>
+<path class="l1" d="M458.684 322.072L458.684 469.441"/>
+<path class="l1" d="M458.684 469.441L837.632 469.441"/>
+<circle class="l1" cx="458.684" cy="143.125" r="7.78947"/>
+<circle class="l1" cx="458.684" cy="143.125" r="7.78947"/>
+<circle class="l1" cx="458.684" cy="143.125" r="7.78947"/>
+<text fill="#cccccc"  xml:space="preserve" font-size="24.0842" transform="translate(606.053, 604.993)" >GND · tap del sustrato físico</text>
+</svg>

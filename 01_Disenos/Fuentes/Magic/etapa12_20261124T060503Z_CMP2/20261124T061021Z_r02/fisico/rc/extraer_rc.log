@@ -1,0 +1,143 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/scripts/extraer_rc.tcl" from command line.
+Cell CMP2 read from current working directory
+Processing timestamp mismatches.
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Timestamp mismatches found in these cells: OR2.
+Cell AND2_COMPACT read from current working directory
+Cell CMP1 read from current working directory
+Cell INV read from current working directory
+Cell XNOR2 read from current working directory
+"XNOR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: XNOR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  481.510 x 60.180  (-25.480, -13.200), ( 456.030,  46.980)  28977.270 
+lambda:   48151.00 x 6018.00  (-2548.00, -1320.00), ( 45603.00,  4698.00)  289772704.00
+internal:  96302 x 12036   ( -5096, -2640 ), ( 91206,  9396 )  1159090872
+The current style is "ngspice()".
+Extracting CMP2_RC into CMP2_RC.ext:
+Processing CMP2_RC
+Processing cell CMP2_RC for resistance extraction.
+Extracting a_260_0#
+Extracting a_6660_0#
+Extracting a_13060_0#
+Extracting a_40860_0#
+Extracting a_47260_0#
+Extracting a_53660_0#
+Extracting a_3200_0#
+Extracting a_9600_0#
+Extracting a_16000_0#
+Extracting xMSB.xEQ.xor_ab
+Extracting a_22400_0#
+Extracting xMSB.xIB.out
+Extracting xMSB.xLT.A
+Extracting xGT.A
+Extracting xLT.A
+Extracting a_43800_0#
+Extracting a_50200_0#
+Extracting a_56600_0#
+Extracting xLSB.xEQ.xor_ab
+Extracting a_63000_0#
+Extracting xLSB.xIB.out
+Extracting xLSB.xLT.A
+Extracting E1
+Extracting xPG.B
+Extracting E0
+Extracting xPL.B
+Extracting xGT.B
+Extracting xLT.B
+Extracting GND
+Extracting VDD
+Extracting A1
+Extracting B1
+Extracting A0
+Extracting B0
+Extracting EQ
+Extracting GT
+Extracting LT
+Total Nets: 55
+Nets extracted: 37 (0.672727)
+Nets output: 17 (0.309091)
+Extracting a_260_0#
+Extracting a_6660_0#
+Extracting a_13060_0#
+Extracting a_40860_0#
+Extracting a_47260_0#
+Extracting a_53660_0#
+Extracting a_3200_0#
+Extracting a_9600_0#
+Extracting a_16000_0#
+Extracting xMSB.xEQ.xor_ab
+Extracting a_22400_0#
+Extracting xMSB.xIB.out
+Extracting a_33000_0#
+Extracting xMSB.xLT.A
+Extracting a_35500_0#
+Extracting xGT.A
+Extracting xLT.A
+Extracting a_33088_0#
+Extracting a_35588_0#
+Extracting a_43800_0#
+Extracting a_50200_0#
+Extracting a_56600_0#
+Extracting xLSB.xEQ.xor_ab
+Extracting a_63000_0#
+Extracting xLSB.xIB.out
+Extracting a_73600_0#
+Extracting xLSB.xLT.A
+Extracting a_76100_0#
+Extracting E1
+Extracting xPG.B
+Extracting a_80400_0#
+Extracting E0
+Extracting a_82800_0#
+Extracting xPL.B
+Extracting a_85200_0#
+Extracting xGT.B
+Extracting xLT.B
+Extracting a_87688_0#
+Extracting a_90288_0#
+Extracting a_87688_188#
+Extracting a_90288_188#
+Extracting a_73688_0#
+Extracting a_76188_0#
+Extracting a_80488_0#
+Extracting a_82888_0#
+Extracting a_85288_0#
+Extracting GND
+Extracting VDD
+Extracting A1
+Extracting B1
+Extracting A0
+Extracting B0
+Extracting EQ
+Extracting GT
+Extracting LT
+Total Nets: 55
+Nets extracted: 55 (1.000000)
+Nets output: 55 (1.000000)
+off
+exttospice finished.

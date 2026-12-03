@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Herramientas/empaquetar.py", line 87, in <module>
+    main()
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Herramientas/empaquetar.py", line 74, in main
+    files=contents()
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Herramientas/empaquetar.py", line 23, in contents
+    raise ValueError(f'Entrada vacía o enlace: {p}')
+ValueError: Entrada vacía o enlace: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/03_NOR2_COMPACT_20261127T165326389439Z/xschem.log

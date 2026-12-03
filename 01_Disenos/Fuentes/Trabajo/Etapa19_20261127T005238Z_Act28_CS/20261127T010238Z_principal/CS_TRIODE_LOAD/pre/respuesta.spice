@@ -1,0 +1,217 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD_TEST.sch
+**.subckt CS_TRIODE_LOAD_TEST
+xDUT VIN VOUT 0 VDD VLOAD CS_TRIODE_LOAD
+VVDD VDD 0 1.8
+VIN VIN 0 DC 'VB' AC 'VAC' SIN('VB' 'VA' 'FTR')
+CLOAD VOUT 0 'CL'
+VBIAS VLOAD 0 'VP'
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options klu itl1=1000 itl2=1000 reltol=1e-7 abstol=1e-15 vntol=1e-9
+.param VB=0.7342 VP=0 VAC=1 VA=0.0001 FTR=1e6 CL=10f
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  CS_TRIODE_LOAD.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD.sch
+.subckt CS_TRIODE_LOAD VIN VOUT GND VDD VLOAD
+*.ipin VIN
+*.opin VOUT
+*.iopin GND
+*.iopin VDD
+*.ipin VLOAD
+XM1 VOUT VIN GND GND sky130_fd_pr__nfet_01v8 L=1 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58 nrd=0.028999999999999998
++ nrs=0.028999999999999998 sa=0 sb=0 sd=0 mult=1
+XM2 VOUT VLOAD VDD VDD sky130_fd_pr__pfet_01v8 L=1 W=2.350 nf=1 ad=0.6815 as=0.6815 pd=5.28 ps=5.28 nrd=0.123404255319149
++ nrs=0.123404255319149 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+.param IAC=0
+IINJECT 0 VOUT DC 0 AC 'IAC'
+
+.save v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gmbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[id] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gm] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gmbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[id]
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+alterparam VB=0.7342
+reset
+op
+show
+setscale v(vin)
+wrdata op.tsv v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gmbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[id] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gm] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gmbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[id]
+write op.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gmbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[id] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gm] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[gmbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[vbs] @m.xdut.xm2.msky130_fd_pr__pfet_01v8[id]
+destroy all
+alterparam CL=10f
+reset
+ac dec 100 1k 100G
+let h = v(vout)/v(vin)
+wrdata ac_10f.tsv h
+write ac_10f.raw v(vin) v(vout) h
+destroy all
+alterparam CL=50f
+reset
+ac dec 100 1k 100G
+let h = v(vout)/v(vin)
+wrdata ac_50f.tsv h
+write ac_50f.raw v(vin) v(vout) h
+destroy all
+alterparam CL=100f
+reset
+ac dec 100 1k 100G
+let h = v(vout)/v(vin)
+wrdata ac_100f.tsv h
+write ac_100f.raw v(vin) v(vout) h
+destroy all
+alterparam CL=10f
+alterparam VAC=0
+alterparam IAC=1e-06
+reset
+ac dec 100 1k 100G
+let z = v(vout)/1e-06
+wrdata rout.tsv z
+write rout.raw v(vout) z
+destroy all
+alterparam VAC=1
+alterparam IAC=0
+alterparam VA=0.0001
+reset
+tran 1n 8u 0 1n
+write tran_0.1mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_0.1mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.00025
+reset
+tran 1n 8u 0 1n
+write tran_0.25mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_0.25mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.0005
+reset
+tran 1n 8u 0 1n
+write tran_0.5mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_0.5mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.001
+reset
+tran 1n 8u 0 1n
+write tran_1mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_1mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.002
+reset
+tran 1n 8u 0 1n
+write tran_2mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_2mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.003
+reset
+tran 1n 8u 0 1n
+write tran_3mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_3mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.004
+reset
+tran 1n 8u 0 1n
+write tran_4mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_4mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.005
+reset
+tran 1n 8u 0 1n
+write tran_5mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_5mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.006
+reset
+tran 1n 8u 0 1n
+write tran_6mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_6mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.0075
+reset
+tran 1n 8u 0 1n
+write tran_7.5mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_7.5mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.008
+reset
+tran 1n 8u 0 1n
+write tran_8mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_8mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.009
+reset
+tran 1n 8u 0 1n
+write tran_9mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_9mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.01
+reset
+tran 1n 8u 0 1n
+write tran_10mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_10mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.011
+reset
+tran 1n 8u 0 1n
+write tran_11mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_11mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.012
+reset
+tran 1n 8u 0 1n
+write tran_12mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_12mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.015
+reset
+tran 1n 8u 0 1n
+write tran_15mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_15mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.02
+reset
+tran 1n 8u 0 1n
+write tran_20mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_20mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.03
+reset
+tran 1n 8u 0 1n
+write tran_30mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_30mV.tsv v(vin) v(vout)
+destroy all
+alterparam VA=0.05
+reset
+tran 1n 8u 0 1n
+write tran_50mV.raw v(vin) v(vout) i(vvdd)
+linearize v(vin) v(vout)
+wrdata tran_50mV.tsv v(vin) v(vout)
+destroy all
+quit
+.endc
+.end

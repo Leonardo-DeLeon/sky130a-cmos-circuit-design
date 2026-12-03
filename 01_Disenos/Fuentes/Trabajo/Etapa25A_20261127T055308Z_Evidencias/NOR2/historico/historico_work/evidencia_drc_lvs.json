@@ -1,0 +1,1082 @@
+[
+  {
+    "path": "AND2_SKY130/AND2_lvs.out",
+    "sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/final_verification.log",
+    "sha256": "682e52214446fae7db9e024b79ec4b1d09b4a6077e7614c1fd5ccbee15c8daa4",
+    "markers": [
+      {
+        "line": 22,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 24,
+        "text": "DRC_DETAILS="
+      },
+      {
+        "line": 85,
+        "text": "Circuits match uniquely."
+      },
+      {
+        "line": 1129,
+        "text": "PASS: DRC=0, LVS match, 255 sampled states across 15 process/temperature combinations."
+      },
+      {
+        "line": 1161,
+        "text": "GDS_DRC_COUNT=0"
+      },
+      {
+        "line": 1163,
+        "text": "GDS_DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/finish.log",
+    "sha256": "5b6ca0bbec39582536db357986e83dd397db47deca503fb3f57c186cc87e91b3",
+    "markers": [
+      {
+        "line": 32,
+        "text": "GDS_DRC_COUNT=0"
+      },
+      {
+        "line": 34,
+        "text": "GDS_DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/GDS_lvs.out",
+    "sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/gds_netgen.log",
+    "sha256": "eb7ece6d3d5bf41824471f83176713e12c4749d1ff0ce56147c5d39dacee63e2",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/gds_roundtrip.log",
+    "sha256": "64c9acc1cb78cff9f01198afbe981d0d7592467cf2310fdd1f274c73a7c3cb59",
+    "markers": [
+      {
+        "line": 32,
+        "text": "GDS_DRC_COUNT=0"
+      },
+      {
+        "line": 34,
+        "text": "GDS_DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/magic.log",
+    "sha256": "7d91d717a578b233319a026da87f38975a72bba4828a072faeb350f3432232f3",
+    "markers": [
+      {
+        "line": 22,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 24,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/netgen.log",
+    "sha256": "cf563014ba13607dbcee63efd850cf6e07fc78c8ccf378b499e73e01f80edd9b",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "AND2_SKY130/validation.log",
+    "sha256": "89ac6a4b2467954e52aa40e90eeb03ded2fca8d34ee5241ca0d3b59f54d7cf59",
+    "markers": [
+      {
+        "line": 52,
+        "text": "Circuits match uniquely."
+      },
+      {
+        "line": 1094,
+        "text": "PASS: DRC=0, LVS match, 255 sampled states across 15 process/temperature combinations."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/AND2_COMPACT/AND2_COMPACT/magic.log",
+    "sha256": "e4fe70370f6d2202ed8d7ff5981115d9bfb41a6af9d5e8f44d3198428ed9ee9f",
+    "markers": [
+      {
+        "line": 22,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/AND2_COMPACT_2026-10-19/AND2_COMPACT/magic.log",
+    "sha256": "97e427f065bd08e8173f394dbbf1ffdf77a0597e3b75a3da4351a26fd23e6963",
+    "markers": [
+      {
+        "line": 22,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/INV/magic.log",
+    "sha256": "ce32aec15d120d6d266c04f890ef461b6006c4e5c514b57c3e915657401e1934",
+    "markers": [
+      {
+        "line": 22,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/NAND2/magic.log",
+    "sha256": "cc843c2723c0582a523098b9bd5f18d9a2793958389ff2300b19822f4b554593",
+    "markers": [
+      {
+        "line": 23,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/NOR2_COMPACT/NOR2_COMPACT/magic.log",
+    "sha256": "4da2623959065850e21644e5bf044c85df5f7b624147317154d64210d731bf62",
+    "markers": [
+      {
+        "line": 22,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/XOR_SKY130/XOR2_CMOS/magic.log",
+    "sha256": "7178836220dbca90092503c2da590a670acbab5ab129dcfc41257eda9ef70617",
+    "markers": [
+      {
+        "line": 23,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/XOR_SKY130/XOR2_NAND/magic.log",
+    "sha256": "9bf71931eddd5ec8d3cab908492dd674c9109b22e64f13c30121434924fb4ed1",
+    "markers": [
+      {
+        "line": 23,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/XOR_SKY130/XOR3/magic.log",
+    "sha256": "89ed4537b1fe53c97c3c4b9320638c6d3382e1aa1cc531f21a3aff8d87809164",
+    "markers": [
+      {
+        "line": 23,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/launcher_drc/XOR_SKY130/XOR4/magic.log",
+    "sha256": "4b4a099d51523b33c19a3e5556804cc8caa1db049af37b63dea3c1e0eff38df2",
+    "markers": [
+      {
+        "line": 23,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT/AND2_COMPACT/lvs.out",
+    "sha256": "e8f0adfa67f1ef157620da4953819de819361dc15ed629e9b0b10771894d0091",
+    "markers": [
+      {
+        "line": 34,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT/AND2_COMPACT/magic.log",
+    "sha256": "5530ad632493c36d03c4a644c197d3e37a20ed0c3346f819453ca3042963ef40",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT/AND2_COMPACT/netgen.log",
+    "sha256": "bafebbc8289af33192538aa62237c6fbe99901a705203451d3400457c134527c",
+    "markers": [
+      {
+        "line": 72,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT_2026-10-19/AND2_COMPACT/local_lvs.out",
+    "sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT_2026-10-19/AND2_COMPACT/local_netgen.log",
+    "sha256": "223702d80359a07e020929bc97149ef441c2b09dfdf363a4c837d27628ba0775",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT_2026-10-19/AND2_COMPACT/lvs.out",
+    "sha256": "a0c9502f2adcd41fec64f621aad1eebc4049ce414547eef34128fed4ef8e4bbe",
+    "markers": [
+      {
+        "line": 46,
+        "text": "Final result: Circuits match uniquely."
+      },
+      {
+        "line": 47,
+        "text": "Property errors were found."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT_2026-10-19/AND2_COMPACT/magic.log",
+    "sha256": "4fd201cc145a0204b2329332170ce4644692147ac02c3d9647a0598bf1a5e092",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/AND2_COMPACT_2026-10-19/AND2_COMPACT/netgen.log",
+    "sha256": "29a9c00ef2a7262ff92a613fad0c297a23cd4425cdfa0d8da487a52dfa25d541",
+    "markers": [
+      {
+        "line": 72,
+        "text": "Circuits match uniquely."
+      },
+      {
+        "line": 73,
+        "text": "Property errors were found."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/INV/lvs.out",
+    "sha256": "7f0560d169a0c5c640f138682fcea7384b548496127d978fe51364e18112224c",
+    "markers": [
+      {
+        "line": 31,
+        "text": "Final result: Top level cell failed pin matching."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/INV/magic.log",
+    "sha256": "ba0eca6ec5787f63f2eee9402c78203a5dc2c4d254ba9b0b147fbd861f18d415",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/INV/netgen.log",
+    "sha256": "acd6e0233b9d7bf70742ea22a979cc0133bec54e95db6d6254419139afe036d0",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Top level cell failed pin matching."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/INV/pinmapped_lvs.out",
+    "sha256": "51018ad9234048407a8ed1b168a0545260be82287973ef5698ac249303833c3b",
+    "markers": [
+      {
+        "line": 31,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/INV/pinmapped_netgen.log",
+    "sha256": "02e6f5e0c18657ca6560658df9c184375061679b7573f1da023fbe6198bd6220",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NAND2/lvs.out",
+    "sha256": "a1799cc63b64cd69a1771f3e9e61b7baf02191b42a80d8ae0fb73a2281e69f76",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NAND2/magic.log",
+    "sha256": "0170fff1faafa46a685ec19b579f4fd19817aa99faff32ac23c5bd608de62811",
+    "markers": [
+      {
+        "line": 30,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NAND2/netgen.log",
+    "sha256": "87a69f9ba1ebe3bebb32bbad4d826165172a617643ef20745c5f76333158a75b",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/bodymapped_lvs.out",
+    "sha256": "d5c00e559ed8ab08e0ee29e51589a5205c2234a378c61f16a5261aef5d46a694",
+    "markers": [
+      {
+        "line": 40,
+        "text": "Final result: Circuits match uniquely."
+      },
+      {
+        "line": 41,
+        "text": "Property errors were found."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/bodymapped_netgen.log",
+    "sha256": "f4c0c8b13e3f8e7604cf9ff494403055afcb7a71a64db147cd2f111655dfa746",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      },
+      {
+        "line": 69,
+        "text": "Property errors were found."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/local_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/local_netgen.log",
+    "sha256": "dd4c62445c72a767b20b4714708aaedb34386ad6119b61e15ffb19df5d3507c8",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/lvs.out",
+    "sha256": "fead1a9d20bea6f75f56053a52dfdf09ef04adb4787ec76cd81d89a513963887",
+    "markers": [
+      {
+        "line": 29,
+        "text": "Netlists do not match."
+      },
+      {
+        "line": 44,
+        "text": "Final result: Netlists do not match."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/magic.log",
+    "sha256": "53557b67395dcbc7b460219ff240163bcc56b7bf0313029c922e1f6541b1ac9b",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/NOR2_COMPACT/NOR2_COMPACT/netgen.log",
+    "sha256": "5c635fde59e017e17552204e86adaaeb63d56ae93b6576206c38ce8874a94419",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Netlists do not match."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_CMOS/lvs.out",
+    "sha256": "b370827cf3ea29a17f28d53a84eeda865b4701d01d995fcce87a05176d675df8",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_CMOS/magic.log",
+    "sha256": "6db8b46b2b761cab3e696ee9e7dd3eca3cd1c8abd7fc1daaca7e89c848a4207c",
+    "markers": [
+      {
+        "line": 30,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_CMOS/netgen.log",
+    "sha256": "4c1bdc92dfc3a8d8ee0ba4f55bd66255ebfa6985251242762459715800667920",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_NAND/lvs.out",
+    "sha256": "47502641847fc80f24c58460623e41309565ec963a2bb697029ac8c7ca5b5c90",
+    "markers": [
+      {
+        "line": 33,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_NAND/magic.log",
+    "sha256": "d2d626ab4c572a1939b90852780a6428a07d15de6ccecbe5f10b6bc7caf90660",
+    "markers": [
+      {
+        "line": 30,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR2_NAND/netgen.log",
+    "sha256": "f433fee3387b6bdfbca75a965319100051b98b369703784cdf2518d6ab8145d0",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR3/lvs.out",
+    "sha256": "be7aa21e82fda2cb122ea26c396b8e69814e624501f45598deb5b8bfe6e789fa",
+    "markers": [
+      {
+        "line": 56,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR3/magic.log",
+    "sha256": "527ea6867818caed9bbcf88c91f4f2b51c8cb4a923791c6d10a54f19bb761c61",
+    "markers": [
+      {
+        "line": 30,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR3/netgen.log",
+    "sha256": "b8dd2024954d50c8b6eaa1c3b13117e6bdc2ba9ca62022939ba79ecdcb8ae256",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR4/lvs.out",
+    "sha256": "aad1fcfef0c6db799db50834fb9c4d505b5a0896230d6a4bfc2d7ca9465d261c",
+    "markers": [
+      {
+        "line": 57,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR4/magic.log",
+    "sha256": "0c4ce4fec40e540b16f16edf906cc022836cc955a33b390d1223b1dc92b098d5",
+    "markers": [
+      {
+        "line": 30,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "auditoria_cmos_2026-11-09/layouts/XOR_SKY130/XOR4/netgen.log",
+    "sha256": "11791930aa85fc0a82609697cb2a31dc01c71c34d697970cae63bec89e81d14e",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_historical/lvs.out",
+    "sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_historical/magic.log",
+    "sha256": "8c26755e0e98eff58fcc0dae95b2cdc31918f18732c3d86b4507dfe009c316d1",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_historical/netgen.log",
+    "sha256": "77591086f5e162ff24274f38826f0366dd77314f91ed777eb237afb448a15d99",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_main/lvs.out",
+    "sha256": "e8f0adfa67f1ef157620da4953819de819361dc15ed629e9b0b10771894d0091",
+    "markers": [
+      {
+        "line": 34,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_main/magic.log",
+    "sha256": "d573f138055d4776f4730c6d56ce9d5cb8337ab65cfd7657109ec07631cc12fb",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/AND2_main/netgen.log",
+    "sha256": "02a2e162b7a3d2edf57de36609733e580f853aafeb79f8c6a678ee89d14c01b6",
+    "markers": [
+      {
+        "line": 72,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/INV/lvs.out",
+    "sha256": "d70546f746b5557e4a5138950926321ccd5fd51fba7c76f0bb9c1d50e16fb6fe",
+    "markers": [
+      {
+        "line": 31,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/INV/magic.log",
+    "sha256": "1b84b9ea4de4c67741ce7747226897c7cf7d485363d673a478df64417a0fcb9b",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "correccion_cmos_etapas_0_1_2026-11-09/layouts/INV/netgen.log",
+    "sha256": "eb8b93007b225b7d745ffd824cb01e3da4c7cb473f77fcecbfc1136845eb4c2e",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/gds_drc.log",
+    "sha256": "7b7573c05666fe35c1ad823a80fb5e25ac3994c35b05932f9d70923ab0f7f2d3",
+    "markers": [
+      {
+        "line": 25,
+        "text": "DRC_GDS_COUNT=0"
+      },
+      {
+        "line": 26,
+        "text": "DRC_GDS_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/gds_lvs.out",
+    "sha256": "2a22b477d57d0fbc18299f39a973a629b9691ff37e1008d7ce453e1b03d34c79",
+    "markers": [
+      {
+        "line": 36,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/gds_netgen.log",
+    "sha256": "0d9e0fdf02b616a68ca1cd931a6ca93835409b1fa39f2bc06f8824e4ccb61921",
+    "markers": [
+      {
+        "line": 46,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/lvs.out",
+    "sha256": "2a22b477d57d0fbc18299f39a973a629b9691ff37e1008d7ce453e1b03d34c79",
+    "markers": [
+      {
+        "line": 36,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/magic.log",
+    "sha256": "23ce6928285f6ac3032f36c775c75b3f9531a91e9de47fb5c3a863952cba9484",
+    "markers": [
+      {
+        "line": 22,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 24,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "Espejo_Corriente_NMOS/logs/netgen.log",
+    "sha256": "7ae5bcbdb067bd7798531733fd1a04596898b88c34f048de3e9d97914a3d05c1",
+    "markers": [
+      {
+        "line": 46,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "etapa2_nor_2026-11-09/layout/local_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "etapa2_nor_2026-11-09/layout/local_netgen.log",
+    "sha256": "c6fc73025ec2634e26a0c22a08f5f75869990b43f8e6fd7ca488121f55e944a7",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "etapa2_nor_2026-11-09/layout/magic.log",
+    "sha256": "27b670a26c6022a2089b65856689b956fa3b61a7f50543a10d83f6bd5823ed28",
+    "markers": [
+      {
+        "line": 29,
+        "text": "AUDIT_DRC=0"
+      }
+    ]
+  },
+  {
+    "path": "etapa2_nor_2026-11-09/layout/menu_lvs.out",
+    "sha256": "fead1a9d20bea6f75f56053a52dfdf09ef04adb4787ec76cd81d89a513963887",
+    "markers": [
+      {
+        "line": 29,
+        "text": "Netlists do not match."
+      },
+      {
+        "line": 44,
+        "text": "Final result: Netlists do not match."
+      }
+    ]
+  },
+  {
+    "path": "etapa2_nor_2026-11-09/layout/menu_netgen.log",
+    "sha256": "751f77b6c8c91b569e484bc44022c7c25aa7f71e92f36261c168fb5d3225f3b1",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Netlists do not match."
+      }
+    ]
+  },
+  {
+    "path": "NOR2_simulacion_2026-10-13/magic.log",
+    "sha256": "f084f1abacab89580d22d8650b7fad8066a1be607978f8a4be401dc11adf6f1f",
+    "markers": [
+      {
+        "line": 22,
+        "text": "DRC_COUNT=0"
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/GDS_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/gds_netgen.log",
+    "sha256": "7207fa89df7bedb86feefb333569b2a20541a6718adfcff1a37f5acb719c0c21",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/gds_roundtrip.log",
+    "sha256": "dd18d54e00cd68407ae20ae89d1a022c4d74eaa9e467b20ef5375dc40f120501",
+    "markers": [
+      {
+        "line": 32,
+        "text": "GDS_DRC_COUNT=0"
+      },
+      {
+        "line": 34,
+        "text": "GDS_DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/magic.log",
+    "sha256": "6ba9dfbcbd285ca324597562086d77ab9da9bfcbb55365fa95cfa3db751b4359",
+    "markers": [
+      {
+        "line": 24,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 26,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/netgen.log",
+    "sha256": "e3a1a7b44f0e1935d86559dd267151830569637aaa58f27c2fabdad06bff8b38",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "NOR2_SKY130/NOR2_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "nor_work/GDS_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "nor_work/gds_netgen.log",
+    "sha256": "7207fa89df7bedb86feefb333569b2a20541a6718adfcff1a37f5acb719c0c21",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "nor_work/gds_roundtrip.log",
+    "sha256": "dd18d54e00cd68407ae20ae89d1a022c4d74eaa9e467b20ef5375dc40f120501",
+    "markers": [
+      {
+        "line": 32,
+        "text": "GDS_DRC_COUNT=0"
+      },
+      {
+        "line": 34,
+        "text": "GDS_DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "nor_work/magic.log",
+    "sha256": "6ba9dfbcbd285ca324597562086d77ab9da9bfcbb55365fa95cfa3db751b4359",
+    "markers": [
+      {
+        "line": 24,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 26,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "nor_work/netgen.log",
+    "sha256": "e3a1a7b44f0e1935d86559dd267151830569637aaa58f27c2fabdad06bff8b38",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "nor_work/NOR2_lvs.out",
+    "sha256": "11120cb4d5e801397cf64af277432fb4da7d3c7e9cd57243328c634529fd411a",
+    "markers": [
+      {
+        "line": 32,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_CMOS_lvs.out",
+    "sha256": "b370827cf3ea29a17f28d53a84eeda865b4701d01d995fcce87a05176d675df8",
+    "markers": [
+      {
+        "line": 54,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_CMOS_magic.log",
+    "sha256": "93cd6fad410a05462552e85baf60d92edb2f5eb7af4a775041f40963f8a616a6",
+    "markers": [
+      {
+        "line": 28,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 30,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_CMOS_netgen.log",
+    "sha256": "fa056294b2c71b077e863a71bc9294dfe225504f7cc82babda8e4ab9bc92ddfb",
+    "markers": [
+      {
+        "line": 68,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_NAND_lvs.out",
+    "sha256": "47502641847fc80f24c58460623e41309565ec963a2bb697029ac8c7ca5b5c90",
+    "markers": [
+      {
+        "line": 33,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_NAND_magic.log",
+    "sha256": "6c06e3718274c63fca2d087219d0dbdb6952300225813c5ed65859eecd73586e",
+    "markers": [
+      {
+        "line": 28,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 30,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR2_NAND_netgen.log",
+    "sha256": "f8d0e3ae42a5945a96b2365b73ed433cea9ef0048804f472b36d8eff4a56e783",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR3_lvs.out",
+    "sha256": "be7aa21e82fda2cb122ea26c396b8e69814e624501f45598deb5b8bfe6e789fa",
+    "markers": [
+      {
+        "line": 56,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR3_magic.log",
+    "sha256": "0d16a68ca71637cca99b3ead1f61a476f245a30ccd5a86ce0cbefaedd8f834d1",
+    "markers": [
+      {
+        "line": 28,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 30,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR3_netgen.log",
+    "sha256": "a214c6a42711f1cd7a570f6d7daac8f20374d41ae4798b0cd527ed62122414e3",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR4_lvs.out",
+    "sha256": "aad1fcfef0c6db799db50834fb9c4d505b5a0896230d6a4bfc2d7ca9465d261c",
+    "markers": [
+      {
+        "line": 57,
+        "text": "Final result: Circuits match uniquely."
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR4_magic.log",
+    "sha256": "12be26d8d0a86f80f54968b40ad5ac4de1d4f51d45da43555c0881ed8d269a6f",
+    "markers": [
+      {
+        "line": 28,
+        "text": "DRC_COUNT=0"
+      },
+      {
+        "line": 30,
+        "text": "DRC_DETAILS="
+      }
+    ]
+  },
+  {
+    "path": "XOR_SKY130/XOR4_netgen.log",
+    "sha256": "86760feac818aa5f0b338db699a282f8feb46e6aa1b592bfaf2fdbbeb5251f83",
+    "markers": [
+      {
+        "line": 70,
+        "text": "Circuits match uniquely."
+      }
+    ]
+  }
+]

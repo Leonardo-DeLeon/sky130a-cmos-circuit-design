@@ -1,0 +1,8 @@
+actividad,archivo,ventana,version,resultado,log
+3,01_Disenos/Fuentes/Magic/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.gds,KLayout 0.30.12 - NOR2_COMPACT.gds [NOR2_COMPACT],0.30.12,VERIFICADA,03.log
+4,01_Disenos/Fuentes/Magic/AND2_COMPACT_2026-10-19/etapa1_20261123T221824Z/historico_work/AND2_COMPACT.gds,KLayout 0.30.12 - AND2_COMPACT.gds [AND2_COMPACT],0.30.12,VERIFICADA,04.log
+11,01_Disenos/Fuentes/Magic/etapa8_20261124T035624Z_DEC38/20261124T035624Z_r03/fisico_rev02/DEC38.gds,KLayout 0.30.12,0.30.12,VERIFICADA,11.log
+20,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/fisico/CONTADOR4.gds,KLayout 0.30.12 - CONTADOR4.gds [CONTADOR4],0.30.12,VERIFICADA,20.log
+30,01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/espejo_corriente.gds,KLayout 0.30.12,0.30.12,VERIFICADA,30.log
+32,01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/20261127T032118198076986Z_principal/fisico/OPAMP_2STAGE.gds,KLayout 0.30.12,0.30.12,VERIFICADA,32.log
+33,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/fisico/RING5.gds,KLayout 0.30.12,0.30.12,VERIFICADA,33.log

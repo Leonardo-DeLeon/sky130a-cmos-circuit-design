@@ -1,0 +1,3 @@
+Etapa de preparación, después de preparar los bancos y recuperar el espejo, antes de simular.
+El Python del sistema carece de Path.is_relative_to. Se registró AttributeError en la preparación de las copias documentales.
+Se usó la relación de ancestros de Path y se revalidaron las copias ya generadas. Ningún banco había sido ejecutado.

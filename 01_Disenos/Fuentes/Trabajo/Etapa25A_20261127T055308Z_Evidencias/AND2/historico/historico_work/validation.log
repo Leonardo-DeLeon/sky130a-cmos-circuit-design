@@ -1,0 +1,1094 @@
+netgen.log exit= 0 fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__pfet_01v8
+No property ad found for device sky130_fd_pr__pfet_01v8
+No property ps found for device sky130_fd_pr__pfet_01v8
+No property pd found for device sky130_fd_pr__pfet_01v8
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Comparison output logged to file AND2_lvs.out
+Logging to file "AND2_lvs.out" enabled
+Circuit sky130_fd_pr__pfet_01v8 contains no devices.
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'AND2_COMPACT'
+Circuit AND2_COMPACT contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'AND2_COMPACT'
+Circuit AND2_COMPACT contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8 instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 7 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "AND2_lvs.out" disabled
+LVS Done.
+
+POST_tt_-40.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, tt, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  4.34123e-09
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -4.76739e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  5.12700e-08
+ Reference value :  1.09590e-07
+ Reference value :  1.69370e-07
+ Reference value :  2.29550e-07
+ Reference value :  2.87870e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  4.34123e-09
+z01                 =  4.34123e-09
+z02                 =  4.34165e-09
+z03                 =  4.34090e-09
+z04                 =  4.60174e-09
+z05                 =  4.34075e-09
+z06                 =  1.80000e+00
+z07                 =  6.70938e-09
+z08                 =  4.34123e-09
+z09                 =  4.60408e-09
+z10                 =  4.34210e-09
+z11                 =  1.80000e+00
+z12                 =  6.15997e-09
+z13                 =  4.38568e-09
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  2.09522e-09
+
+
+Total analysis time (seconds) = 0.195323
+
+Total elapsed time (seconds) = 13.828 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14796.523 MB.
+Maximum ngspice program size =  417.738 MB.
+Current ngspice program size =  346.668 MB.
+
+Shared ngspice pages =   10.281 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.082 MB.
+
+
+POST_tt_27.log exit= 0 80970e-07
+ Reference value :  3.39450e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  3.05386e-08
+z01                 =  3.05386e-08
+z02                 =  3.05389e-08
+z03                 =  3.05387e-08
+z04                 =  3.09545e-08
+z05                 =  3.05381e-08
+z06                 =  1.80000e+00
+z07                 =  3.32420e-08
+z08                 =  3.05386e-08
+z09                 =  3.09560e-08
+z10                 =  3.05398e-08
+z11                 =  1.80000e+00
+z12                 =  3.23206e-08
+z13                 =  3.06114e-08
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  3.07163e-08
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  3.05386e-08
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -1.81383e-11
+
+ Reference value :  3.36300e-08
+ Reference value :  9.77500e-08
+ Reference value :  1.57190e-07
+ Reference value :  2.16070e-07
+ Reference value :  2.71050e-07
+ Reference value :  3.29890e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  3.05386e-08
+z01                 =  3.05386e-08
+z02                 =  3.05389e-08
+z03                 =  3.05387e-08
+z04                 =  3.09545e-08
+z05                 =  3.05381e-08
+z06                 =  1.80000e+00
+z07                 =  3.32420e-08
+z08                 =  3.05386e-08
+z09                 =  3.09560e-08
+z10                 =  3.05398e-08
+z11                 =  1.80000e+00
+z12                 =  3.23206e-08
+z13                 =  3.06114e-08
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  3.07163e-08
+
+
+Total analysis time (seconds) = 0.381692
+
+Total elapsed time (seconds) = 11.945 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14794.684 MB.
+Maximum ngspice program size =  417.734 MB.
+Current ngspice program size =  347.129 MB.
+
+Shared ngspice pages =   10.500 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.078 MB.
+
+
+POST_tt_125.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, tt, 125 c
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  6.90673e-06
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -2.82055e-09
+
+ Reference value :  0.00000e+00
+ Reference value :  4.17900e-08
+ Reference value :  9.68500e-08
+ Reference value :  1.48410e-07
+ Reference value :  2.04990e-07
+ Reference value :  2.65430e-07
+ Reference value :  3.25830e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  6.90673e-06
+z01                 =  6.90673e-06
+z02                 =  6.90674e-06
+z03                 =  6.90717e-06
+z04                 =  6.90850e-06
+z05                 =  6.90673e-06
+z06                 =  1.80000e+00
+z07                 =  6.90670e-06
+z08                 =  6.90674e-06
+z09                 =  6.90850e-06
+z10                 =  6.90674e-06
+z11                 =  1.80000e+00
+z12                 =  6.90863e-06
+z13                 =  6.90729e-06
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  6.90758e-06
+
+
+Total analysis time (seconds) = 0.220942
+
+Total elapsed time (seconds) = 10.877 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14793.883 MB.
+Maximum ngspice program size =  417.734 MB.
+Current ngspice program size =  347.457 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.078 MB.
+
+
+POST_ss_-40.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ss, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  5.35493e-09
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -4.35468e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  4.15900e-08
+ Reference value :  8.03500e-08
+ Reference value :  1.29850e-07
+ Reference value :  1.86890e-07
+ Reference value :  2.50270e-07
+ Reference value :  3.14290e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  5.35493e-09
+z01                 =  5.35493e-09
+z02                 =  5.35521e-09
+z03                 =  5.35334e-09
+z04                 =  5.93126e-09
+z05                 =  5.35379e-09
+z06                 =  1.80000e+00
+z07                 =  1.10597e-08
+z08                 =  5.35494e-09
+z09                 =  5.93045e-09
+z10                 =  5.35355e-09
+z11                 =  1.80000e+00
+z12                 =  1.01016e-08
+z13                 =  5.45104e-09
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  1.16677e-08
+
+
+Total analysis time (seconds) = 0.222914
+
+Total elapsed time (seconds) = 12.242 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14789.215 MB.
+Maximum ngspice program size =  417.754 MB.
+Current ngspice program size =  347.426 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.098 MB.
+
+
+POST_ss_27.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ss, 27 c
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  6.98463e-09
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -4.35988e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  2.41100e-08
+ Reference value :  7.33100e-08
+ Reference value :  1.30590e-07
+ Reference value :  1.79870e-07
+ Reference value :  2.27230e-07
+ Reference value :  2.75990e-07
+ Reference value :  3.14530e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  6.98463e-09
+z01                 =  6.98463e-09
+z02                 =  6.98491e-09
+z03                 =  6.98275e-09
+z04                 =  7.90539e-09
+z05                 =  6.98309e-09
+z06                 =  1.80000e+00
+z07                 =  1.15829e-08
+z08                 =  6.98463e-09
+z09                 =  7.90589e-09
+z10                 =  6.98359e-09
+z11                 =  1.80000e+00
+z12                 =  1.06293e-08
+z13                 =  7.14130e-09
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  1.08032e-08
+
+
+Total analysis time (seconds) = 0.238565
+
+Total elapsed time (seconds) = 12.241 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14788.160 MB.
+Maximum ngspice program size =  417.750 MB.
+Current ngspice program size =  347.578 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.094 MB.
+
+
+POST_ss_125.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ss, 125 c
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  8.34007e-08
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -3.26251e-11
+
+ Reference value :  0.00000e+00
+ Reference value :  5.31900e-08
+ Reference value :  1.05170e-07
+ Reference value :  1.59710e-07
+ Reference value :  2.22110e-07
+ Reference value :  2.76730e-07
+ Reference value :  3.39610e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  8.34007e-08
+z01                 =  8.34007e-08
+z02                 =  8.34010e-08
+z03                 =  8.34459e-08
+z04                 =  8.50333e-08
+z05                 =  8.33985e-08
+z06                 =  1.80000e+00
+z07                 =  8.34119e-08
+z08                 =  8.34008e-08
+z09                 =  8.50349e-08
+z10                 =  8.34000e-08
+z11                 =  1.80000e+00
+z12                 =  8.50284e-08
+z13                 =  8.36840e-08
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  8.71999e-08
+
+
+Total analysis time (seconds) = 0.217153
+
+Total elapsed time (seconds) = 11.550 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14787.168 MB.
+Maximum ngspice program size =  417.754 MB.
+Current ngspice program size =  347.809 MB.
+
+Shared ngspice pages =   10.938 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.098 MB.
+
+
+POST_ff_-40.log exit= 0 Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ff, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  2.47087e-08
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -2.48677e-11
+
+ Reference value :  0.00000e+00
+ Reference value :  4.42900e-08
+ Reference value :  9.58300e-08
+ Reference value :  1.47190e-07
+ Reference value :  2.06490e-07
+ Reference value :  2.71430e-07
+ Reference value :  3.30310e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  2.47087e-08
+z01                 =  2.47087e-08
+z02                 =  2.47090e-08
+z03                 =  2.47086e-08
+z04                 =  2.48502e-08
+z05                 =  2.47084e-08
+z06                 =  1.80000e+00
+z07                 =  2.76777e-08
+z08                 =  2.47087e-08
+z09                 =  2.48502e-08
+z10                 =  2.47065e-08
+z11                 =  1.80000e+00
+z12                 =  2.66555e-08
+z13                 =  2.47337e-08
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  2.47823e-08
+
+
+Total analysis time (seconds) = 0.256743
+
+Total elapsed time (seconds) = 12.159 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14786.438 MB.
+Maximum ngspice program size =  417.766 MB.
+Current ngspice program size =  347.438 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.109 MB.
+
+
+POST_ff_27.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ff, 27 c
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  1.67304e-06
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                        -1.2108e-09
+
+ Reference value :  0.00000e+00
+ Reference value :  4.63300e-08
+ Reference value :  1.04410e-07
+ Reference value :  1.65470e-07
+ Reference value :  2.23810e-07
+ Reference value :  2.81810e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  1.67304e-06
+z01                 =  1.67304e-06
+z02                 =  1.67304e-06
+z03                 =  1.67310e-06
+z04                 =  1.67341e-06
+z05                 =  1.67304e-06
+z06                 =  1.80000e+00
+z07                 =  1.67293e-06
+z08                 =  1.67304e-06
+z09                 =  1.67341e-06
+z10                 =  1.67304e-06
+z11                 =  1.80000e+00
+z12                 =  1.67350e-06
+z13                 =  1.67314e-06
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  1.67325e-06
+
+
+Total analysis time (seconds) = 0.194382
+
+Total elapsed time (seconds) = 11.350 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14786.012 MB.
+Maximum ngspice program size =  417.770 MB.
+Current ngspice program size =  347.191 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.113 MB.
+
+
+POST_ff_125.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, ff, 125 c
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  7.02156e-05
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -3.79898e-08
+
+ Reference value :  0.00000e+00
+ Reference value :  4.87300e-08
+ Reference value :  9.86300e-08
+ Reference value :  1.57270e-07
+ Reference value :  2.12230e-07
+ Reference value :  2.72070e-07
+ Reference value :  3.30910e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  7.02156e-05
+z01                 =  7.02156e-05
+z02                 =  7.02160e-05
+z03                 =  7.02189e-05
+z04                 =  7.02213e-05
+z05                 =  7.02156e-05
+z06                 =  1.80000e+00
+z07                 =  7.02162e-05
+z08                 =  7.02160e-05
+z09                 =  7.02213e-05
+z10                 =  7.02160e-05
+z11                 =  1.80000e+00
+z12                 =  7.02214e-05
+z13                 =  7.02179e-05
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  7.02192e-05
+
+
+Total analysis time (seconds) = 0.227661
+
+Total elapsed time (seconds) = 10.831 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14783.973 MB.
+Maximum ngspice program size =  417.766 MB.
+Current ngspice program size =  347.227 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.109 MB.
+
+
+POST_sf_-40.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, sf, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  2.59077e-09
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                        -4.2374e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  5.00300e-08
+ Reference value :  1.05410e-07
+ Reference value :  1.57070e-07
+ Reference value :  2.17050e-07
+ Reference value :  2.72970e-07
+ Reference value :  3.31290e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  2.59075e-09
+z01                 =  2.59075e-09
+z02                 =  2.59109e-09
+z03                 =  2.59123e-09
+z04                 =  2.84863e-09
+z05                 =  2.59019e-09
+z06                 =  1.80000e+00
+z07                 =  4.34836e-09
+z08                 =  2.59075e-09
+z09                 =  2.84836e-09
+z10                 =  2.59174e-09
+z11                 =  1.80000e+00
+z12                 =  3.91388e-09
+z13                 =  2.63556e-09
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  6.34593e-09
+
+
+Total analysis time (seconds) = 0.20237
+
+Total elapsed time (seconds) = 11.449 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14783.102 MB.
+Maximum ngspice program size =  417.758 MB.
+Current ngspice program size =  347.336 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.102 MB.
+
+
+POST_sf_27.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, sf, 27 c
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  3.29568e-09
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -4.48339e-12
+
+ Reference value :  0.00000e+00
+ Reference value :  4.72700e-08
+ Reference value :  9.87900e-08
+ Reference value :  1.55470e-07
+ Reference value :  2.10690e-07
+ Reference value :  2.70450e-07
+ Reference value :  3.28290e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  3.29568e-09
+z01                 =  3.29568e-09
+z02                 =  3.29603e-09
+z03                 =  3.38857e-09
+z04                 =  3.72562e-09
+z05                 =  3.29517e-09
+z06                 =  1.80000e+00
+z07                 =  5.62758e-09
+z08                 =  3.29568e-09
+z09                 =  3.72488e-09
+z10                 =  3.29693e-09
+z11                 =  1.80000e+00
+z12                 =  5.26593e-09
+z13                 =  3.37053e-09
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  6.12245e-09
+
+
+Total analysis time (seconds) = 0.263518
+
+Total elapsed time (seconds) = 11.717 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14783.898 MB.
+Maximum ngspice program size =  417.754 MB.
+Current ngspice program size =  347.129 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.098 MB.
+
+
+POST_sf_125.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, sf, 125 c
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                   2.1729e-08
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                        -4.6842e-11
+
+ Reference value :  0.00000e+00
+ Reference value :  4.76300e-08
+ Reference value :  1.02970e-07
+ Reference value :  1.55850e-07
+ Reference value :  2.12050e-07
+ Reference value :  2.66270e-07
+ Reference value :  3.27350e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  2.17290e-08
+z01                 =  2.17290e-08
+z02                 =  2.17294e-08
+z03                 =  2.21620e-08
+z04                 =  2.24780e-08
+z05                 =  2.17285e-08
+z06                 =  1.80000e+00
+z07                 =  2.46661e-08
+z08                 =  2.17291e-08
+z09                 =  2.24762e-08
+z10                 =  2.17297e-08
+z11                 =  1.80000e+00
+z12                 =  2.42398e-08
+z13                 =  2.18574e-08
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  2.38528e-08
+
+
+Total analysis time (seconds) = 0.224573
+
+Total elapsed time (seconds) = 12.085 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14784.402 MB.
+Maximum ngspice program size =  417.762 MB.
+Current ngspice program size =  347.492 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.105 MB.
+
+
+POST_fs_-40.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, fs, -40 c
+
+Doing analysis at TEMP = -40.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  3.21889e-07
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -1.48231e-10
+
+ Reference value :  0.00000e+00
+ Reference value :  4.10500e-08
+ Reference value :  1.05790e-07
+ Reference value :  1.72850e-07
+ Reference value :  2.38190e-07
+ Reference value :  2.96370e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  3.21889e-07
+z01                 =  3.21889e-07
+z02                 =  3.21889e-07
+z03                 =  3.21889e-07
+z04                 =  3.22239e-07
+z05                 =  3.21889e-07
+z06                 =  1.80000e+00
+z07                 =  3.21828e-07
+z08                 =  3.21889e-07
+z09                 =  3.22239e-07
+z10                 =  3.21912e-07
+z11                 =  1.80000e+00
+z12                 =  3.22290e-07
+z13                 =  3.21953e-07
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  3.21892e-07
+
+
+Total analysis time (seconds) = 0.21218
+
+Total elapsed time (seconds) = 11.605 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14778.469 MB.
+Maximum ngspice program size =  417.746 MB.
+Current ngspice program size =  347.406 MB.
+
+Shared ngspice pages =   10.500 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.090 MB.
+
+
+POST_fs_27.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, fs, 27 c
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  1.24787e-05
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -4.38903e-09
+
+ Reference value :  0.00000e+00
+ Reference value :  2.17300e-08
+ Reference value :  7.86900e-08
+ Reference value :  1.37330e-07
+ Reference value :  1.93870e-07
+ Reference value :  2.48770e-07
+ Reference value :  3.03630e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  1.24787e-05
+z01                 =  1.24787e-05
+z02                 =  1.24787e-05
+z03                 =  1.24787e-05
+z04                 =  1.24801e-05
+z05                 =  1.24787e-05
+z06                 =  1.80000e+00
+z07                 =  1.24788e-05
+z08                 =  1.24787e-05
+z09                 =  1.24801e-05
+z10                 =  1.24787e-05
+z11                 =  1.80000e+00
+z12                 =  1.24801e-05
+z13                 =  1.24791e-05
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  1.24787e-05
+
+
+Total analysis time (seconds) = 0.240943
+
+Total elapsed time (seconds) = 12.171 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14778.523 MB.
+Maximum ngspice program size =  417.746 MB.
+Current ngspice program size =  347.012 MB.
+
+Shared ngspice pages =   10.281 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.090 MB.
+
+
+POST_fs_125.log exit= 0 
+Note: No compatibility mode selected!
+
+
+Circuit: * and2 extracted capacitances, 10 ff, fs, 125 c
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+b                                            0
+z                                  0.000324817
+a                                            0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -8.58823e-08
+
+ Reference value :  0.00000e+00
+ Reference value :  4.94900e-08
+ Reference value :  1.05510e-07
+ Reference value :  1.60790e-07
+ Reference value :  2.18210e-07
+ Reference value :  2.79190e-07
+ Reference value :  3.36750e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  3.24817e-04
+z01                 =  3.24817e-04
+z02                 =  3.24817e-04
+z03                 =  3.24818e-04
+z04                 =  3.24841e-04
+z05                 =  3.24817e-04
+z06                 =  1.80000e+00
+z07                 =  3.24817e-04
+z08                 =  3.24817e-04
+z09                 =  3.24841e-04
+z10                 =  3.24817e-04
+z11                 =  1.80000e+00
+z12                 =  3.24841e-04
+z13                 =  3.24826e-04
+z14                 =  1.80000e+00
+z15                 =  1.80000e+00
+z16                 =  3.24819e-04
+
+
+Total analysis time (seconds) = 0.225146
+
+Total elapsed time (seconds) = 11.854 
+
+Total DRAM available = 15851.145 MB.
+DRAM currently available = 14778.309 MB.
+Maximum ngspice program size =  417.746 MB.
+Current ngspice program size =  347.613 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.090 MB.
+
+
+PASS: DRC=0, LVS match, 255 sampled states across 15 process/temperature combinations.

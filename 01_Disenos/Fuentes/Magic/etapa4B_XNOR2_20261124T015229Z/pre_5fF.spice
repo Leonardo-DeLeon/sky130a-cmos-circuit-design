@@ -1,0 +1,33 @@
+XNOR2 pre_5fF
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "pre.inc"
+.temp 27
+VVDD vdd 0 1.8
+VA a 0 DC 0 PULSE(0 1.8 20n 1n 1n 19n 40n)
+VB b 0 DC 0 PULSE(0 1.8 40n 1n 1n 39n 80n)
+XDUT a b vdd 0 y XNOR2
+CLOAD y 0 5f
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+alter VB DC=0
+dc VA 0 1.8 0.005
+wrdata pre_5fF_dc_a0.tsv v(a) v(b) v(y) i(vvdd)
+alter VB DC=1.8
+dc VA 0 1.8 0.005
+wrdata pre_5fF_dc_a1.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=0
+dc VB 0 1.8 0.005
+wrdata pre_5fF_dc_b0.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=1.8
+dc VB 0 1.8 0.005
+wrdata pre_5fF_dc_b1.tsv v(a) v(b) v(y) i(vvdd)
+alter VA DC=0
+alter VB DC=0
+tran 0.05n 160n
+wrdata pre_5fF_tran.tsv v(a) v(b) v(y) i(vvdd)
+quit
+.endc
+.end

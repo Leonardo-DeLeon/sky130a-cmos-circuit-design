@@ -1,0 +1,138 @@
+{
+  "pre": {
+    "dc_casos": 8,
+    "dc_correctos": 8,
+    "dc_salidas_correctas": 64,
+    "vol_max_V": 3.056087527081e-08,
+    "voh_min_V": 1.799999986168,
+    "dc_corriente_max_A": 3.04868165435e-10,
+    "casos_tran": 88,
+    "transiciones_correctas": 88,
+    "asentamiento_max_ps": 667.3272218800848,
+    "peor_asentamiento": "62",
+    "pico_ajeno_max_V": 0.7539499544723,
+    "pulsos": {},
+    "pulso_ajeno_mas_ancho": null,
+    "ventanas_max_ps": {
+      "multi-hot": 0,
+      "zero-hot": 286.78611399861984
+    },
+    "por_modo": {
+      "alineado_1_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 24,
+        "casos_multi_hot": 0
+      },
+      "alineado_2_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 24,
+        "casos_multi_hot": 0
+      },
+      "alineado_3_bits": {
+        "casos": 8,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 8,
+        "casos_multi_hot": 0
+      },
+      "desfasado_2_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 24,
+        "casos_multi_hot": 0
+      },
+      "desfasado_3_bits": {
+        "casos": 8,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 8,
+        "casos_multi_hot": 0
+      }
+    }
+  },
+  "post": {
+    "dc_casos": 8,
+    "dc_correctos": 8,
+    "dc_salidas_correctas": 64,
+    "vol_max_V": 4.238176456695e-08,
+    "voh_min_V": 1.799999972068,
+    "dc_corriente_max_A": 3.04789415928e-10,
+    "casos_tran": 88,
+    "transiciones_correctas": 88,
+    "asentamiento_max_ps": 1853.9139208749402,
+    "peor_asentamiento": "66",
+    "pico_ajeno_max_V": 0.9154447018203,
+    "pulsos": {
+      "ajena_a_extremos": 1
+    },
+    "pulso_ajeno_mas_ancho": {
+      "caso": 2,
+      "origen": "000",
+      "destino": "011",
+      "modo": "alineado",
+      "hamming": 2,
+      "salida": "Y1",
+      "tipo": "ajena_a_extremos",
+      "inicio_rel_ps": 500.288444257465,
+      "fin_rel_ps": 555.6682602956134,
+      "ancho_ps": 55.37981603814842,
+      "pico_V": 0.9154447018203
+    },
+    "ventanas_max_ps": {
+      "multi-hot": 135.02703309990466,
+      "zero-hot": 1056.718943490414
+    },
+    "por_modo": {
+      "alineado_1_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 20,
+        "casos_multi_hot": 4
+      },
+      "alineado_2_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 1,
+        "pulsos_ajenos": 1,
+        "ancho_ajeno_max_ps": 55.37981603814842,
+        "casos_zero_hot": 24,
+        "casos_multi_hot": 1
+      },
+      "alineado_3_bits": {
+        "casos": 8,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 8,
+        "casos_multi_hot": 0
+      },
+      "desfasado_2_bits": {
+        "casos": 24,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 24,
+        "casos_multi_hot": 0
+      },
+      "desfasado_3_bits": {
+        "casos": 8,
+        "casos_con_salidas_ajenas": 0,
+        "pulsos_ajenos": 0,
+        "ancho_ajeno_max_ps": 0,
+        "casos_zero_hot": 8,
+        "casos_multi_hot": 0
+      }
+    }
+  }
+}

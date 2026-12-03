@@ -1,0 +1,21 @@
++ date -u +%FT%TZ
+2026-11-24T06:59:37Z
++ python3 -B @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/scripts/bancos.py post
++ mkdir post
++ cd post
++ simulate post TB_LATCH_SR_post.spice ngspice.log ondas.tsv
++ local stage=post deck=TB_LATCH_SR_post.spice log=ngspice.log wave=ondas.tsv code=0
++ /usr/local/bin/ngspice -n -b ../TB_LATCH_SR_post.spice
++ printf 'Ngspice %s exit=%s\n' post 0
++ test 0 -eq 0
++ test -s ondas.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' ngspice.log
++ simulate 'DC post' DC_post.spice dc.log dc.tsv
++ local 'stage=DC post' deck=DC_post.spice log=dc.log wave=dc.tsv code=0
++ /usr/local/bin/ngspice -n -b ../DC_post.spice
++ printf 'Ngspice %s exit=%s\n' 'DC post' 0
++ test 0 -eq 0
++ test -s dc.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' dc.log
++ cd ..
++ python3 -B @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/scripts/evaluar.py post

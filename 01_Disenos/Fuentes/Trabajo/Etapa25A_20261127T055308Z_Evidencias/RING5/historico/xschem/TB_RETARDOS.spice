@@ -1,0 +1,34 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_RETARDOS.sch
+**.subckt TB_RETARDOS
+xdut VIN VDD 0 VDRV inver
+xrec VGATE VDD 0 VRX inver
+VQ VDRV VGATE 0
+xterm VRX VDD 0 VTERM inver
+VIN VIN 0 PULSE(0 1.8 2n 70p 70p 1n 2.2n)
+VVDD VDD 0 1.8
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options reltol=1e-5 abstol=1e-13 vntol=1e-7 plotwinsize=0 method=trap
+.save v(VIN) v(VDRV) v(VGATE) v(VRX) v(VTERM) i(VQ)
+.tran 2p 14n 0 2p
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.end

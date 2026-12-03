@@ -1,0 +1,20 @@
+SKY130A INV pre
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "pre.inc"
+.temp 27
+VVDD vdd 0 1.8
+VA a 0 DC 0 PWL(0 0 20n 0 20.1n 1.8 40n 1.8 40.1n 0 60n 0)
+XDUT a vdd 0 y inver
+CL y 0 10f
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+dc VA 0 1.8 0.001
+wrdata pre_dc_a.tsv v(a) v(y) i(vvdd)
+tran 10p 60n
+wrdata pre_tran.tsv v(a) v(y) i(vvdd)
+quit
+.endc
+.end

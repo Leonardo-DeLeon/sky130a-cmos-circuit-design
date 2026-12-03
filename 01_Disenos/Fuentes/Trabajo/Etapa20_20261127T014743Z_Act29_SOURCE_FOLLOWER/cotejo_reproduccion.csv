@@ -1,0 +1,749 @@
+contexto,clave,principal,reproduccion,tolerancia,coincide
+pre.dc.vout_Q_V,vout_Q_V,0.5711565423071178,0.5711565423071178,0.0005 absoluta,True
+pre.dc.puntos_utiles,puntos_utiles,909,909,exacta,True
+pre.dc.region_util_min_V,region_util_min_V,0.8920000000000007,0.8920000000000007,0.002 V absoluta,True
+pre.dc.region_util_max_V,region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+pre.dc.vout_util_min_V,vout_util_min_V,0.19004653047201212,0.19004653047201212,0.002 V absoluta,True
+pre.dc.vout_util_max_V,vout_util_max_V,0.9550841718115043,0.9550841718115043,0.002 V absoluta,True
+pre.dc.excursion_dc_pp_V,excursion_dc_pp_V,0.7650376413394921,0.7650376413394921,0.002 V absoluta,True
+pre.op.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+pre.op.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+pre.op.vout_Q_V,vout_Q_V,0.5711565423150139,0.5711565423150139,0.0005 absoluta,True
+pre.op.offset_dc_V,offset_dc_V,0.7788434576849862,0.7788434576849862,0.0005 absoluta,True
+pre.op.idd_A,idd_A,1.439718821402415e-05,1.439718821402415e-05,0.5 % relativa,True
+pre.op.potencia_W,potencia_W,2.591493878524347e-05,2.591493878524347e-05,0.5 % relativa,True
+pre.op.av_bsim_V_V,av_bsim_V_V,0.8455775968348584,0.8455775968348584,0.5 % relativa,True
+pre.op.rout_bsim_ohm,rout_bsim_ohm,3281.8425829068565,3281.8425829068565,0.5 % relativa,True
+pre.op.m1_gm,m1_gm,0.0002576533076994501,0.0002576533076994501,0.5 % relativa,True
+pre.op.m1_gmbs,m1_gmbs,4.380378643247365e-05,4.380378643247365e-05,0.5 % relativa,True
+pre.op.m1_gds,m1_gds,1.835442439353057e-06,1.835442439353057e-06,0.5 % relativa,True
+pre.op.m1_vgs,m1_vgs,0.7788429357879021,0.7788429357879021,0.5 % relativa,True
+pre.op.m1_vbs,m1_vbs,-0.5711570635599296,-0.5711570635599296,0.5 % relativa,True
+pre.op.m1_vth,m1_vth,0.7356362158618304,0.7356362158618304,0.5 % relativa,True
+pre.op.m1_vdsat,m1_vdsat,0.08673086554280858,0.08673086554280858,0.5 % relativa,True
+pre.op.m2_gm,m2_gm,0.00015781312697788662,0.00015781312697788662,0.5 % relativa,True
+pre.op.m2_gmbs,m2_gmbs,3.6207308586899835e-05,3.6207308586899835e-05,0.5 % relativa,True
+pre.op.m2_gds,m2_gds,1.4143391358025882e-06,1.4143391358025882e-06,0.5 % relativa,True
+pre.op.m2_vgs,m2_vgs,0.7499989562058734,0.7499989562058734,0.5 % relativa,True
+pre.op.m2_vbs,m2_vbs,-1.0437869357737434e-06,-1.0437869357737434e-06,0.5 % relativa,True
+pre.op.m2_vth,m2_vth,0.5942503402709435,0.5942503402709435,0.5 % relativa,True
+pre.op.m2_vdsat,m2_vdsat,0.15342828926797383,0.15342828926797383,0.5 % relativa,True
+pre.op.m1_margen_sat_V,m1_margen_sat_V,1.1421115483470208,1.1421115483470208,0.002 V absoluta,True
+pre.op.m1_region,m1_region,saturación,saturación,exacta,True
+pre.op.m2_margen_sat_V,m2_margen_sat_V,0.4177261654587453,0.4177261654587453,0.002 V absoluta,True
+pre.op.m2_region,m2_region,saturación,saturación,exacta,True
+pre.op.av_bf_V_V,av_bf_V_V,0.8455776027774797,0.8455776027774797,0.5 % relativa,True
+pre.op.av_bf_dB,av_bf_dB,-1.4569305783207673,-1.4569305783207673,0.05 absoluta,True
+pre.op.f3dB_Hz,f3dB_Hz,2059431572.5465484,2059431572.5465484,2 % relativa,True
+pre.op.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.01980268039127132,-0.01980268039127132,0.05 absoluta,True
+pre.op.rout_ac_ohm,rout_ac_ohm,3281.8789024842768,3281.8789024842768,0.5 % relativa,True
+pre.op.rin_abs_1MHz_ohm,rin_abs_1MHz_ohm,23372339.158346474,23372339.158346474,2 % relativa,True
+pre.op.cin_1MHz_F,cin_1MHz_F,6.8095404554500425e-15,6.8095404554500425e-15,2 % relativa,True
+pre.op.av_dc_V_V,av_dc_V_V,0.845577596087259,0.845577596087259,0.5 % relativa,True
+pre.ac.10.av_bf_V_V,av_bf_V_V,0.8455776027774797,0.8455776027774797,0.5 % relativa,True
+pre.ac.10.av_bf_dB,av_bf_dB,-1.4569305783207673,-1.4569305783207673,0.05 absoluta,True
+pre.ac.10.f3dB_Hz,f3dB_Hz,2059431572.5465484,2059431572.5465484,2 % relativa,True
+pre.ac.10.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.01980268039127132,-0.01980268039127132,0.05 absoluta,True
+pre.ac.50.av_bf_V_V,av_bf_V_V,0.8455776027762307,0.8455776027762307,0.5 % relativa,True
+pre.ac.50.av_bf_dB,av_bf_dB,-1.456930578328166,-1.456930578328166,0.05 absoluta,True
+pre.ac.50.f3dB_Hz,f3dB_Hz,716557386.506233,716557386.506233,2 % relativa,True
+pre.ac.50.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.06706168350769143,-0.06706168350769143,0.05 absoluta,True
+pre.ac.100.av_bf_V_V,av_bf_V_V,0.8455776027730517,0.8455776027730517,0.5 % relativa,True
+pre.ac.100.av_bf_dB,av_bf_dB,-1.4569305783457231,-1.4569305783457231,0.05 absoluta,True
+pre.ac.100.f3dB_Hz,f3dB_Hz,407922803.61673576,407922803.61673576,2 % relativa,True
+pre.ac.100.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.1261352714454933,-0.1261352714454933,0.05 absoluta,True
+pre.carga_resistiva.rl_tierra.carga_ohm,carga_ohm,100000,100000,exacta,True
+pre.carga_resistiva.rl_tierra.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+pre.carga_resistiva.rl_tierra.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+pre.carga_resistiva.rl_tierra.vout_Q_V,vout_Q_V,0.5551289877345719,0.5551289877345719,0.0005 absoluta,True
+pre.carga_resistiva.rl_tierra.offset_dc_V,offset_dc_V,0.7948710122654282,0.7948710122654282,0.0005 absoluta,True
+pre.carga_resistiva.rl_tierra.idd_A,idd_A,1.992555608938636e-05,1.992555608938636e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.potencia_W,potencia_W,3.586600096089545e-05,3.586600096089545e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.av_bsim_V_V,av_bsim_V_V,0.8248513453829119,0.8248513453829119,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.rout_bsim_ohm,rout_bsim_ohm,2502.5265456860143,2502.5265456860143,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_gm,m1_gm,0.00032960743086015755,0.00032960743086015755,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_gmbs,m1_gmbs,5.618895945472057e-05,5.618895945472057e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_gds,m1_gds,2.3516804102423316e-06,2.3516804102423316e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_vgs,m1_vgs,0.794870289965469,0.794870289965469,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_vbs,m1_vbs,-0.5551297090647541,-0.5551297090647541,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_vth,m1_vth,0.7327081281623433,0.7327081281623433,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_vdsat,m1_vdsat,0.09687661191655124,0.09687661191655124,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_gm,m2_gm,0.00015758054914613286,0.00015758054914613286,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_gmbs,m2_gmbs,3.6155367870310035e-05,3.6155367870310035e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_gds,m2_gds,1.4480900923749184e-06,1.4480900923749184e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_vgs,m2_vgs,0.7499989578686387,0.7499989578686387,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_vbs,m2_vbs,-1.0421243708876425e-06,-1.0421243708876425e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_vth,m2_vth,0.5942503398503111,0.5942503398503111,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m2_vdsat,m2_vdsat,0.15342829067740846,0.15342829067740846,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.m1_margen_sat_V,m1_margen_sat_V,1.1479929557475095,1.1479929557475095,0.002 V absoluta,True
+pre.carga_resistiva.rl_tierra.m1_region,m1_region,saturación,saturación,exacta,True
+pre.carga_resistiva.rl_tierra.m2_margen_sat_V,m2_margen_sat_V,0.4016986127944002,0.4016986127944002,0.002 V absoluta,True
+pre.carga_resistiva.rl_tierra.m2_region,m2_region,saturación,saturación,exacta,True
+pre.carga_resistiva.rl_tierra.av_bf_V_V,av_bf_V_V,0.824851047767334,0.824851047767334,0.5 % relativa,True
+pre.carga_resistiva.rl_tierra.av_bf_dB,av_bf_dB,-1.672489391987122,-1.672489391987122,0.05 absoluta,True
+pre.carga_resistiva.rl_tierra.f3dB_Hz,f3dB_Hz,2734711513.9002542,2734711513.9002542,2 % relativa,True
+pre.carga_resistiva.rl_tierra.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.01483423132326898,-0.01483423132326898,0.05 absoluta,True
+pre.carga_resistiva.rl_compensada.carga_ohm,carga_ohm,100000,100000,exacta,True
+pre.carga_resistiva.rl_compensada.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+pre.carga_resistiva.rl_compensada.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+pre.carga_resistiva.rl_compensada.vout_Q_V,vout_Q_V,0.5711565423021326,0.5711565423021326,0.0005 absoluta,True
+pre.carga_resistiva.rl_compensada.offset_dc_V,offset_dc_V,0.7788434576978674,0.7788434576978674,0.0005 absoluta,True
+pre.carga_resistiva.rl_compensada.idd_A,idd_A,1.4397188220149518e-05,1.4397188220149518e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.potencia_W,potencia_W,2.5914938796269133e-05,2.5914938796269133e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.av_bsim_V_V,av_bsim_V_V,0.8187088608167276,0.8187088608167276,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.rout_bsim_ohm,rout_bsim_ohm,3177.560062992215,3177.560062992215,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_gm,m1_gm,0.0002576533077539291,0.0002576533077539291,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_gmbs,m1_gmbs,4.3803786441825874e-05,4.3803786441825874e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_gds,m1_gds,1.8354424397368273e-06,1.8354424397368273e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_vgs,m1_vgs,0.7788429358007832,0.7788429358007832,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_vbs,m1_vbs,-0.5711570635470484,-0.5711570635470484,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_vth,m1_vth,0.7356362158594838,0.7356362158594838,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_vdsat,m1_vdsat,0.08673086555058165,0.08673086555058165,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_gm,m2_gm,0.00015781312697770296,0.00015781312697770296,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_gmbs,m2_gmbs,3.620730858685882e-05,3.620730858685882e-05,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_gds,m2_gds,1.4143391358285794e-06,1.4143391358285794e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_vgs,m2_vgs,0.7499989562058734,0.7499989562058734,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_vbs,m2_vbs,-1.0437869357724271e-06,-1.0437869357724271e-06,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_vth,m2_vth,0.5942503402709435,0.5942503402709435,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m2_vdsat,m2_vdsat,0.15342828926797383,0.15342828926797383,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.m1_margen_sat_V,m1_margen_sat_V,1.1421115483521285,1.1421115483521285,0.002 V absoluta,True
+pre.carga_resistiva.rl_compensada.m1_region,m1_region,saturación,saturación,exacta,True
+pre.carga_resistiva.rl_compensada.m2_margen_sat_V,m2_margen_sat_V,0.41772616544586394,0.41772616544586394,0.002 V absoluta,True
+pre.carga_resistiva.rl_compensada.m2_region,m2_region,saturación,saturación,exacta,True
+pre.carga_resistiva.rl_compensada.av_bf_V_V,av_bf_V_V,0.8187085786453282,0.8187085786453282,0.5 % relativa,True
+pre.carga_resistiva.rl_compensada.av_bf_dB,av_bf_dB,-1.737413178679375,-1.737413178679375,0.05 absoluta,True
+pre.carga_resistiva.rl_compensada.f3dB_Hz,f3dB_Hz,2173933782.8495812,2173933782.8495812,2 % relativa,True
+pre.carga_resistiva.rl_compensada.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.01867349502559923,-0.01867349502559923,0.05 absoluta,True
+pre.transitorio.mayor_ensayo_util.amplitud_mV,amplitud_mV,450,450,exacta,True
+pre.transitorio.mayor_ensayo_util.ganancia_fundamental_V_V,ganancia_fundamental_V_V,0.843823157856974,0.843823157856974,0.5 % relativa,True
+pre.transitorio.mayor_ensayo_util.fase_deg,fase_deg,-0.020029579450355765,-0.020029579450355765,0.05 absoluta,True
+pre.transitorio.mayor_ensayo_util.error_ganancia_pct,error_ganancia_pct,-0.20746934163407005,-0.20746934163407005,0.05 absoluta,True
+pre.transitorio.mayor_ensayo_util.error_fase_deg,error_fase_deg,-0.0002268990590721387,-0.0002268990590721387,0.05 absoluta,True
+pre.transitorio.mayor_ensayo_util.thd_2_a_10_pct,thd_2_a_10_pct,0.607578693824777,0.607578693824777,0.02 absoluta,True
+pre.transitorio.mayor_ensayo_util.vout_pp_V,vout_pp_V,0.7586206376524693,0.7586206376524693,0.002 V absoluta,True
+pre.transitorio.mayor_ensayo_util.entrada_en_region_DC,entrada_en_region_DC,True,True,exacta,True
+pre.transitorio.mayor_ensayo_util.lineal,lineal,True,True,exacta,True
+pre.transitorio.mayor_ensayo_util.vin_centro_V,vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio.mayor_ensayo_util.caso,caso,tran_450mV,tran_450mV,exacta,True
+pre.transitorio.mayor_ensayo_util.offset_promedio_V,offset_promedio_V,0.7766614051446524,0.7766614051446524,0.002 absoluta,True
+pre.transitorio.mayor_ensayo_util.m1_margen_sat_min_V,m1_margen_sat_min_V,0.7548787431982695,0.7548787431982695,0.002 V absoluta,True
+pre.transitorio.mayor_ensayo_util.m1_muestras_triodo,m1_muestras_triodo,0,0,exacta,True
+pre.transitorio.mayor_ensayo_util.m2_margen_sat_min_V,m2_margen_sat_min_V,0.04303240657985544,0.04303240657985544,0.002 V absoluta,True
+pre.transitorio.mayor_ensayo_util.m2_muestras_triodo,m2_muestras_triodo,0,0,exacta,True
+pre.transitorio.mayor_ensayo_util.cumple,cumple,True,True,exacta,True
+pre.transitorio.primer_fallo_nominal,primer_fallo_nominal,,,exacta,True
+pre.transitorio.sobrecarga.amplitud_mV,amplitud_mV,550,550,exacta,True
+pre.transitorio.sobrecarga.ganancia_fundamental_V_V,ganancia_fundamental_V_V,0.8142001025400907,0.8142001025400907,0.5 % relativa,True
+pre.transitorio.sobrecarga.fase_deg,fase_deg,-0.021498743539842192,-0.021498743539842192,0.05 absoluta,True
+pre.transitorio.sobrecarga.error_ganancia_pct,error_ganancia_pct,-3.7107622157147024,-3.7107622157147024,0.05 absoluta,True
+pre.transitorio.sobrecarga.error_fase_deg,error_fase_deg,-0.001696063148557414,-0.001696063148557414,0.05 absoluta,True
+pre.transitorio.sobrecarga.thd_2_a_10_pct,thd_2_a_10_pct,3.605236790408376,3.605236790408376,0.02 absoluta,True
+pre.transitorio.sobrecarga.vout_pp_V,vout_pp_V,0.8779732362213815,0.8779732362213815,0.002 V absoluta,True
+pre.transitorio.sobrecarga.entrada_en_region_DC,entrada_en_region_DC,False,False,exacta,True
+pre.transitorio.sobrecarga.lineal,lineal,False,False,exacta,True
+pre.transitorio.sobrecarga.vin_centro_V,vin_centro_V,1.2,1.2,exacta,True
+pre.transitorio.sobrecarga.caso,caso,tran_sobrecarga,tran_sobrecarga,exacta,True
+pre.transitorio.sobrecarga.offset_promedio_V,offset_promedio_V,0.744817743264376,0.744817743264376,0.002 absoluta,True
+pre.transitorio.sobrecarga.m1_margen_sat_min_V,m1_margen_sat_min_V,0.7981976842283285,0.7981976842283285,0.002 V absoluta,True
+pre.transitorio.sobrecarga.m1_muestras_triodo,m1_muestras_triodo,0,0,exacta,True
+pre.transitorio.sobrecarga.m2_margen_sat_min_V,m2_margen_sat_min_V,-0.11927772348008314,-0.11927772348008314,0.002 V absoluta,True
+pre.transitorio.sobrecarga.m2_muestras_triodo,m2_muestras_triodo,1108,1108,exacta,True
+pre.transitorio.sobrecarga.cumple,cumple,False,False,exacta,True
+pre.carga_escalon.delta_vout_V,delta_vout_V,-0.006239691766412703,-0.006239691766412703,0.002 V absoluta,True
+pre.carga_escalon.rout_incremental_ohm,rout_incremental_ohm,3119.8458832063516,3119.8458832063516,0.5 % relativa,True
+pre.barrido_vbias[0],region_util_max_V,,,exacta,True
+pre.barrido_vbias[0],vout_util_max_V,,,exacta,True
+pre.barrido_vbias[0],vout_Q_V,0.6106808142210663,0.6106808142210663,0.0005 absoluta,True
+pre.barrido_vbias[0],region_util_min_V,,,exacta,True
+pre.barrido_vbias[0],vout_util_min_V,,,exacta,True
+pre.barrido_vbias[0],puntos_utiles,0.0,0.0,exacta,True
+pre.barrido_vbias[0],excursion_dc_pp_V,,,exacta,True
+pre.barrido_vbias[1],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+pre.barrido_vbias[1],vout_util_max_V,0.9713284539999723,0.9713284539999723,0.002 V absoluta,True
+pre.barrido_vbias[1],vout_Q_V,0.5872582540791287,0.5872582540791287,0.0005 absoluta,True
+pre.barrido_vbias[1],region_util_min_V,0.8530000000000006,0.8530000000000006,0.002 V absoluta,True
+pre.barrido_vbias[1],vout_util_min_V,0.17356339665153,0.17356339665153,0.002 V absoluta,True
+pre.barrido_vbias[1],puntos_utiles,948.0,948.0,exacta,True
+pre.barrido_vbias[1],excursion_dc_pp_V,0.7977650573484423,0.7977650573484423,0.002 V absoluta,True
+pre.barrido_vbias[2],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+pre.barrido_vbias[2],vout_util_max_V,0.9550841718115043,0.9550841718115043,0.002 V absoluta,True
+pre.barrido_vbias[2],vout_Q_V,0.5711565423071178,0.5711565423071178,0.0005 absoluta,True
+pre.barrido_vbias[2],region_util_min_V,0.8920000000000007,0.8920000000000007,0.002 V absoluta,True
+pre.barrido_vbias[2],vout_util_min_V,0.19004653047201212,0.19004653047201212,0.002 V absoluta,True
+pre.barrido_vbias[2],puntos_utiles,909.0,909.0,exacta,True
+pre.barrido_vbias[2],excursion_dc_pp_V,0.7650376413394921,0.7650376413394921,0.002 V absoluta,True
+pre.barrido_vbias[3],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+pre.barrido_vbias[3],vout_util_max_V,0.9398437164469211,0.9398437164469211,0.002 V absoluta,True
+pre.barrido_vbias[3],vout_Q_V,0.5561230357066786,0.5561230357066786,0.0005 absoluta,True
+pre.barrido_vbias[3],region_util_min_V,0.9320000000000007,0.9320000000000007,0.002 V absoluta,True
+pre.barrido_vbias[3],vout_util_min_V,0.20849403387453333,0.20849403387453333,0.002 V absoluta,True
+pre.barrido_vbias[3],puntos_utiles,869.0,869.0,exacta,True
+pre.barrido_vbias[3],excursion_dc_pp_V,0.7313496825723877,0.7313496825723877,0.002 V absoluta,True
+pre.barrido_vbias[4],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+pre.barrido_vbias[4],vout_util_max_V,0.9207912294280489,0.9207912294280489,0.002 V absoluta,True
+pre.barrido_vbias[4],vout_Q_V,0.5374361833760495,0.5374361833760495,0.0005 absoluta,True
+pre.barrido_vbias[4],region_util_min_V,0.9840000000000008,0.9840000000000008,0.002 V absoluta,True
+pre.barrido_vbias[4],vout_util_min_V,0.23345827593799548,0.23345827593799548,0.002 V absoluta,True
+pre.barrido_vbias[4],puntos_utiles,817.0,817.0,exacta,True
+pre.barrido_vbias[4],excursion_dc_pp_V,0.6873329534900534,0.6873329534900534,0.002 V absoluta,True
+pre.transitorio_medidas[0],vout_pp_V,0.0016911481102908077,0.0016911481102908077,0.002 V absoluta,True
+pre.transitorio_medidas[0],offset_promedio_V,0.7788434479317338,0.7788434479317338,0.002 absoluta,True
+pre.transitorio_medidas[0],thd_2_a_10_pct,0.0011542424598821968,0.0011542424598821968,0.02 absoluta,True
+pre.transitorio_medidas[0],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[0],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[0],lineal,True,True,exacta,True
+pre.transitorio_medidas[0],cumple,True,True,exacta,True
+pre.transitorio_medidas[0],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[0],fase_deg,-0.019802664561775794,-0.019802664561775794,0.05 absoluta,True
+pre.transitorio_medidas[0],error_ganancia_pct,-7.047203376409072e-07,-7.047203376409072e-07,0.05 absoluta,True
+pre.transitorio_medidas[0],ganancia_fundamental_V_V,0.8455774659119141,0.8455774659119141,0.5 % relativa,True
+pre.transitorio_medidas[0],m1_margen_sat_min_V,1.141258216210587,1.141258216210587,0.002 V absoluta,True
+pre.transitorio_medidas[0],amplitud_mV,1.0,1.0,exacta,True
+pre.transitorio_medidas[0],error_fase_deg,1.5829499488972942e-08,1.5829499488972942e-08,0.05 absoluta,True
+pre.transitorio_medidas[0],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[0],m2_margen_sat_min_V,0.4168806110197968,0.4168806110197968,0.002 V absoluta,True
+pre.transitorio_medidas[0],caso,tran_1mV,tran_1mV,exacta,True
+pre.transitorio_medidas[1],vout_pp_V,0.016911465961882755,0.016911465961882755,0.002 V absoluta,True
+pre.transitorio_medidas[1],offset_promedio_V,0.7788424815735485,0.7788424815735485,0.002 absoluta,True
+pre.transitorio_medidas[1],thd_2_a_10_pct,0.011543040077820345,0.011543040077820345,0.02 absoluta,True
+pre.transitorio_medidas[1],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[1],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[1],lineal,True,True,exacta,True
+pre.transitorio_medidas[1],cumple,True,True,exacta,True
+pre.transitorio_medidas[1],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[1],fase_deg,-0.01980275833601793,-0.01980275833601793,0.05 absoluta,True
+pre.transitorio_medidas[1],error_ganancia_pct,-6.729487483925212e-05,-6.729487483925212e-05,0.05 absoluta,True
+pre.transitorio_medidas[1],ganancia_fundamental_V_V,0.8455769028405692,0.8455769028405692,0.5 % relativa,True
+pre.transitorio_medidas[1],m1_margen_sat_min_V,1.133576625468508,1.133576625468508,0.002 V absoluta,True
+pre.transitorio_medidas[1],amplitud_mV,10.0,10.0,exacta,True
+pre.transitorio_medidas[1],error_fase_deg,-7.794474754518887e-08,-7.794474754518887e-08,0.05 absoluta,True
+pre.transitorio_medidas[1],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[1],m2_margen_sat_min_V,0.4092723856501139,0.4092723856501139,0.002 V absoluta,True
+pre.transitorio_medidas[1],caso,tran_10mV,tran_10mV,exacta,True
+pre.transitorio_medidas[2],vout_pp_V,0.08455554387819308,0.08455554387819308,0.002 V absoluta,True
+pre.transitorio_medidas[2],offset_promedio_V,0.7788190402329056,0.7788190402329056,0.002 absoluta,True
+pre.transitorio_medidas[2],thd_2_a_10_pct,0.05776455521054808,0.05776455521054808,0.02 absoluta,True
+pre.transitorio_medidas[2],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[2],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[2],lineal,True,True,exacta,True
+pre.transitorio_medidas[2],cumple,True,True,exacta,True
+pre.transitorio_medidas[2],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[2],fase_deg,-0.019804237527720966,-0.019804237527720966,0.05 absoluta,True
+pre.transitorio_medidas[2],error_ganancia_pct,-0.0016868110445877882,-0.0016868110445877882,0.05 absoluta,True
+pre.transitorio_medidas[2],ganancia_fundamental_V_V,0.8455632085766844,0.8455632085766844,0.5 % relativa,True
+pre.transitorio_medidas[2],m1_margen_sat_min_V,1.0994017941875465,1.0994017941875465,0.002 V absoluta,True
+pre.transitorio_medidas[2],amplitud_mV,50.0,50.0,exacta,True
+pre.transitorio_medidas[2],error_fase_deg,-1.5571364428978995e-06,-1.5571364428978995e-06,0.05 absoluta,True
+pre.transitorio_medidas[2],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[2],m2_margen_sat_min_V,0.37549724169036197,0.37549724169036197,0.002 V absoluta,True
+pre.transitorio_medidas[2],caso,tran_50mV,tran_50mV,exacta,True
+pre.transitorio_medidas[3],vout_pp_V,0.1690993585177853,0.1690993585177853,0.002 V absoluta,True
+pre.transitorio_medidas[3],offset_promedio_V,0.7787456026607787,0.7787456026607787,0.002 absoluta,True
+pre.transitorio_medidas[3],thd_2_a_10_pct,0.11584479022055559,0.11584479022055559,0.02 absoluta,True
+pre.transitorio_medidas[3],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[3],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[3],lineal,True,True,exacta,True
+pre.transitorio_medidas[3],cumple,True,True,exacta,True
+pre.transitorio_medidas[3],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[3],fase_deg,-0.01980894578106477,-0.01980894578106477,0.05 absoluta,True
+pre.transitorio_medidas[3],error_ganancia_pct,-0.006804692816486657,-0.006804692816486657,0.05 absoluta,True
+pre.transitorio_medidas[3],ganancia_fundamental_V_V,0.8455199329213843,0.8455199329213843,0.5 % relativa,True
+pre.transitorio_medidas[3],m1_margen_sat_min_V,1.056606371859488,1.056606371859488,0.002 V absoluta,True
+pre.transitorio_medidas[3],amplitud_mV,100.0,100.0,exacta,True
+pre.transitorio_medidas[3],error_fase_deg,-6.2653897998643515e-06,-6.2653897998643515e-06,0.05 absoluta,True
+pre.transitorio_medidas[3],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[3],m2_margen_sat_min_V,0.3333723652741842,0.3333723652741842,0.002 V absoluta,True
+pre.transitorio_medidas[3],caso,tran_100mV,tran_100mV,exacta,True
+pre.transitorio_medidas[4],vout_pp_V,0.33810088873612454,0.33810088873612454,0.002 V absoluta,True
+pre.transitorio_medidas[4],offset_promedio_V,0.7784487925569331,0.7784487925569331,0.002 absoluta,True
+pre.transitorio_medidas[4],thd_2_a_10_pct,0.23449296354498217,0.23449296354498217,0.02 absoluta,True
+pre.transitorio_medidas[4],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[4],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[4],lineal,True,True,exacta,True
+pre.transitorio_medidas[4],cumple,True,True,exacta,True
+pre.transitorio_medidas[4],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[4],fase_deg,-0.0198292635847187,-0.0198292635847187,0.05 absoluta,True
+pre.transitorio_medidas[4],error_ganancia_pct,-0.028243993992871363,-0.028243993992871363,0.05 absoluta,True
+pre.transitorio_medidas[4],ganancia_fundamental_V_V,0.8453386470205102,0.8453386470205102,0.5 % relativa,True
+pre.transitorio_medidas[4],m1_margen_sat_min_V,0.9707706914103931,0.9707706914103931,0.002 V absoluta,True
+pre.transitorio_medidas[4],amplitud_mV,200.0,200.0,exacta,True
+pre.transitorio_medidas[4],error_fase_deg,-2.658319345982818e-05,-2.658319345982818e-05,0.05 absoluta,True
+pre.transitorio_medidas[4],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[4],m2_margen_sat_min_V,0.24946808868257947,0.24946808868257947,0.002 V absoluta,True
+pre.transitorio_medidas[4],caso,tran_200mV,tran_200mV,exacta,True
+pre.transitorio_medidas[5],vout_pp_V,0.47314225724468323,0.47314225724468323,0.002 V absoluta,True
+pre.transitorio_medidas[5],offset_promedio_V,0.7780601143185804,0.7780601143185804,0.002 absoluta,True
+pre.transitorio_medidas[5],thd_2_a_10_pct,0.3344973334997431,0.3344973334997431,0.02 absoluta,True
+pre.transitorio_medidas[5],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[5],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[5],lineal,True,True,exacta,True
+pre.transitorio_medidas[5],cumple,True,True,exacta,True
+pre.transitorio_medidas[5],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[5],fase_deg,-0.01985979824211835,-0.01985979824211835,0.05 absoluta,True
+pre.transitorio_medidas[5],error_ganancia_pct,-0.05855920824771044,-0.05855920824771044,0.05 absoluta,True
+pre.transitorio_medidas[5],ganancia_fundamental_V_V,0.845082308398222,0.845082308398222,0.5 % relativa,True
+pre.transitorio_medidas[5],m1_margen_sat_min_V,0.9018799001327246,0.9018799001327246,0.002 V absoluta,True
+pre.transitorio_medidas[5],amplitud_mV,280.0,280.0,exacta,True
+pre.transitorio_medidas[5],error_fase_deg,-5.711785084372423e-05,-5.711785084372423e-05,0.05 absoluta,True
+pre.transitorio_medidas[5],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[5],m2_margen_sat_min_V,0.18273596137830775,0.18273596137830775,0.002 V absoluta,True
+pre.transitorio_medidas[5],caso,tran_280mV,tran_280mV,exacta,True
+pre.transitorio_medidas[6],vout_pp_V,0.5405706457508186,0.5405706457508186,0.002 V absoluta,True
+pre.transitorio_medidas[6],offset_promedio_V,0.7778106037804648,0.7778106037804648,0.002 absoluta,True
+pre.transitorio_medidas[6],thd_2_a_10_pct,0.3878211002817589,0.3878211002817589,0.02 absoluta,True
+pre.transitorio_medidas[6],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[6],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[6],lineal,True,True,exacta,True
+pre.transitorio_medidas[6],cumple,True,True,exacta,True
+pre.transitorio_medidas[6],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[6],fase_deg,-0.0198824585863832,-0.0198824585863832,0.05 absoluta,True
+pre.transitorio_medidas[6],error_ganancia_pct,-0.0797529382300266,-0.0797529382300266,0.05 absoluta,True
+pre.transitorio_medidas[6],ganancia_fundamental_V_V,0.8449030989920423,0.8449030989920423,0.5 % relativa,True
+pre.transitorio_medidas[6],m1_margen_sat_min_V,0.8673638536803654,0.8673638536803654,0.002 V absoluta,True
+pre.transitorio_medidas[6],amplitud_mV,320.0,320.0,exacta,True
+pre.transitorio_medidas[6],error_fase_deg,-7.977819510074369e-05,-7.977819510074369e-05,0.05 absoluta,True
+pre.transitorio_medidas[6],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[6],m2_margen_sat_min_V,0.14953460494901263,0.14953460494901263,0.002 V absoluta,True
+pre.transitorio_medidas[6],caso,tran_320mV,tran_320mV,exacta,True
+pre.transitorio_medidas[7],vout_pp_V,0.6079005725313061,0.6079005725313061,0.002 V absoluta,True
+pre.transitorio_medidas[7],offset_promedio_V,0.7775194564109094,0.7775194564109094,0.002 absoluta,True
+pre.transitorio_medidas[7],thd_2_a_10_pct,0.44506220484500303,0.44506220484500303,0.02 absoluta,True
+pre.transitorio_medidas[7],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[7],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[7],lineal,True,True,exacta,True
+pre.transitorio_medidas[7],cumple,True,True,exacta,True
+pre.transitorio_medidas[7],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[7],fase_deg,-0.019912709678667043,-0.019912709678667043,0.05 absoluta,True
+pre.transitorio_medidas[7],error_ganancia_pct,-0.10672566567150321,-0.10672566567150321,0.05 absoluta,True
+pre.transitorio_medidas[7],ganancia_fundamental_V_V,0.844675023685248,0.844675023685248,0.5 % relativa,True
+pre.transitorio_medidas[7],m1_margen_sat_min_V,0.8328021145963552,0.8328021145963552,0.002 V absoluta,True
+pre.transitorio_medidas[7],amplitud_mV,360.0,360.0,exacta,True
+pre.transitorio_medidas[7],error_fase_deg,-0.00011002928738435003,-0.00011002928738435003,0.05 absoluta,True
+pre.transitorio_medidas[7],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[7],m2_margen_sat_min_V,0.11647800050635279,0.11647800050635279,0.002 V absoluta,True
+pre.transitorio_medidas[7],caso,tran_360mV,tran_360mV,exacta,True
+pre.transitorio_medidas[8],vout_pp_V,0.6750744423909465,0.6750744423909465,0.002 V absoluta,True
+pre.transitorio_medidas[8],offset_promedio_V,0.7771793101138229,0.7771793101138229,0.002 absoluta,True
+pre.transitorio_medidas[8],thd_2_a_10_pct,0.5089523873889473,0.5089523873889473,0.02 absoluta,True
+pre.transitorio_medidas[8],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[8],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[8],lineal,True,True,exacta,True
+pre.transitorio_medidas[8],cumple,True,True,exacta,True
+pre.transitorio_medidas[8],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[8],fase_deg,-0.019954104371853822,-0.019954104371853822,0.05 absoluta,True
+pre.transitorio_medidas[8],error_ganancia_pct,-0.14221213304149716,-0.14221213304149716,0.05 absoluta,True
+pre.transitorio_medidas[8],ganancia_fundamental_V_V,0.8443749581116046,0.8443749581116046,0.5 % relativa,True
+pre.transitorio_medidas[8],m1_margen_sat_min_V,0.7981957280971482,0.7981957280971482,0.002 V absoluta,True
+pre.transitorio_medidas[8],amplitud_mV,400.0,400.0,exacta,True
+pre.transitorio_medidas[8],error_fase_deg,-0.00015142398058287654,-0.00015142398058287654,0.05 absoluta,True
+pre.transitorio_medidas[8],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[8],m2_margen_sat_min_V,0.08362227971863628,0.08362227971863628,0.002 V absoluta,True
+pre.transitorio_medidas[8],caso,tran_400mV,tran_400mV,exacta,True
+pre.transitorio_medidas[9],vout_pp_V,0.7586206376524693,0.7586206376524693,0.002 V absoluta,True
+pre.transitorio_medidas[9],offset_promedio_V,0.7766614051446524,0.7766614051446524,0.002 absoluta,True
+pre.transitorio_medidas[9],thd_2_a_10_pct,0.607578693824777,0.607578693824777,0.02 absoluta,True
+pre.transitorio_medidas[9],m2_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[9],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[9],lineal,True,True,exacta,True
+pre.transitorio_medidas[9],cumple,True,True,exacta,True
+pre.transitorio_medidas[9],entrada_en_region_DC,True,True,exacta,True
+pre.transitorio_medidas[9],fase_deg,-0.020029579450355765,-0.020029579450355765,0.05 absoluta,True
+pre.transitorio_medidas[9],error_ganancia_pct,-0.20746934163407005,-0.20746934163407005,0.05 absoluta,True
+pre.transitorio_medidas[9],ganancia_fundamental_V_V,0.843823157856974,0.843823157856974,0.5 % relativa,True
+pre.transitorio_medidas[9],m1_margen_sat_min_V,0.7548787431982695,0.7548787431982695,0.002 V absoluta,True
+pre.transitorio_medidas[9],amplitud_mV,450.0,450.0,exacta,True
+pre.transitorio_medidas[9],error_fase_deg,-0.0002268990590721387,-0.0002268990590721387,0.05 absoluta,True
+pre.transitorio_medidas[9],vin_centro_V,1.35,1.35,exacta,True
+pre.transitorio_medidas[9],m2_margen_sat_min_V,0.04303240657985544,0.04303240657985544,0.002 V absoluta,True
+pre.transitorio_medidas[9],caso,tran_450mV,tran_450mV,exacta,True
+pre.transitorio_medidas[10],vout_pp_V,0.8779732362213815,0.8779732362213815,0.002 V absoluta,True
+pre.transitorio_medidas[10],offset_promedio_V,0.744817743264376,0.744817743264376,0.002 absoluta,True
+pre.transitorio_medidas[10],thd_2_a_10_pct,3.605236790408376,3.605236790408376,0.02 absoluta,True
+pre.transitorio_medidas[10],m2_muestras_triodo,1108.0,1108.0,exacta,True
+pre.transitorio_medidas[10],m1_muestras_triodo,0.0,0.0,exacta,True
+pre.transitorio_medidas[10],lineal,False,False,exacta,True
+pre.transitorio_medidas[10],cumple,False,False,exacta,True
+pre.transitorio_medidas[10],entrada_en_region_DC,False,False,exacta,True
+pre.transitorio_medidas[10],fase_deg,-0.021498743539842192,-0.021498743539842192,0.05 absoluta,True
+pre.transitorio_medidas[10],error_ganancia_pct,-3.7107622157147024,-3.7107622157147024,0.05 absoluta,True
+pre.transitorio_medidas[10],ganancia_fundamental_V_V,0.8142001025400907,0.8142001025400907,0.5 % relativa,True
+pre.transitorio_medidas[10],m1_margen_sat_min_V,0.7981976842283285,0.7981976842283285,0.002 V absoluta,True
+pre.transitorio_medidas[10],amplitud_mV,550.0,550.0,exacta,True
+pre.transitorio_medidas[10],error_fase_deg,-0.001696063148557414,-0.001696063148557414,0.05 absoluta,True
+pre.transitorio_medidas[10],vin_centro_V,1.2,1.2,exacta,True
+pre.transitorio_medidas[10],m2_margen_sat_min_V,-0.11927772348008314,-0.11927772348008314,0.002 V absoluta,True
+pre.transitorio_medidas[10],caso,tran_sobrecarga,tran_sobrecarga,exacta,True
+post.dc.vout_Q_V,vout_Q_V,0.5712114252627996,0.5712114240764097,0.0005 absoluta,True
+post.dc.puntos_utiles,puntos_utiles,908,908,exacta,True
+post.dc.region_util_min_V,region_util_min_V,0.8930000000000007,0.8930000000000007,0.002 V absoluta,True
+post.dc.region_util_max_V,region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+post.dc.vout_util_min_V,vout_util_min_V,0.1909065504984523,0.1909065495654881,0.002 V absoluta,True
+post.dc.vout_util_max_V,vout_util_max_V,0.9551421925927415,0.9551421913264528,0.002 V absoluta,True
+post.dc.excursion_dc_pp_V,excursion_dc_pp_V,0.7642356420942892,0.7642356417609647,0.002 V absoluta,True
+post.op.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+post.op.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+post.op.vout_Q_V,vout_Q_V,0.5712114252628494,0.5712114240764691,0.0005 absoluta,True
+post.op.offset_dc_V,offset_dc_V,0.7787885747371507,0.778788575923531,0.0005 absoluta,True
+post.op.idd_A,idd_A,1.4313923599434952e-05,1.4313925256873028e-05,0.5 % relativa,True
+post.op.potencia_W,potencia_W,2.5765062478982916e-05,2.576506546237145e-05,0.5 % relativa,True
+post.op.av_bsim_V_V,av_bsim_V_V,0.8455806462207729,0.8455806460943783,0.5 % relativa,True
+post.op.rout_bsim_ohm,rout_bsim_ohm,3296.7277101910036,3296.7274119596987,0.5 % relativa,True
+post.op.m1_gm,m1_gm,0.00025649089659630464,0.0002564909197608587,0.5 % relativa,True
+post.op.m1_gmbs,m1_gmbs,4.360427596117735e-05,4.360427993679552e-05,0.5 % relativa,True
+post.op.m1_gds,m1_gds,1.827359244493916e-06,1.8273594048152567e-06,0.5 % relativa,True
+post.op.m1_vgs,m1_vgs,0.7785690009951057,0.7785690064502305,0.5 % relativa,True
+post.op.m1_vbs,m1_vbs,-0.5714306126386256,-0.5714306071834548,0.5 % relativa,True
+post.op.m1_vth,m1_vth,0.7356863285288752,0.7356863275275154,0.5 % relativa,True
+post.op.m1_vdsat,m1_vdsat,0.08656559508192183,0.08656559837185566,0.5 % relativa,True
+post.op.m2_gm,m2_gm,0.00015728705035984557,0.0001572870607903236,0.5 % relativa,True
+post.op.m2_gmbs,m2_gmbs,3.6080473929481495e-05,3.6080476446744186e-05,0.5 % relativa,True
+post.op.m2_gds,m2_gds,1.408555235862149e-06,1.408555375558453e-06,0.5 % relativa,True
+post.op.m2_vgs,m2_vgs,0.7495748137659934,0.7495748223050986,0.5 % relativa,True
+post.op.m2_vbs,m2_vbs,-0.0004248024273487415,-0.0004247938881981782,0.5 % relativa,True
+post.op.m2_vth,m2_vth,0.5943588992600379,0.5943588970727867,0.5 % relativa,True
+post.op.m2_vdsat,m2_vdsat,0.1530718862437208,0.1530718934192699,0.5 % relativa,True
+post.op.m1_margen_sat_V,m1_margen_sat_V,1.1417918103375753,1.1417918182038351,0.002 V absoluta,True
+post.op.m1_region,m1_region,saturación,saturación,exacta,True
+post.op.m2_margen_sat_V,m2_margen_sat_V,0.4172859421548518,0.41728593941964126,0.002 V absoluta,True
+post.op.m2_region,m2_region,saturación,saturación,exacta,True
+post.op.av_bf_V_V,av_bf_V_V,0.845585198431365,0.8455851982067345,0.5 % relativa,True
+post.op.av_bf_dB,av_bf_dB,-1.4568525550674452,-1.4568525573748603,0.05 absoluta,True
+post.op.f3dB_Hz,f3dB_Hz,1611610922.838324,1611611124.947822,2 % relativa,True
+post.op.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.028132371265588253,-0.028132367002260288,0.05 absoluta,True
+post.op.rout_ac_ohm,rout_ac_ohm,3312.1032366288077,3312.1026369919855,0.5 % relativa,True
+post.op.rin_abs_1MHz_ohm,rin_abs_1MHz_ohm,20999156.07181373,20999156.04068415,2 % relativa,True
+post.op.cin_1MHz_F,cin_1MHz_F,7.579107774781612e-15,7.579107786017809e-15,2 % relativa,True
+post.op.av_dc_V_V,av_dc_V_V,0.8455851908495225,0.8455851906250355,0.5 % relativa,True
+post.ac.10.av_bf_V_V,av_bf_V_V,0.845585198431365,0.8455851982067345,0.5 % relativa,True
+post.ac.10.av_bf_dB,av_bf_dB,-1.4568525550674452,-1.4568525573748603,0.05 absoluta,True
+post.ac.10.f3dB_Hz,f3dB_Hz,1611610922.838324,1611611124.947822,2 % relativa,True
+post.ac.10.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.028132371265588253,-0.028132367002260288,0.05 absoluta,True
+post.ac.50.av_bf_V_V,av_bf_V_V,0.845585198429962,0.8455851982053317,0.5 % relativa,True
+post.ac.50.av_bf_dB,av_bf_dB,-1.4568525550752969,-1.4568525573827098,0.05 absoluta,True
+post.ac.50.f3dB_Hz,f3dB_Hz,669120511.0126281,669120612.0127436,2 % relativa,True
+post.ac.50.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.07582659601705237,-0.07582658311898388,0.05 absoluta,True
+post.ac.100.av_bf_V_V,av_bf_V_V,0.8455851984265438,0.8455851982019134,0.5 % relativa,True
+post.ac.100.av_bf_dB,av_bf_dB,-1.4568525550937466,-1.4568525574011608,0.05 absoluta,True
+post.ac.100.f3dB_Hz,f3dB_Hz,392214579.56327677,392214642.8008307,2 % relativa,True
+post.ac.100.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.13544419950146508,-0.13544417581005466,0.05 absoluta,True
+post.carga_resistiva.rl_tierra.carga_ohm,carga_ohm,100000,100000,exacta,True
+post.carga_resistiva.rl_tierra.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+post.carga_resistiva.rl_tierra.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+post.carga_resistiva.rl_tierra.vout_Q_V,vout_Q_V,0.5550407061805762,0.5550407078313745,0.0005 absoluta,True
+post.carga_resistiva.rl_tierra.offset_dc_V,offset_dc_V,0.7949592938194239,0.7949592921686256,0.0005 absoluta,True
+post.carga_resistiva.rl_tierra.idd_A,idd_A,1.9841429034272995e-05,1.9841430707365215e-05,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.potencia_W,potencia_W,3.5714572261691393e-05,3.5714575273257386e-05,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.av_bsim_V_V,av_bsim_V_V,0.8247935576039452,0.8247935587063369,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.rout_bsim_ohm,rout_bsim_ohm,2510.159508778624,2510.159356189991,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_gm,m1_gm,0.0003285821298285811,0.00032858215024174315,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_gmbs,m1_gmbs,5.6012055409306577e-05,5.6012058931049776e-05,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_gds,m1_gds,2.3443693408300204e-06,2.344369484968743e-06,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_vgs,m1_vgs,0.7946549288900159,0.79465493316597,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_vbs,m1_vbs,-0.5553446777618989,-0.5553446734858976,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_vth,m1_vth,0.7327479265572513,0.7327479257627582,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_vdsat,m1_vdsat,0.09673425909052234,0.09673426191780504,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_gm,m2_gm,0.00015705366109910869,0.00015705367153932227,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_gmbs,m2_gmbs,3.6028372801224944e-05,3.602837532024179e-05,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_gds,m2_gds,1.4425030802726107e-06,1.442503218185566e-06,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_vgs,m2_vgs,0.7495754944193675,0.7495755029447497,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_vbs,m2_vbs,-0.00042411600304398107,-0.0004241074776153802,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_vth,m2_vth,0.5943587234421085,0.5943587212583723,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m2_vdsat,m2_vdsat,0.1530724590594697,0.15307246622348933,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.m1_margen_sat_V,m1_margen_sat_V,1.1476273638747945,1.1476273732353055,0.002 V absoluta,True
+post.carga_resistiva.rl_tierra.m1_region,m1_region,saturación,saturación,exacta,True
+post.carga_resistiva.rl_tierra.m2_margen_sat_V,m2_margen_sat_V,0.40111601672609215,0.40111601683047515,0.002 V absoluta,True
+post.carga_resistiva.rl_tierra.m2_region,m2_region,saturación,saturación,exacta,True
+post.carga_resistiva.rl_tierra.av_bf_V_V,av_bf_V_V,0.8246695086115112,0.824669512137328,0.5 % relativa,True
+post.carga_resistiva.rl_tierra.av_bf_dB,av_bf_dB,-1.6744012554949361,-1.6744012183590231,0.05 absoluta,True
+post.carga_resistiva.rl_tierra.f3dB_Hz,f3dB_Hz,2139708478.2222993,2139708698.028377,2 % relativa,True
+post.carga_resistiva.rl_tierra.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.021517989082444903,-0.02151798611432563,0.05 absoluta,True
+post.carga_resistiva.rl_compensada.carga_ohm,carga_ohm,100000,100000,exacta,True
+post.carga_resistiva.rl_compensada.vin_Q_V,vin_Q_V,1.35,1.35,0.0005 absoluta,True
+post.carga_resistiva.rl_compensada.vbias_Q_V,vbias_Q_V,0.75,0.75,0.0005 absoluta,True
+post.carga_resistiva.rl_compensada.vout_Q_V,vout_Q_V,0.5712114252628525,0.5712114240765015,0.0005 absoluta,True
+post.carga_resistiva.rl_compensada.offset_dc_V,offset_dc_V,0.7787885747371476,0.7787885759234986,0.0005 absoluta,True
+post.carga_resistiva.rl_compensada.idd_A,idd_A,1.4313923599434952e-05,1.4313925256886906e-05,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.potencia_W,potencia_W,2.5765062478982916e-05,2.576506546239643e-05,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.av_bsim_V_V,av_bsim_V_V,0.818593836382823,0.8185938386238375,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.rout_bsim_ohm,rout_bsim_ohm,3191.5122417434973,3191.511962246052,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_gm,m1_gm,0.00025649089659628935,0.0002564909197607223,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_gmbs,m1_gmbs,4.360427596117469e-05,4.360427993677211e-05,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_gds,m1_gds,1.827359244493808e-06,1.8273594048142964e-06,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_vgs,m1_vgs,0.7785690009951026,0.7785690064501982,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_vbs,m1_vbs,-0.5714306126386287,-0.5714306071834871,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_vth,m1_vth,0.7356863285288764,0.7356863275275213,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_vdsat,m1_vdsat,0.0865655950819197,0.08656559837183621,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_gm,m2_gm,0.0001572870503598456,0.00015728706079032412,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_gmbs,m2_gmbs,3.6080473929481495e-05,3.60804764467443e-05,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_gds,m2_gds,1.408555235862143e-06,1.4085553755583886e-06,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_vgs,m2_vgs,0.7495748137659934,0.7495748223050986,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_vbs,m2_vbs,-0.0004248024273487404,-0.0004247938881981773,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_vth,m2_vth,0.5943588992600379,0.5943588970727867,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m2_vdsat,m2_vdsat,0.1530718862437208,0.1530718934192699,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.m1_margen_sat_V,m1_margen_sat_V,1.1417918103375742,1.141791818203822,0.002 V absoluta,True
+post.carga_resistiva.rl_compensada.m1_region,m1_region,saturación,saturación,exacta,True
+post.carga_resistiva.rl_compensada.m2_margen_sat_V,m2_margen_sat_V,0.4172859421548548,0.41728593941967357,0.002 V absoluta,True
+post.carga_resistiva.rl_compensada.m2_region,m2_region,saturación,saturación,exacta,True
+post.carga_resistiva.rl_compensada.av_bf_V_V,av_bf_V_V,0.8184764146119884,0.818476419145108,0.5 % relativa,True
+post.carga_resistiva.rl_compensada.av_bf_dB,av_bf_dB,-1.7398766158510282,-1.7398765677443542,0.05 absoluta,True
+post.carga_resistiva.rl_compensada.f3dB_Hz,f3dB_Hz,1681485384.5559018,1681485584.8794374,2 % relativa,True
+post.carga_resistiva.rl_compensada.fase_ac_ftr_deg,fase_ac_ftr_deg,-0.02686963605941401,-0.02686963214432992,0.05 absoluta,True
+post.transitorio.mayor_ensayo_util.amplitud_mV,amplitud_mV,450,450,exacta,True
+post.transitorio.mayor_ensayo_util.ganancia_fundamental_V_V,ganancia_fundamental_V_V,0.8438264770505606,0.8438264767443769,0.5 % relativa,True
+post.transitorio.mayor_ensayo_util.fase_deg,fase_deg,-0.028399921636843496,-0.028399917334507186,0.05 absoluta,True
+post.transitorio.mayor_ensayo_util.error_ganancia_pct,error_ganancia_pct,-0.2079661716385961,-0.20796618134069078,0.05 absoluta,True
+post.transitorio.mayor_ensayo_util.error_fase_deg,error_fase_deg,-0.0002675503712623595,-0.00026755033223935243,0.05 absoluta,True
+post.transitorio.mayor_ensayo_util.thd_2_a_10_pct,thd_2_a_10_pct,0.6079925963823839,0.6079926073855253,0.02 absoluta,True
+post.transitorio.mayor_ensayo_util.vout_pp_V,vout_pp_V,0.7586195155595068,0.7586195152412797,0.002 V absoluta,True
+post.transitorio.mayor_ensayo_util.entrada_en_region_DC,entrada_en_region_DC,True,True,exacta,True
+post.transitorio.mayor_ensayo_util.lineal,lineal,True,True,exacta,True
+post.transitorio.mayor_ensayo_util.vin_centro_V,vin_centro_V,1.35,1.35,exacta,True
+post.transitorio.mayor_ensayo_util.caso,caso,tran_450mV,tran_450mV,exacta,True
+post.transitorio.mayor_ensayo_util.offset_promedio_V,offset_promedio_V,0.7766055924012807,0.776605593556234,0.002 absoluta,True
+post.transitorio.mayor_ensayo_util.m1_margen_sat_min_V,m1_margen_sat_min_V,0.7545520249232668,0.7545520329835265,0.002 V absoluta,True
+post.transitorio.mayor_ensayo_util.m1_muestras_triodo,m1_muestras_triodo,0,0,exacta,True
+post.transitorio.mayor_ensayo_util.m2_margen_sat_min_V,m2_margen_sat_min_V,0.04263371886555495,0.04263371649200928,0.002 V absoluta,True
+post.transitorio.mayor_ensayo_util.m2_muestras_triodo,m2_muestras_triodo,0,0,exacta,True
+post.transitorio.mayor_ensayo_util.cumple,cumple,True,True,exacta,True
+post.transitorio.primer_fallo_nominal,primer_fallo_nominal,,,exacta,True
+post.transitorio.sobrecarga.amplitud_mV,amplitud_mV,550,550,exacta,True
+post.transitorio.sobrecarga.ganancia_fundamental_V_V,ganancia_fundamental_V_V,0.8141386144229992,0.8141386139165038,0.5 % relativa,True
+post.transitorio.sobrecarga.fase_deg,fase_deg,-0.030170900792700735,-0.030170896164258332,0.05 absoluta,True
+post.transitorio.sobrecarga.error_ganancia_pct,error_ganancia_pct,-3.7188920221483124,-3.718892056472134,0.05 absoluta,True
+post.transitorio.sobrecarga.error_fase_deg,error_fase_deg,-0.002038529527112587,-0.0020385291620073076,0.05 absoluta,True
+post.transitorio.sobrecarga.thd_2_a_10_pct,thd_2_a_10_pct,3.611456040921235,3.611456055532282,0.02 absoluta,True
+post.transitorio.sobrecarga.vout_pp_V,vout_pp_V,0.8779036978439742,0.8779036973214763,0.002 V absoluta,True
+post.transitorio.sobrecarga.entrada_en_region_DC,entrada_en_region_DC,False,False,exacta,True
+post.transitorio.sobrecarga.lineal,lineal,False,False,exacta,True
+post.transitorio.sobrecarga.vin_centro_V,vin_centro_V,1.2,1.2,exacta,True
+post.transitorio.sobrecarga.caso,caso,tran_sobrecarga,tran_sobrecarga,exacta,True
+post.transitorio.sobrecarga.offset_promedio_V,offset_promedio_V,0.744742668131209,0.7447426691805843,0.002 absoluta,True
+post.transitorio.sobrecarga.m1_margen_sat_min_V,m1_margen_sat_min_V,0.7978694911891347,0.7978694992337798,0.002 V absoluta,True
+post.transitorio.sobrecarga.m1_muestras_triodo,m1_muestras_triodo,0,0,exacta,True
+post.transitorio.sobrecarga.m2_margen_sat_min_V,m2_margen_sat_min_V,-0.11931135323961073,-0.11931135447574001,0.002 V absoluta,True
+post.transitorio.sobrecarga.m2_muestras_triodo,m2_muestras_triodo,1108,1108,exacta,True
+post.transitorio.sobrecarga.cumple,cumple,False,False,exacta,True
+post.carga_escalon.delta_vout_V,delta_vout_V,-0.0062966248678576475,-0.006296623739548868,0.002 V absoluta,True
+post.carga_escalon.rout_incremental_ohm,rout_incremental_ohm,3148.312433928824,3148.311869774434,0.5 % relativa,True
+post.barrido_vbias[0],region_util_max_V,,,exacta,True
+post.barrido_vbias[0],vout_util_max_V,,,exacta,True
+post.barrido_vbias[0],vout_Q_V,0.6107238557507,0.6107238548480445,0.0005 absoluta,True
+post.barrido_vbias[0],region_util_min_V,,,exacta,True
+post.barrido_vbias[0],vout_util_min_V,,,exacta,True
+post.barrido_vbias[0],puntos_utiles,0.0,0.0,exacta,True
+post.barrido_vbias[0],excursion_dc_pp_V,,,exacta,True
+post.barrido_vbias[1],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+post.barrido_vbias[1],vout_util_max_V,0.9713833070211368,0.9713833058467405,0.002 V absoluta,True
+post.barrido_vbias[1],vout_Q_V,0.5873110325497475,0.5873110314270478,0.0005 absoluta,True
+post.barrido_vbias[1],region_util_min_V,0.8530000000000006,0.8530000000000006,0.002 V absoluta,True
+post.barrido_vbias[1],vout_util_min_V,0.1736183694115074,0.17361836847845283,0.002 V absoluta,True
+post.barrido_vbias[1],puntos_utiles,948.0,948.0,exacta,True
+post.barrido_vbias[1],excursion_dc_pp_V,0.7977649376096294,0.7977649373682877,0.002 V absoluta,True
+post.barrido_vbias[2],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+post.barrido_vbias[2],vout_util_max_V,0.9551421925927415,0.9551421913264528,0.002 V absoluta,True
+post.barrido_vbias[2],vout_Q_V,0.5712114252627996,0.5712114240764097,0.0005 absoluta,True
+post.barrido_vbias[2],region_util_min_V,0.8930000000000007,0.8930000000000007,0.002 V absoluta,True
+post.barrido_vbias[2],vout_util_min_V,0.1909065504984523,0.1909065495654881,0.002 V absoluta,True
+post.barrido_vbias[2],puntos_utiles,908.0,908.0,exacta,True
+post.barrido_vbias[2],excursion_dc_pp_V,0.7642356420942892,0.7642356417609647,0.002 V absoluta,True
+post.barrido_vbias[3],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+post.barrido_vbias[3],vout_util_max_V,0.9398999104157708,0.9398999091535589,0.002 V absoluta,True
+post.barrido_vbias[3],vout_Q_V,0.5561747825735774,0.5561747814284135,0.0005 absoluta,True
+post.barrido_vbias[3],region_util_min_V,0.9320000000000007,0.9320000000000007,0.002 V absoluta,True
+post.barrido_vbias[3],vout_util_min_V,0.20855486755172625,0.20855486672551496,0.002 V absoluta,True
+post.barrido_vbias[3],puntos_utiles,869.0,869.0,exacta,True
+post.barrido_vbias[3],excursion_dc_pp_V,0.7313450428640446,0.731345042428044,0.002 V absoluta,True
+post.barrido_vbias[4],region_util_max_V,1.7999999999999126,1.7999999999999126,0.002 V absoluta,True
+post.barrido_vbias[4],vout_util_max_V,0.9208374972394453,0.9208374961278387,0.002 V absoluta,True
+post.barrido_vbias[4],vout_Q_V,0.5374760173989366,0.537476016469306,0.0005 absoluta,True
+post.barrido_vbias[4],region_util_min_V,0.9850000000000008,0.9850000000000008,0.002 V absoluta,True
+post.barrido_vbias[4],vout_util_min_V,0.2343153448584687,0.234315344323559,0.002 V absoluta,True
+post.barrido_vbias[4],puntos_utiles,816.0,816.0,exacta,True
+post.barrido_vbias[4],excursion_dc_pp_V,0.6865221523809766,0.6865221518042797,0.002 V absoluta,True
+post.transitorio_medidas[0],vout_pp_V,0.0016911630677723943,0.0016911630667010291,0.002 V absoluta,True
+post.transitorio_medidas[0],offset_promedio_V,0.7787885649763894,0.7787885661627655,0.002 absoluta,True
+post.transitorio_medidas[0],thd_2_a_10_pct,0.0011541982762954235,0.0011541974444860645,0.02 absoluta,True
+post.transitorio_medidas[0],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[0],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[0],lineal,True,True,exacta,True
+post.transitorio_medidas[0],cumple,True,True,exacta,True
+post.transitorio_medidas[0],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[0],fase_deg,-0.028132419545455187,-0.02813241516285849,0.05 absoluta,True
+post.transitorio_medidas[0],error_ganancia_pct,-6.711512678947429e-07,-6.708457900295173e-07,0.05 absoluta,True
+post.transitorio_medidas[0],ganancia_fundamental_V_V,0.8455850021441178,0.8455850019220895,0.5 % relativa,True
+post.transitorio_medidas[0],m1_margen_sat_min_V,1.1409384581415065,1.1409384660081396,0.002 V absoluta,True
+post.transitorio_medidas[0],amplitud_mV,1.0,1.0,exacta,True
+post.transitorio_medidas[0],error_fase_deg,-4.8279872544298996e-08,-4.816058662981959e-08,0.05 absoluta,True
+post.transitorio_medidas[0],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[0],m2_margen_sat_min_V,0.41644042120760427,0.4164404184727507,0.002 V absoluta,True
+post.transitorio_medidas[0],caso,tran_1mV,tran_1mV,exacta,True
+post.transitorio_medidas[1],vout_pp_V,0.016911615638750543,0.016911615634308652,0.002 V absoluta,True
+post.transitorio_medidas[1],offset_promedio_V,0.7787875986378444,0.7787875998242101,0.002 absoluta,True
+post.transitorio_medidas[1],thd_2_a_10_pct,0.011542043220262069,0.011542043262623107,0.02 absoluta,True
+post.transitorio_medidas[1],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[1],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[1],lineal,True,True,exacta,True
+post.transitorio_medidas[1],cumple,True,True,exacta,True
+post.transitorio_medidas[1],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[1],fase_deg,-0.028132513690961272,-0.028132509417416657,0.05 absoluta,True
+post.transitorio_medidas[1],error_ganancia_pct,-6.73221213220998e-05,-6.732219448579713e-05,0.05 absoluta,True
+post.transitorio_medidas[1],ganancia_fundamental_V_V,0.8455844385535074,0.8455844383282776,0.5 % relativa,True
+post.transitorio_medidas[1],m1_margen_sat_min_V,1.133256688012388,1.1332566958842447,0.002 V absoluta,True
+post.transitorio_medidas[1],amplitud_mV,10.0,10.0,exacta,True
+post.transitorio_medidas[1],error_fase_deg,-1.4242536394704075e-07,-1.4241516055335524e-07,0.05 absoluta,True
+post.transitorio_medidas[1],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[1],m2_margen_sat_min_V,0.40883249924227705,0.4088324965104979,0.002 V absoluta,True
+post.transitorio_medidas[1],caso,tran_10mV,tran_10mV,exacta,True
+post.transitorio_medidas[2],vout_pp_V,0.08455618492048189,0.08455618489827599,0.002 V absoluta,True
+post.transitorio_medidas[2],offset_promedio_V,0.7787641577399547,0.7787641589261196,0.002 absoluta,True
+post.transitorio_medidas[2],thd_2_a_10_pct,0.05775944690892232,0.05775944743159352,0.02 absoluta,True
+post.transitorio_medidas[2],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[2],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[2],lineal,True,True,exacta,True
+post.transitorio_medidas[2],cumple,True,True,exacta,True
+post.transitorio_medidas[2],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[2],fase_deg,-0.028134380332866887,-0.028134376091733374,0.05 absoluta,True
+post.transitorio_medidas[2],error_ganancia_pct,-0.0016875730731058525,-0.0016875730977083947,0.05 absoluta,True
+post.transitorio_medidas[2],ganancia_fundamental_V_V,0.8455707379543701,0.8455707377295545,0.5 % relativa,True
+post.transitorio_medidas[2],m1_margen_sat_min_V,1.0990811372298122,1.0990811451220914,0.002 V absoluta,True
+post.transitorio_medidas[2],amplitud_mV,50.0,50.0,exacta,True
+post.transitorio_medidas[2],error_fase_deg,-2.009067287644939e-06,-2.009089485000004e-06,0.05 absoluta,True
+post.transitorio_medidas[2],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[2],m2_margen_sat_min_V,0.37505880637658773,0.3750588036601216,0.002 V absoluta,True
+post.transitorio_medidas[2],caso,tran_50mV,tran_50mV,exacta,True
+post.transitorio_medidas[3],vout_pp_V,0.16910122092236934,0.1691012208775161,0.002 V absoluta,True
+post.transitorio_medidas[3],offset_promedio_V,0.7786907211805653,0.7786907223660867,0.002 absoluta,True
+post.transitorio_medidas[3],thd_2_a_10_pct,0.11583638875961894,0.1158363898058846,0.02 absoluta,True
+post.transitorio_medidas[3],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[3],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[3],lineal,True,True,exacta,True
+post.transitorio_medidas[3],cumple,True,True,exacta,True
+post.transitorio_medidas[3],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[3],fase_deg,-0.028140303619576347,-0.028140299352408915,0.05 absoluta,True
+post.transitorio_medidas[3],error_ganancia_pct,-0.0068079306593693545,-0.006807930852503752,0.05 absoluta,True
+post.transitorio_medidas[3],ganancia_fundamental_V_V,0.8455274409782739,0.8455274407520448,0.5 % relativa,True
+post.transitorio_medidas[3],m1_margen_sat_min_V,1.0562845548812083,1.056284562799039,0.002 V absoluta,True
+post.transitorio_medidas[3],amplitud_mV,100.0,100.0,exacta,True
+post.transitorio_medidas[3],error_fase_deg,-7.932353980777407e-06,-7.932350143846634e-06,0.05 absoluta,True
+post.transitorio_medidas[3],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[3],m2_margen_sat_min_V,0.33293557540949287,0.3329355727126751,0.002 V absoluta,True
+post.transitorio_medidas[3],caso,tran_100mV,tran_100mV,exacta,True
+post.transitorio_medidas[4],vout_pp_V,0.33810502661329245,0.33810502652039953,0.002 V absoluta,True
+post.transitorio_medidas[4],offset_promedio_V,0.7783939081714446,0.7783939093541846,0.002 absoluta,True
+post.transitorio_medidas[4],thd_2_a_10_pct,0.2344833853224454,0.23448338760811926,0.02 absoluta,True
+post.transitorio_medidas[4],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[4],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[4],lineal,True,True,exacta,True
+post.transitorio_medidas[4],cumple,True,True,exacta,True
+post.transitorio_medidas[4],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[4],fase_deg,-0.028165625050451646,-0.028165620779990512,0.05 absoluta,True
+post.transitorio_medidas[4],error_ganancia_pct,-0.02826055008805506,-0.028260551040037996,0.05 absoluta,True
+post.transitorio_medidas[4],ganancia_fundamental_V_V,0.8453460408446004,0.8453460406120027,0.5 % relativa,True
+post.transitorio_medidas[4],m1_margen_sat_min_V,0.9704467449097943,0.9704467528730688,0.002 V absoluta,True
+post.transitorio_medidas[4],amplitud_mV,200.0,200.0,exacta,True
+post.transitorio_medidas[4],error_fase_deg,-3.3253784863518376e-05,-3.325377772966931e-05,0.05 absoluta,True
+post.transitorio_medidas[4],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[4],m2_margen_sat_min_V,0.24903533771943914,0.24903533506919867,0.002 V absoluta,True
+post.transitorio_medidas[4],caso,tran_200mV,tran_200mV,exacta,True
+post.transitorio_medidas[5],vout_pp_V,0.47314635056099,0.4731463504194628,0.002 V absoluta,True
+post.transitorio_medidas[5],offset_promedio_V,0.7780052011940402,0.7780052023726439,0.002 absoluta,True
+post.transitorio_medidas[5],thd_2_a_10_pct,0.3344984159327885,0.3344984195628457,0.02 absoluta,True
+post.transitorio_medidas[5],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[5],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[5],lineal,True,True,exacta,True
+post.transitorio_medidas[5],cumple,True,True,exacta,True
+post.transitorio_medidas[5],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[5],fase_deg,-0.028202968743197075,-0.02820296446360535,0.05 absoluta,True
+post.transitorio_medidas[5],error_ganancia_pct,-0.05860482213217999,-0.0586048242727677,0.05 absoluta,True
+post.transitorio_medidas[5],ganancia_fundamental_V_V,0.8450894542294634,0.8450894539868832,0.5 % relativa,True
+post.transitorio_medidas[5],m1_margen_sat_min_V,0.9015552139481893,0.9015552219456837,0.002 V absoluta,True
+post.transitorio_medidas[5],amplitud_mV,280.0,280.0,exacta,True
+post.transitorio_medidas[5],error_fase_deg,-7.059747761672952e-05,-7.059746133109002e-05,0.05 absoluta,True
+post.transitorio_medidas[5],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[5],m2_margen_sat_min_V,0.1823085026350271,0.18230850003444185,0.002 V absoluta,True
+post.transitorio_medidas[5],caso,tran_280mV,tran_280mV,exacta,True
+post.transitorio_medidas[6],vout_pp_V,0.5405758141258434,0.5405758139604275,0.002 V absoluta,True
+post.transitorio_medidas[6],offset_promedio_V,0.7777556483019277,0.7777556494774466,0.002 absoluta,True
+post.transitorio_medidas[6],thd_2_a_10_pct,0.3878436629222916,0.3878436674765028,0.02 absoluta,True
+post.transitorio_medidas[6],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[6],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[6],lineal,True,True,exacta,True
+post.transitorio_medidas[6],cumple,True,True,exacta,True
+post.transitorio_medidas[6],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[6],fase_deg,-0.028230177590731237,-0.028230173321613563,0.05 absoluta,True
+post.transitorio_medidas[6],error_ganancia_pct,-0.07982811930135059,-0.07982812233386927,0.05 absoluta,True
+post.transitorio_medidas[6],ganancia_fundamental_V_V,0.8449099932104359,0.8449099929603614,0.5 % relativa,True
+post.transitorio_medidas[6],m1_margen_sat_min_V,0.8670381695471319,0.8670381775594207,0.002 V absoluta,True
+post.transitorio_medidas[6],amplitud_mV,320.0,320.0,exacta,True
+post.transitorio_medidas[6],error_fase_deg,-9.7806325129568e-05,-9.780631935996098e-05,0.05 absoluta,True
+post.transitorio_medidas[6],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[6],m2_margen_sat_min_V,0.14910998749124219,0.14910998492079477,0.002 V absoluta,True
+post.transitorio_medidas[6],caso,tran_320mV,tran_320mV,exacta,True
+post.transitorio_medidas[7],vout_pp_V,0.6079037607552413,0.6079037605551674,0.002 V absoluta,True
+post.transitorio_medidas[7],offset_promedio_V,0.7774644131978725,0.7774644143693213,0.002 absoluta,True
+post.transitorio_medidas[7],thd_2_a_10_pct,0.44512097103918186,0.4451209768071623,0.02 absoluta,True
+post.transitorio_medidas[7],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[7],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[7],lineal,True,True,exacta,True
+post.transitorio_medidas[7],cumple,True,True,exacta,True
+post.transitorio_medidas[7],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[7],fase_deg,-0.02826592970393758,-0.028265925420913815,0.05 absoluta,True
+post.transitorio_medidas[7],error_ganancia_pct,-0.10685247895221295,-0.10685248326234298,0.05 absoluta,True
+post.transitorio_medidas[7],ganancia_fundamental_V_V,0.8446814792767691,0.8446814790159519,0.5 % relativa,True
+post.transitorio_medidas[7],m1_margen_sat_min_V,0.832476850279896,0.8324768583082349,0.002 V absoluta,True
+post.transitorio_medidas[7],amplitud_mV,360.0,360.0,exacta,True
+post.transitorio_medidas[7],error_fase_deg,-0.00013355843833551262,-0.0001335584186676897,0.05 absoluta,True
+post.transitorio_medidas[7],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[7],m2_margen_sat_min_V,0.11605864003703323,0.11605863750708778,0.002 V absoluta,True
+post.transitorio_medidas[7],caso,tran_360mV,tran_360mV,exacta,True
+post.transitorio_medidas[8],vout_pp_V,0.6750758734662445,0.675075873221925,0.002 V absoluta,True
+post.transitorio_medidas[8],offset_promedio_V,0.7771240809161452,0.7771240820818937,0.002 absoluta,True
+post.transitorio_medidas[8],thd_2_a_10_pct,0.5090940440431639,0.50909405153049,0.02 absoluta,True
+post.transitorio_medidas[8],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[8],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[8],lineal,True,True,exacta,True
+post.transitorio_medidas[8],cumple,True,True,exacta,True
+post.transitorio_medidas[8],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[8],fase_deg,-0.028314005087338515,-0.028314000799158297,0.05 absoluta,True
+post.transitorio_medidas[8],error_ganancia_pct,-0.14243572321400721,-0.14243572933649862,0.05 absoluta,True
+post.transitorio_medidas[8],ganancia_fundamental_V_V,0.8443805926979957,0.8443805924219334,0.5 % relativa,True
+post.transitorio_medidas[8],m1_margen_sat_min_V,0.7978703994455986,0.7978704074902414,0.002 V absoluta,True
+post.transitorio_medidas[8],amplitud_mV,400.0,400.0,exacta,True
+post.transitorio_medidas[8],error_fase_deg,-0.00018163382173952414,-0.0001816337968989501,0.05 absoluta,True
+post.transitorio_medidas[8],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[8],m2_margen_sat_min_V,0.08320973202853685,0.08320972955297051,0.002 V absoluta,True
+post.transitorio_medidas[8],caso,tran_400mV,tran_400mV,exacta,True
+post.transitorio_medidas[9],vout_pp_V,0.7586195155595068,0.7586195152412797,0.002 V absoluta,True
+post.transitorio_medidas[9],offset_promedio_V,0.7766055924012807,0.776605593556234,0.002 absoluta,True
+post.transitorio_medidas[9],thd_2_a_10_pct,0.6079925963823839,0.6079926073855253,0.02 absoluta,True
+post.transitorio_medidas[9],m2_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[9],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[9],lineal,True,True,exacta,True
+post.transitorio_medidas[9],cumple,True,True,exacta,True
+post.transitorio_medidas[9],entrada_en_region_DC,True,True,exacta,True
+post.transitorio_medidas[9],fase_deg,-0.028399921636843496,-0.028399917334507186,0.05 absoluta,True
+post.transitorio_medidas[9],error_ganancia_pct,-0.2079661716385961,-0.20796618134069078,0.05 absoluta,True
+post.transitorio_medidas[9],ganancia_fundamental_V_V,0.8438264770505606,0.8438264767443769,0.5 % relativa,True
+post.transitorio_medidas[9],m1_margen_sat_min_V,0.7545520249232668,0.7545520329835265,0.002 V absoluta,True
+post.transitorio_medidas[9],amplitud_mV,450.0,450.0,exacta,True
+post.transitorio_medidas[9],error_fase_deg,-0.0002675503712623595,-0.00026755033223935243,0.05 absoluta,True
+post.transitorio_medidas[9],vin_centro_V,1.35,1.35,exacta,True
+post.transitorio_medidas[9],m2_margen_sat_min_V,0.04263371886555495,0.04263371649200928,0.002 V absoluta,True
+post.transitorio_medidas[9],caso,tran_450mV,tran_450mV,exacta,True
+post.transitorio_medidas[10],vout_pp_V,0.8779036978439742,0.8779036973214763,0.002 V absoluta,True
+post.transitorio_medidas[10],offset_promedio_V,0.744742668131209,0.7447426691805843,0.002 absoluta,True
+post.transitorio_medidas[10],thd_2_a_10_pct,3.611456040921235,3.611456055532282,0.02 absoluta,True
+post.transitorio_medidas[10],m2_muestras_triodo,1108.0,1108.0,exacta,True
+post.transitorio_medidas[10],m1_muestras_triodo,0.0,0.0,exacta,True
+post.transitorio_medidas[10],lineal,False,False,exacta,True
+post.transitorio_medidas[10],cumple,False,False,exacta,True
+post.transitorio_medidas[10],entrada_en_region_DC,False,False,exacta,True
+post.transitorio_medidas[10],fase_deg,-0.030170900792700735,-0.030170896164258332,0.05 absoluta,True
+post.transitorio_medidas[10],error_ganancia_pct,-3.7188920221483124,-3.718892056472134,0.05 absoluta,True
+post.transitorio_medidas[10],ganancia_fundamental_V_V,0.8141386144229992,0.8141386139165038,0.5 % relativa,True
+post.transitorio_medidas[10],m1_margen_sat_min_V,0.7978694911891347,0.7978694992337798,0.002 V absoluta,True
+post.transitorio_medidas[10],amplitud_mV,550.0,550.0,exacta,True
+post.transitorio_medidas[10],error_fase_deg,-0.002038529527112587,-0.0020385291620073076,0.05 absoluta,True
+post.transitorio_medidas[10],vin_centro_V,1.2,1.2,exacta,True
+post.transitorio_medidas[10],m2_margen_sat_min_V,-0.11931135323961073,-0.11931135447574001,0.002 V absoluta,True
+post.transitorio_medidas[10],caso,tran_sobrecarga,tran_sobrecarga,exacta,True

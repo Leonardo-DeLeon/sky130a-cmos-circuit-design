@@ -1,0 +1,153 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Compuertas lógicas CMOS ===
+  1) Inversor CMOS (NOT) [COMPLETA]
+  2) NAND de dos entradas [COMPLETA]
+  3) NOR de dos entradas [COMPLETA]
+  4) AND de dos entradas [COMPLETA]
+  5) OR de dos entradas [COMPLETA]
+  6) XOR de dos entradas [COMPLETA]
+  7) XNOR de dos entradas [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · NOR2 compacta
+Revisión  etapa1_20261123T221824Z
+Diseño  @MAGIC_HISTORICO@/NOR2_COMPACT/etapa1_20261123T221824Z
+Resultados  @MAGIC_HISTORICO@/NOR2_COMPACT/etapa1_20261123T221824Z
+Esquemático Xschem  @MAGIC_HISTORICO@/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.sch
+Layout Magic  @MAGIC_HISTORICO@/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.mag
+Nominal. TT, 1.8 V, 27 °C. 10 fF en las salidas medidas.
+Alcance. 25A recuperó el pre transitorio y 25B añadió el banco. Se conserva el post histórico.
+Copia conciliada con Work. El GDSII de entrega corresponde al hash inspeccionado. Extracción capacitiva. La variante NOR W=1 µm se consulta en los accesos previos. El testbench Xschem definitivo y su corrida pre-layout están en la Etapa 25B. Los bancos SPICE históricos se consultan con los resultados pre y post-layout.
+
+=== 03 · NOR de dos entradas [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 17) Abrir testbench histórico en Xschem
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Pre-layout ===
+  1) Punto de operación y datos DC
+  3) Ondas y datos transitorios
+  8) Bancos SPICE pre-layout
+  9) Graficar dos columnas de una tabla guardada
+  0) Volver
+Elige una opción: 
+=== Ondas y datos transitorios ===
+  1) Ondas pre-layout del banco Xschem · 25B · ondas.raw [Etapa 25B]
+  2) Ondas transitorias pre · NOR2_pre_waveforms.txt [Etapa 25A]
+  0) Volver
+Elige una opción: Ondas guardadas de Ngspice
+@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/03_NOR2_COMPACT_20261127T165326389439Z/ondas.raw
+Usa display para listar señales, plot <señal> para graficar con WSLg, asciiplot <señal> para la terminal y quit para volver.
+Loading raw data file ("onda.raw") ...
+done.
+Title:  ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa25b_20261127t164725z_correcciones/corridas/03_nor2_compact_20261127t165326389439z/tb_nor2_compact.sch
+Name: Transient Analysis
+Date: Fri Nov 27 09:54:18  2026
+
+Here are the vectors currently active:
+
+Title: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa25b_20261127t164725z_correcciones/corridas/03_nor2_compact_20261127t165326389439z/tb_nor2_compact.sch
+Name: tran1 (Transient Analysis)
+Date: Fri Nov 27 09:54:18  2026
+
+    i(vvdd)             : current, real, 17104 long
+    time                : time, real, 17104 long [default scale]
+    v(a)                : voltage, real, 17104 long
+    v(b)                : voltage, real, 17104 long
+    v(vdd)              : voltage, real, 17104 long
+    v(z)                : voltage, real, 17104 long
+Here are the vectors currently active:
+
+Title: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa25b_20261127t164725z_correcciones/corridas/03_nor2_compact_20261127t165326389439z/tb_nor2_compact.sch
+Name: tran1 (Transient Analysis)
+Date: Fri Nov 27 09:54:18  2026
+
+    i(vvdd)             : current, real, 17104 long
+    time                : time, real, 17104 long [default scale]
+    v(a)                : voltage, real, 17104 long
+    v(b)                : voltage, real, 17104 long
+    v(vdd)              : voltage, real, 17104 long
+    v(z)                : voltage, real, 17104 long
+ngspice-47 done
+
+=== Ondas y datos transitorios ===
+  1) Ondas pre-layout del banco Xschem · 25B · ondas.raw [Etapa 25B]
+  2) Ondas transitorias pre · NOR2_pre_waveforms.txt [Etapa 25A]
+  0) Volver
+Elige una opción: 
+=== Pre-layout ===
+  1) Punto de operación y datos DC
+  3) Ondas y datos transitorios
+  8) Bancos SPICE pre-layout
+  9) Graficar dos columnas de una tabla guardada
+  0) Volver
+Elige una opción: 
+=== 03 · NOR de dos entradas [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 17) Abrir testbench histórico en Xschem
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Compuertas lógicas CMOS ===
+  1) Inversor CMOS (NOT) [COMPLETA]
+  2) NAND de dos entradas [COMPLETA]
+  3) NOR de dos entradas [COMPLETA]
+  4) AND de dos entradas [COMPLETA]
+  5) OR de dos entradas [COMPLETA]
+  6) XOR de dos entradas [COMPLETA]
+  7) XNOR de dos entradas [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

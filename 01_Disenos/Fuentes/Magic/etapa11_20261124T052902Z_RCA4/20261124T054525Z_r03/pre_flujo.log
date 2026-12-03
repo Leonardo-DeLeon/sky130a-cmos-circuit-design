@@ -1,0 +1,150 @@
++ date -u +%FT%TZ
+2026-11-24T05:45:25Z
++ env -u DISPLAY /usr/local/bin/xschem -x -v
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
++ /usr/local/bin/ngspice -v
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
++ for cell in RCA4 TB_RCA4
++ subckt=0
++ [[ RCA4 == RCA4 ]]
++ subckt=1
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/diseno/xschemrc --tcl 'set top_is_subckt 1' -o @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/20261124T054525Z_r03 @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/diseno/RCA4.sch
++ printf 'Xschem %s exit=%s\n' RCA4 0
++ test 0 -eq 0
++ test -s RCA4.spice
++ for cell in RCA4 TB_RCA4
++ subckt=0
++ [[ TB_RCA4 == RCA4 ]]
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/diseno/xschemrc --tcl 'set top_is_subckt 0' -o @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/20261124T054525Z_r03 @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/diseno/TB_RCA4.sch
++ printf 'Xschem %s exit=%s\n' TB_RCA4 0
++ test 0 -eq 0
++ test -s TB_RCA4.spice
++ python3 -B @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/scripts/banco.py pre RCA4.spice
++ python3 -B @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/scripts/banco.py pre @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/referencia_FA/FULL_ADDER.spice --fa
++ python3 -B @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/scripts/banco.py post @MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/referencia_FA/FULL_ADDER_parasitos.spice --fa
++ benches=(FA_pre_tran FA_post_tran RCA4_pre_dc RCA4_pre_tran_{00,01,02,03} TB_RCA4)
++ pids=()
++ failed=0
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ run_bench FA_pre_tran
++ for bench in "${benches[@]}"
++ local bench=FA_pre_tran code=0 log=FA_pre_tran_ngspice.log wave=FA_pre_tran
++ /usr/local/bin/ngspice -n -b FA_pre_tran.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ run_bench RCA4_pre_dc
++ for bench in "${benches[@]}"
++ local bench=RCA4_pre_dc code=0 log=RCA4_pre_dc_ngspice.log wave=RCA4_pre_dc
++ /usr/local/bin/ngspice -n -b RCA4_pre_dc.spice
++ run_bench FA_post_tran
++ local bench=FA_post_tran code=0 log=FA_post_tran_ngspice.log wave=FA_post_tran
++ /usr/local/bin/ngspice -n -b FA_post_tran.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench RCA4_pre_tran_01
++ local bench=RCA4_pre_tran_01 code=0 log=RCA4_pre_tran_01_ngspice.log wave=RCA4_pre_tran_01
++ /usr/local/bin/ngspice -n -b RCA4_pre_tran_01.spice
++ run_bench RCA4_pre_tran_00
++ local bench=RCA4_pre_tran_00 code=0 log=RCA4_pre_tran_00_ngspice.log wave=RCA4_pre_tran_00
++ /usr/local/bin/ngspice -n -b RCA4_pre_tran_00.spice
++ pids+=("$!")
++ run_bench RCA4_pre_tran_02
++ for bench in "${benches[@]}"
++ local bench=RCA4_pre_tran_02 code=0 log=RCA4_pre_tran_02_ngspice.log wave=RCA4_pre_tran_02
++ /usr/local/bin/ngspice -n -b RCA4_pre_tran_02.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ run_bench RCA4_pre_tran_03
++ for i in "${!pids[@]}"
++ wait 35
++ local bench=RCA4_pre_tran_03 code=0 log=RCA4_pre_tran_03_ngspice.log wave=RCA4_pre_tran_03
++ /usr/local/bin/ngspice -n -b RCA4_pre_tran_03.spice
++ run_bench TB_RCA4
++ local bench=TB_RCA4 code=0 log=TB_RCA4_ngspice.log wave=TB_RCA4
++ /usr/local/bin/ngspice -n -b TB_RCA4.spice
++ printf 'Ngspice %s exit=%s\n' FA_pre_tran 0
++ test 0 -eq 0
++ [[ FA_pre_tran == TB_RCA4 ]]
++ test -s FA_pre_tran.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' FA_pre_tran_ngspice.log
++ cat FA_pre_tran.codigo.txt
++ for i in "${!pids[@]}"
++ wait 36
++ printf 'Ngspice %s exit=%s\n' FA_post_tran 0
++ test 0 -eq 0
++ [[ FA_post_tran == TB_RCA4 ]]
++ test -s FA_post_tran.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' FA_post_tran_ngspice.log
++ cat FA_post_tran.codigo.txt
++ for i in "${!pids[@]}"
++ wait 38
++ printf 'Ngspice %s exit=%s\n' RCA4_pre_tran_00 0
++ test 0 -eq 0
++ [[ RCA4_pre_tran_00 == TB_RCA4 ]]
++ test -s RCA4_pre_tran_00.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' RCA4_pre_tran_00_ngspice.log
++ printf 'Ngspice %s exit=%s\n' TB_RCA4 0
++ test 0 -eq 0
++ [[ TB_RCA4 == TB_RCA4 ]]
++ wave=TB_RCA4_tran
++ test -s TB_RCA4_tran.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' TB_RCA4_ngspice.log
++ printf 'Ngspice %s exit=%s\n' RCA4_pre_tran_02 0
++ test 0 -eq 0
++ [[ RCA4_pre_tran_02 == TB_RCA4 ]]
++ test -s RCA4_pre_tran_02.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' RCA4_pre_tran_02_ngspice.log
++ printf 'Ngspice %s exit=%s\n' RCA4_pre_tran_01 0
++ test 0 -eq 0
++ [[ RCA4_pre_tran_01 == TB_RCA4 ]]
++ test -s RCA4_pre_tran_01.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' RCA4_pre_tran_01_ngspice.log
++ printf 'Ngspice %s exit=%s\n' RCA4_pre_tran_03 0
++ test 0 -eq 0
++ [[ RCA4_pre_tran_03 == TB_RCA4 ]]
++ test -s RCA4_pre_tran_03.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' RCA4_pre_tran_03_ngspice.log
++ printf 'Ngspice %s exit=%s\n' RCA4_pre_dc 0
++ test 0 -eq 0
++ [[ RCA4_pre_dc == TB_RCA4 ]]
++ test -s RCA4_pre_dc.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' RCA4_pre_dc_ngspice.log
++ cat RCA4_pre_dc.codigo.txt
++ for i in "${!pids[@]}"
++ wait 41
++ cat RCA4_pre_tran_00.codigo.txt
++ for i in "${!pids[@]}"
++ wait 42
++ cat RCA4_pre_tran_01.codigo.txt
++ for i in "${!pids[@]}"
++ wait 44
++ cat RCA4_pre_tran_02.codigo.txt
++ for i in "${!pids[@]}"
++ wait 45
++ cat RCA4_pre_tran_03.codigo.txt
++ for i in "${!pids[@]}"
++ wait 48
++ cat TB_RCA4.codigo.txt
++ test 0 -eq 0
++ date -u +%FT%TZ
+2026-11-24T05:47:19Z

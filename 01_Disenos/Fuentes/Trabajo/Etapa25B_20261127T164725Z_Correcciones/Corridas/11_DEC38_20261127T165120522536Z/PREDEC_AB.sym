@@ -1,0 +1,36 @@
+v {xschem version=3.4.8RC file_version=1.3}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"}
+V {}
+S {}
+F {}
+E {}
+B 4 -110 -80 110 80 {fill=false}
+T {PREDEC_AB} -53 -11 0 0 0.2 0.2 {}
+T {@name} 30 -104 0 0 0.19 0.19 {}
+L 4 -150 -20 -110 -20 {}
+T {A} -104 -30 0 0 0.18 0.18 {}
+L 4 -150 20 -110 20 {}
+T {B} -104 10 0 0 0.18 0.18 {}
+L 4 110 -60 150 -60 {}
+T {P0} 79 -70 0 0 0.18 0.18 {}
+L 4 110 -20 150 -20 {}
+T {P1} 79 -30 0 0 0.18 0.18 {}
+L 4 110 20 150 20 {}
+T {P2} 79 10 0 0 0.18 0.18 {}
+L 4 110 60 150 60 {}
+T {P3} 79 50 0 0 0.18 0.18 {}
+L 4 0 -110 0 -80 {}
+L 4 0 80 0 110 {}
+B 5 -153 -23 -147 -17 {name=A dir=in}
+B 5 -153 17 -147 23 {name=B dir=in}
+B 5 147 -63 153 -57 {name=P0 dir=out}
+B 5 147 -23 153 -17 {name=P1 dir=out}
+B 5 147 17 153 23 {name=P2 dir=out}
+B 5 147 57 153 63 {name=P3 dir=out}
+B 5 -3 -113 3 -107 {name=VDD dir=inout}
+B 5 -3 107 3 113 {name=GND dir=inout}
+T {VDD} 7 -77 0 0 0.18 0.18 {}
+T {GND} 7 64 0 0 0.18 0.18 {}

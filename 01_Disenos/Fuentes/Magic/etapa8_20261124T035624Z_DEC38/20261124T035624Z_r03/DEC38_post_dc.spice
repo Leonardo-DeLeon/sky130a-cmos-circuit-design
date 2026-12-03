@@ -1,0 +1,87 @@
+DEC38 post: TT 1.8 V 27 C 10 fF por salida
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "DEC38_post.inc"
+VDDsrc VDD 0 1.8
+Xdut A B C Y0 Y1 Y2 Y3 Y4 Y5 Y6 Y7 VDD 0 DEC38_RC
+Cl0 Y0 0 10f
+Cl1 Y1 0 10f
+Cl2 Y2 0 10f
+Cl3 Y3 0 10f
+Cl4 Y4 0 10f
+Cl5 Y5 0 10f
+Cl6 Y6 0 10f
+Cl7 Y7 0 10f
+VA A 0 0
+VB B 0 0
+VC C 0 0
+.control
+set wr_singlescale
+set numdgt=12
+alter VA 0
+alter VB 0
+alter VC 0
+op
+let idx = 0
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 0
+alter VB 0
+alter VC 1.8
+op
+let idx = 1
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 0
+alter VB 1.8
+alter VC 0
+op
+let idx = 2
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 0
+alter VB 1.8
+alter VC 1.8
+op
+let idx = 3
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 1.8
+alter VB 0
+alter VC 0
+op
+let idx = 4
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 1.8
+alter VB 0
+alter VC 1.8
+op
+let idx = 5
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 1.8
+alter VB 1.8
+alter VC 0
+op
+let idx = 6
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+alter VA 1.8
+alter VB 1.8
+alter VC 1.8
+op
+let idx = 7
+setscale idx
+wrdata DEC38_post_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7) i(VDDsrc)
+set appendwrite
+quit
+.endc
+.end

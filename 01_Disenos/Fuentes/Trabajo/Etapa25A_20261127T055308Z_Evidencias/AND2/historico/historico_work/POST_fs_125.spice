@@ -1,0 +1,28 @@
+* AND2 extracted capacitances, 10 fF, fs, 125 C
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice fs
+.include AND2_POST.spice
+.temp 125
+VVDD VDD 0 1.8
+XU1 A B Z VDD 0 AND2_COMPACT
+CLOAD Z 0 10f
+VA A 0 PWL(0 0.0 20n 0.0 20.1n 0.0 40n 0.0 40.1n 0.0 60n 0.0 60.1n 0.0 80n 0.0 80.1n 1.8 100n 1.8 100.1n 0.0 120n 0.0 120.1n 1.8 140n 1.8 140.1n 0.0 160n 0.0 160.1n 0.0 180n 0.0 180.1n 1.8 200n 1.8 200.1n 0.0 220n 0.0 220.1n 1.8 240n 1.8 240.1n 1.8 260n 1.8 260.1n 1.8 280n 1.8 280.1n 1.8 300n 1.8 300.1n 1.8 320n 1.8 320.1n 0.0)
+VB B 0 PWL(0 0.0 20n 0.0 20.1n 0.0 40n 0.0 40.1n 1.8 60n 1.8 60.1n 0.0 80n 0.0 80.1n 0.0 100n 0.0 100.1n 0.0 120n 0.0 120.1n 1.8 140n 1.8 140.1n 1.8 160n 1.8 160.1n 1.8 180n 1.8 180.1n 0.0 200n 0.0 200.1n 1.8 220n 1.8 220.1n 1.8 240n 1.8 240.1n 0.0 260n 0.0 260.1n 0.0 280n 0.0 280.1n 1.8 300n 1.8 300.1n 1.8 320n 1.8 320.1n 0.0)
+.tran 0.02n 340n
+.meas tran z00 FIND v(Z) AT=15n
+.meas tran z01 FIND v(Z) AT=35n
+.meas tran z02 FIND v(Z) AT=55n
+.meas tran z03 FIND v(Z) AT=75n
+.meas tran z04 FIND v(Z) AT=95n
+.meas tran z05 FIND v(Z) AT=115n
+.meas tran z06 FIND v(Z) AT=135n
+.meas tran z07 FIND v(Z) AT=155n
+.meas tran z08 FIND v(Z) AT=175n
+.meas tran z09 FIND v(Z) AT=195n
+.meas tran z10 FIND v(Z) AT=215n
+.meas tran z11 FIND v(Z) AT=235n
+.meas tran z12 FIND v(Z) AT=255n
+.meas tran z13 FIND v(Z) AT=275n
+.meas tran z14 FIND v(Z) AT=295n
+.meas tran z15 FIND v(Z) AT=315n
+.meas tran z16 FIND v(Z) AT=335n
+.end

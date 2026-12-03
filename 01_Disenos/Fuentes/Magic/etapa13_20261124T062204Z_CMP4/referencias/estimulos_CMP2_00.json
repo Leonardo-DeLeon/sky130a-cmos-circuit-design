@@ -1,0 +1,310 @@
+[
+  {
+    "caso": 0,
+    "clase": "un_bit",
+    "origen": 0,
+    "destino": 1,
+    "inicio_ps": 20000,
+    "fin_ps": 40000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 1,
+    "clase": "un_bit",
+    "origen": 0,
+    "destino": 2,
+    "inicio_ps": 60000,
+    "fin_ps": 80000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 2,
+    "clase": "un_bit",
+    "origen": 0,
+    "destino": 4,
+    "inicio_ps": 100000,
+    "fin_ps": 120000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 3,
+    "clase": "un_bit",
+    "origen": 0,
+    "destino": 8,
+    "inicio_ps": 140000,
+    "fin_ps": 160000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 4,
+    "clase": "un_bit",
+    "origen": 1,
+    "destino": 0,
+    "inicio_ps": 180000,
+    "fin_ps": 200000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 5,
+    "clase": "un_bit",
+    "origen": 1,
+    "destino": 3,
+    "inicio_ps": 220000,
+    "fin_ps": 240000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 6,
+    "clase": "un_bit",
+    "origen": 1,
+    "destino": 5,
+    "inicio_ps": 260000,
+    "fin_ps": 280000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 7,
+    "clase": "un_bit",
+    "origen": 1,
+    "destino": 9,
+    "inicio_ps": 300000,
+    "fin_ps": 320000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 8,
+    "clase": "un_bit",
+    "origen": 2,
+    "destino": 3,
+    "inicio_ps": 340000,
+    "fin_ps": 360000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 9,
+    "clase": "un_bit",
+    "origen": 2,
+    "destino": 0,
+    "inicio_ps": 380000,
+    "fin_ps": 400000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 10,
+    "clase": "un_bit",
+    "origen": 2,
+    "destino": 6,
+    "inicio_ps": 420000,
+    "fin_ps": 440000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 11,
+    "clase": "un_bit",
+    "origen": 2,
+    "destino": 10,
+    "inicio_ps": 460000,
+    "fin_ps": 480000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 12,
+    "clase": "un_bit",
+    "origen": 3,
+    "destino": 2,
+    "inicio_ps": 500000,
+    "fin_ps": 520000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 13,
+    "clase": "un_bit",
+    "origen": 3,
+    "destino": 1,
+    "inicio_ps": 540000,
+    "fin_ps": 560000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 14,
+    "clase": "un_bit",
+    "origen": 3,
+    "destino": 7,
+    "inicio_ps": 580000,
+    "fin_ps": 600000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 15,
+    "clase": "un_bit",
+    "origen": 3,
+    "destino": 11,
+    "inicio_ps": 620000,
+    "fin_ps": 640000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 16,
+    "clase": "un_bit",
+    "origen": 4,
+    "destino": 5,
+    "inicio_ps": 660000,
+    "fin_ps": 680000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 17,
+    "clase": "un_bit",
+    "origen": 4,
+    "destino": 6,
+    "inicio_ps": 700000,
+    "fin_ps": 720000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 18,
+    "clase": "un_bit",
+    "origen": 4,
+    "destino": 0,
+    "inicio_ps": 740000,
+    "fin_ps": 760000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 19,
+    "clase": "un_bit",
+    "origen": 4,
+    "destino": 12,
+    "inicio_ps": 780000,
+    "fin_ps": 800000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 20,
+    "clase": "un_bit",
+    "origen": 5,
+    "destino": 4,
+    "inicio_ps": 820000,
+    "fin_ps": 840000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 21,
+    "clase": "un_bit",
+    "origen": 5,
+    "destino": 7,
+    "inicio_ps": 860000,
+    "fin_ps": 880000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 22,
+    "clase": "un_bit",
+    "origen": 5,
+    "destino": 1,
+    "inicio_ps": 900000,
+    "fin_ps": 920000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 23,
+    "clase": "un_bit",
+    "origen": 5,
+    "destino": 13,
+    "inicio_ps": 940000,
+    "fin_ps": 960000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  },
+  {
+    "caso": 24,
+    "clase": "un_bit",
+    "origen": 6,
+    "destino": 7,
+    "inicio_ps": 980000,
+    "fin_ps": 1000000,
+    "desfases_ps": {
+      "B0": 0
+    }
+  },
+  {
+    "caso": 25,
+    "clase": "un_bit",
+    "origen": 6,
+    "destino": 4,
+    "inicio_ps": 1020000,
+    "fin_ps": 1040000,
+    "desfases_ps": {
+      "B1": 0
+    }
+  },
+  {
+    "caso": 26,
+    "clase": "un_bit",
+    "origen": 6,
+    "destino": 2,
+    "inicio_ps": 1060000,
+    "fin_ps": 1080000,
+    "desfases_ps": {
+      "A0": 0
+    }
+  },
+  {
+    "caso": 27,
+    "clase": "un_bit",
+    "origen": 6,
+    "destino": 14,
+    "inicio_ps": 1100000,
+    "fin_ps": 1120000,
+    "desfases_ps": {
+      "A1": 0
+    }
+  }
+]

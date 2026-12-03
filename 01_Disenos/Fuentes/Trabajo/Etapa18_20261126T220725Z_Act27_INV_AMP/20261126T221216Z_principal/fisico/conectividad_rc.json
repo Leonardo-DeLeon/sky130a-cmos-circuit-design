@@ -1,0 +1,44 @@
+{
+  "top": "INV",
+  "puertos": [
+    "input",
+    "out",
+    "vdd",
+    "gnd"
+  ],
+  "resistores": 9,
+  "capacitores": 11,
+  "terminales_DSGB": {
+    "x0": {
+      "D": {
+        "out.t0": "out"
+      },
+      "G": {
+        "input.t1": "input"
+      },
+      "S": {
+        "vdd.t1": "vdd"
+      },
+      "B": {
+        "vdd.t0": "vdd"
+      }
+    },
+    "x1": {
+      "D": {
+        "out.t1": "out"
+      },
+      "G": {
+        "input.t0": "input"
+      },
+      "S": {
+        "gnd.t1": "gnd"
+      },
+      "B": {
+        "gnd.t0": "gnd"
+      }
+    }
+  },
+  "layout_sha256": "c8c4ba80e1d32f941a559de8826c6d80051d5a6100824fc4f9252abfb4ec486d",
+  "gds_sha256": "ac26104add3b0a70f3173914a02dd7b4cbf833caddad868669c9c75850928196",
+  "rc_sha256": "6bde012d92fe2014aa7bff218d2bd40b87bd5ec0e1fac58c72eed8e9f230a6a5"
+}

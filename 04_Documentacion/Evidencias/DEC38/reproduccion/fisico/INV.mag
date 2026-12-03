@@ -1,0 +1,153 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795491018
+<< nwell >>
+rect -36 152 182 450
+<< nmos >>
+rect 58 0 88 84
+<< pmos >>
+rect 58 188 88 272
+<< ndiff >>
+rect 0 59 58 84
+rect 0 25 12 59
+rect 46 25 58 59
+rect 0 0 58 25
+rect 88 59 146 84
+rect 88 25 100 59
+rect 134 25 146 59
+rect 88 0 146 25
+<< pdiff >>
+rect 0 247 58 272
+rect 0 213 12 247
+rect 46 213 58 247
+rect 0 188 58 213
+rect 88 247 146 272
+rect 88 213 100 247
+rect 134 213 146 247
+rect 88 188 146 213
+<< ndiffc >>
+rect 12 25 46 59
+rect 100 25 134 59
+<< pdiffc >>
+rect 12 213 46 247
+rect 100 213 134 247
+<< psubdiff >>
+rect -140 59 -58 72
+rect -140 25 -116 59
+rect -82 25 -58 59
+rect -140 12 -58 25
+<< nsubdiff >>
+rect 0 388 58 412
+rect 0 354 12 388
+rect 46 354 58 388
+rect 0 330 58 354
+<< psubdiffcont >>
+rect -116 25 -82 59
+<< nsubdiffcont >>
+rect 12 354 46 388
+<< poly >>
+rect 58 272 88 298
+rect 58 84 88 188
+rect 58 -80 88 0
+rect 46 -96 100 -80
+rect 46 -130 56 -96
+rect 90 -130 100 -96
+rect 46 -146 100 -130
+<< polycont >>
+rect 56 -130 90 -96
+<< locali >>
+rect 12 388 46 404
+rect 12 341 46 354
+rect 7 336 51 341
+rect 7 302 12 336
+rect 46 302 51 336
+rect 7 297 51 302
+rect 12 247 46 297
+rect 12 197 46 213
+rect 100 247 134 263
+rect 100 162 134 213
+rect 95 157 139 162
+rect 95 123 100 157
+rect 134 123 139 157
+rect 95 118 139 123
+rect -116 59 -82 75
+rect 12 59 46 75
+rect -82 25 12 43
+rect -116 10 46 25
+rect 100 59 134 118
+rect -116 9 51 10
+rect 100 9 134 25
+rect 7 5 51 9
+rect 7 -29 12 5
+rect 46 -29 51 5
+rect 7 -34 51 -29
+rect 56 -96 90 -80
+rect 56 -146 90 -130
+<< viali >>
+rect 12 302 46 336
+rect 100 123 134 157
+rect 12 -29 46 5
+rect 56 -130 90 -96
+<< metal1 >>
+rect -91 345 65 355
+rect -91 293 -81 345
+rect -29 336 65 345
+rect -29 302 12 336
+rect 46 302 65 336
+rect -29 293 65 302
+rect -91 283 65 293
+rect 81 166 153 176
+rect 81 114 91 166
+rect 143 114 153 166
+rect 81 104 153 114
+rect -284 14 65 24
+rect -284 -38 -274 14
+rect -222 5 65 14
+rect -222 -29 12 5
+rect 46 -29 65 5
+rect -222 -38 65 -29
+rect -284 -48 65 -38
+rect 37 -87 331 -77
+rect 37 -96 269 -87
+rect 37 -130 56 -96
+rect 90 -130 269 -96
+rect 37 -139 269 -130
+rect 321 -139 331 -87
+rect 37 -149 331 -139
+<< via1 >>
+rect -81 293 -29 345
+rect 91 157 143 166
+rect 91 123 100 157
+rect 100 123 134 157
+rect 134 123 143 157
+rect 91 114 143 123
+rect -274 -38 -222 14
+rect 269 -139 321 -87
+<< metal2 >>
+rect -85 345 -25 449
+rect -85 293 -81 345
+rect -29 293 -25 345
+rect -85 245 -25 293
+rect 87 166 147 270
+rect -278 14 -218 118
+rect 87 114 91 166
+rect 143 114 147 166
+rect 87 66 147 114
+rect -278 -38 -274 14
+rect -222 -38 -218 14
+rect -278 -86 -218 -38
+rect 265 -87 325 17
+rect 265 -139 269 -87
+rect 321 -139 325 -87
+rect 265 -187 325 -139
+<< labels >>
+rlabel metal2 271 -37 319 11 0 input
+port 1 nsew
+rlabel metal2 93 216 141 264 0 out
+port 2 nsew
+rlabel metal2 -79 395 -31 443 0 VDD
+port 3 nsew
+rlabel metal2 -272 64 -224 112 0 GND
+port 4 nsew
+<< end >>

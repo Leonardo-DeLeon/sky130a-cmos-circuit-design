@@ -1,0 +1,18 @@
+* NGSPICE file created from OPAMP_2STAGE.ext - technology: sky130A
+
+.subckt OPAMP_2STAGE VINP VINN VOUT VDD GND IREF
+X0 TAIL VINN NX GND sky130_fd_pr__nfet_01v8 ad=1 pd=5 as=1 ps=5 w=2 l=1
+X1 TAIL VINP N1 GND sky130_fd_pr__nfet_01v8 ad=1 pd=5 as=1 ps=5 w=2 l=1
+X2 VDD NX NX VDD sky130_fd_pr__pfet_01v8 ad=1.5 pd=7 as=1.5 ps=7 w=3 l=1
+X3 VDD NX N1 VDD sky130_fd_pr__pfet_01v8 ad=1.5 pd=7 as=1.5 ps=7 w=3 l=1
+X4 VDD NX N1 VDD sky130_fd_pr__pfet_01v8 ad=1.5 pd=7 as=1.5 ps=7 w=3 l=1
+X5 TAIL VINP N1 GND sky130_fd_pr__nfet_01v8 ad=1 pd=5 as=1 ps=5 w=2 l=1
+X6 VDD NX NX VDD sky130_fd_pr__pfet_01v8 ad=1.5 pd=7 as=1.5 ps=7 w=3 l=1
+X7 GND IREF VOUT GND sky130_fd_pr__nfet_01v8 ad=6 pd=25 as=6 ps=25 w=12 l=2
+X8 GND IREF IREF GND sky130_fd_pr__nfet_01v8 ad=1 pd=5 as=1 ps=5 w=2 l=2
+X9 VDD N1 VOUT VDD sky130_fd_pr__pfet_01v8 ad=18 pd=73 as=18 ps=73 w=36 l=1
+X10 N1 VOUT sky130_fd_pr__cap_mim_m3_1 l=22 w=22
+X11 TAIL VINN NX GND sky130_fd_pr__nfet_01v8 ad=1 pd=5 as=1 ps=5 w=2 l=1
+X12 GND IREF TAIL GND sky130_fd_pr__nfet_01v8 ad=2 pd=9 as=2 ps=9 w=4 l=2
+.ends
+

@@ -1,0 +1,104 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · CS_TRIODE_LOAD · NMOS y carga PMOS integrada
+Revisión  20261127T010238Z_principal
+Diseño  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS
+Resultados  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/20261127T010238Z_principal/CS_TRIODE_LOAD
+Esquemático Xschem  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD.sch
+Layout Magic  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/20261127T010238Z_principal/CS_TRIODE_LOAD/fisico/CS_TRIODE_LOAD.mag
+Nominal. TT, 1.8 V, 27 °C. 10 fF en las salidas medidas.
+Alcance. La carga PMOS en triodo es intencional. Se conserva además la variante con 20 kΩ externos.
+Revisión oficial. Vin = 0.7342 V, VLOAD = 0 V. NMOS en saturación y PMOS en triodo.
+
+=== 28 · Amplificador CMOS de fuente común [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Evidencias de los ocho pasos del PDF ===
+  1) Xschem
+  2) Ngspice pre-layout
+  3) Layout Magic
+  4) DRC
+  5) Extracción
+  6) Ngspice post-layout
+  7) LVS Netgen
+  8) GDSII e inspección KLayout
+  0) Volver
+Elige una opción: 
+=== 28 · Amplificador CMOS de fuente común [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

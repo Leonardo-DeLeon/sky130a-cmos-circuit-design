@@ -1,0 +1,43 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ring5 pre c_pos
+
+binary raw file "ondas.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 9  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xosc.n1                               0.831729
+xosc.n5                               0.831729
+xosc.n2                               0.831729
+xosc.n3                               0.831729
+xosc.n4                               0.831729
+out                                   0.831729
+vvdd#branch                       -5.29314e-05
+
+ Reference value :  1.01350e-09 Reference value :  2.18550e-09 Reference value :  3.04250e-09 Reference value :  3.73650e-09 Reference value :  3.73950e-09 Reference value :  3.82350e-09 Reference value :  4.60750e-09 Reference value :  5.58450e-09 Reference value :  6.64150e-09 Reference value :  7.79150e-09 Reference value :  8.87050e-09 Reference value :  9.89950e-09 Reference value :  1.08265e-08 Reference value :  1.16885e-08 Reference value :  1.25965e-08 Reference value :  1.34345e-08 Reference value :  1.44935e-08 Reference value :  1.55835e-08 Reference value :  1.64805e-08 Reference value :  1.73905e-08 Reference value :  1.84505e-08 Reference value :  1.95955e-08 Reference value :  2.05365e-08 Reference value :  2.14595e-08 Reference value :  2.24405e-08 Reference value :  2.33825e-08 Reference value :  2.42745e-08 Reference value :  2.51395e-08 Reference value :  2.60535e-08 Reference value :  2.71025e-08 Reference value :  2.82305e-08 Reference value :  2.92735e-08 Reference value :  3.01465e-08 Reference value :  3.12635e-08 Reference value :  3.24275e-08 Reference value :  3.35555e-08 Reference value :  3.47575e-08 Reference value :  3.57935e-08 Reference value :  3.69075e-08 Reference value :  3.80175e-08 Reference value :  3.90855e-08 Reference value :  4.01835e-08 Reference value :  4.13915e-08 Reference value :  4.25015e-08 Reference value :  4.37205e-08 Reference value :  4.49915e-08 Reference value :  4.62435e-08 Reference value :  4.74725e-08 Reference value :  4.87445e-08 Reference value :  5.00275e-08 Reference value :  5.11445e-08 Reference value :  5.22635e-08 Reference value :  5.34705e-08 Reference value :  5.46425e-08
+No. of Data Rows : 55020
+
+Total analysis time (seconds) = 1.80083
+
+Total elapsed time (seconds) = 11.324 
+
+Total DRAM available = 15851.121 MB.
+DRAM currently available = 14014.363 MB.
+Maximum ngspice program size =  417.766 MB.
+Current ngspice program size =  347.707 MB.
+
+Shared ngspice pages =   10.719 MB.
+Text (code) pages =    5.855 MB.
+Stack = 0 bytes.
+Library pages =  393.109 MB.
+

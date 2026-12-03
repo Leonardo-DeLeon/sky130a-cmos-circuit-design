@@ -1,0 +1,15 @@
+{
+  "revision_oficial": "NMOS 1:1, snapshot histórico Work 2026-11-23",
+  "zip_exterior": "@DOCUMENTACION_HISTORICA@/auditorias_work/Auditoria_SKY130A_20261123.zip",
+  "sha256_zip_exterior": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "miembro_zip": "Espejo_Corriente_NMOS.zip",
+  "sha256_zip_interno": "ec764aa75cb2e37949aae43bd6505a399b3a8eaf3b987aee9c4f3ecfe1852db9",
+  "sha256_manifiesto": "948b6956e42cc5bdcf328d2260776cbf7b512bfb87d36b7c9b63635652becc99",
+  "sha256_gds": "4095dcf4a08fa651b7f363f95b814c202b9b4bb83615bf34ef2e48727c191721",
+  "copia_activa": "@WINDOWS_HISTORICO@/Espejo_Corriente_NMOS",
+  "revisiones_didacticas": [
+    "1:2 W=8 µm",
+    "1:2 por dedos"
+  ],
+  "extraido": "C concentrada"
+}

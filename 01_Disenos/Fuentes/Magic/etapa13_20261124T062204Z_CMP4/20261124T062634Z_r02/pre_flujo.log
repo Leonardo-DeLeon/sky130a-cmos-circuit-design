@@ -1,0 +1,174 @@
++ date -u +%FT%TZ
+2026-11-24T06:26:34Z
++ env -u DISPLAY /usr/local/bin/xschem -x -v
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
++ /usr/local/bin/ngspice -v
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
++ for cell in CMP4 TB_CMP4
++ subckt=0
++ [[ CMP4 == CMP4 ]]
++ subckt=1
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/diseno/xschemrc --tcl 'set top_is_subckt 1' -o @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/20261124T062634Z_r02 @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/diseno/CMP4.sch
++ printf 'Xschem %s exit=%s\n' CMP4 0
++ test 0 -eq 0
++ test -s CMP4.spice
++ for cell in CMP4 TB_CMP4
++ subckt=0
++ [[ TB_CMP4 == CMP4 ]]
++ rc=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/diseno/xschemrc --tcl 'set top_is_subckt 0' -o @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/20261124T062634Z_r02 @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/diseno/TB_CMP4.sch
++ printf 'Xschem %s exit=%s\n' TB_CMP4 0
++ test 0 -eq 0
++ test -s TB_CMP4.spice
++ python3 -B @MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/banco.py pre CMP4.spice
++ benches=(CMP4_pre_dc CMP4_pre_tran_{00,01,02,03,04,05,06,07} TB_CMP4)
++ pids=()
++ failed=0
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_pre_dc
++ run_bench CMP4_pre_tran_00
++ local bench=CMP4_pre_dc code=0 log=CMP4_pre_dc_ngspice.log wave=CMP4_pre_dc
++ local bench=CMP4_pre_tran_00 code=0 log=CMP4_pre_tran_00_ngspice.log wave=CMP4_pre_tran_00
++ /usr/local/bin/ngspice -n -b CMP4_pre_dc.spice
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_00.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_pre_tran_01
++ run_bench CMP4_pre_tran_02
++ run_bench CMP4_pre_tran_03
++ pids+=("$!")
++ local bench=CMP4_pre_tran_02 code=0 log=CMP4_pre_tran_02_ngspice.log wave=CMP4_pre_tran_02
++ for bench in "${benches[@]}"
++ local bench=CMP4_pre_tran_01 code=0 log=CMP4_pre_tran_01_ngspice.log wave=CMP4_pre_tran_01
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_02.spice
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_01.spice
++ local bench=CMP4_pre_tran_03 code=0 log=CMP4_pre_tran_03_ngspice.log wave=CMP4_pre_tran_03
++ run_bench CMP4_pre_tran_04
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_03.spice
++ local bench=CMP4_pre_tran_04 code=0 log=CMP4_pre_tran_04_ngspice.log wave=CMP4_pre_tran_04
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_04.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_pre_tran_05
++ local bench=CMP4_pre_tran_05 code=0 log=CMP4_pre_tran_05_ngspice.log wave=CMP4_pre_tran_05
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_05.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ run_bench CMP4_pre_tran_06
++ local bench=CMP4_pre_tran_06 code=0 log=CMP4_pre_tran_06_ngspice.log wave=CMP4_pre_tran_06
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_06.spice
++ pids+=("$!")
++ for bench in "${benches[@]}"
++ pids+=("$!")
++ for i in "${!pids[@]}"
++ wait 33
++ run_bench TB_CMP4
++ run_bench CMP4_pre_tran_07
++ local bench=CMP4_pre_tran_07 code=0 log=CMP4_pre_tran_07_ngspice.log wave=CMP4_pre_tran_07
++ local bench=TB_CMP4 code=0 log=TB_CMP4_ngspice.log wave=TB_CMP4
++ /usr/local/bin/ngspice -n -b CMP4_pre_tran_07.spice
++ /usr/local/bin/ngspice -n -b TB_CMP4.spice
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_dc 0
++ test 0 -eq 0
++ [[ CMP4_pre_dc == TB_CMP4 ]]
++ test -s CMP4_pre_dc.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_dc_ngspice.log
++ cat CMP4_pre_dc.codigo.txt
++ for i in "${!pids[@]}"
++ wait 34
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_01 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_01 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_01.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_01_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_04 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_04 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_04.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_04_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_05 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_05 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_05.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_05_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_00 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_00 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_00.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_00_ngspice.log
++ cat CMP4_pre_tran_00.codigo.txt
++ for i in "${!pids[@]}"
++ wait 35
++ cat CMP4_pre_tran_01.codigo.txt
++ for i in "${!pids[@]}"
++ wait 37
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_02 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_02 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_02.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_02_ngspice.log
++ cat CMP4_pre_tran_02.codigo.txt
++ for i in "${!pids[@]}"
++ wait 39
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_07 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_07 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_07.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_07_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_06 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_06 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_06.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_06_ngspice.log
++ printf 'Ngspice %s exit=%s\n' CMP4_pre_tran_03 0
++ test 0 -eq 0
++ [[ CMP4_pre_tran_03 == TB_CMP4 ]]
++ test -s CMP4_pre_tran_03.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' CMP4_pre_tran_03_ngspice.log
++ cat CMP4_pre_tran_03.codigo.txt
++ for i in "${!pids[@]}"
++ wait 40
++ cat CMP4_pre_tran_04.codigo.txt
++ for i in "${!pids[@]}"
++ wait 42
++ cat CMP4_pre_tran_05.codigo.txt
++ for i in "${!pids[@]}"
++ wait 46
++ cat CMP4_pre_tran_06.codigo.txt
++ for i in "${!pids[@]}"
++ wait 48
++ cat CMP4_pre_tran_07.codigo.txt
++ for i in "${!pids[@]}"
++ wait 50
++ printf 'Ngspice %s exit=%s\n' TB_CMP4 0
++ test 0 -eq 0
++ [[ TB_CMP4 == TB_CMP4 ]]
++ wave=TB_CMP4_tran
++ test -s TB_CMP4_tran.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' TB_CMP4_ngspice.log
++ cat TB_CMP4.codigo.txt
++ test 0 -eq 0
++ date -u +%FT%TZ
+2026-11-24T06:28:33Z

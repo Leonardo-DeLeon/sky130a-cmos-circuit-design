@@ -1,0 +1,9 @@
+# Plan de publicación en GitHub
+
+1. Con una conexión estable, confirmar propietario, visibilidad y cuenta autorizada del repositorio `sky130a-cmos-circuit-design`. Verificar identificación con `gh auth status --hostname github.com` si GitHub CLI está disponible. Consultar los límites vigentes de archivo, tamaño de push y assets. [Límites de archivos](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) · [Límites de repositorios](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) · [Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+2. Decidir la identidad del commit y la licencia del trabajo original. Revisar el README, las fichas, las advertencias técnicas y los avisos redistribuidos con la copia navegable.
+3. Tras la aprobación explícita de la publicación, crear el remoto vacío, asociarlo al repositorio local y subir `main` por Git convencional. Revisar en GitHub las 27 fichas y las figuras del README.
+4. Resolver por separado la distribución de R2. El ZIP original contiene el PDF docente y metadatos con rutas personales. Para publicar exactamente el original, obtener permiso de redistribución y aprobación del alcance de esos metadatos. Si se aprueba un paquete público con saneamiento adicional, crear un nuevo paquete con nombre y huella propios y adaptar las notas y los adjuntos. Conservar intactos ambos archivos originales.
+5. Con la aprobación explícita para la Release, preparar `v1.0.0`, adjuntar los archivos autorizados y cotejar tamaño y SHA-256 antes de publicar. Verificar la descarga en una carpeta independiente. [Borrador de notas](NOTAS_RELEASE.md)
+
+Las decisiones de esta etapa mantienen la preparación local en Git convencional y dejan GitHub Pages fuera del plan inicial.

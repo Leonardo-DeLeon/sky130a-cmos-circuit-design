@@ -1,0 +1,337 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.x1.msky130_fd_ m.xdut.x0.msky130_fd_
+      model xdut.x1:sky130_fd_pr_ xdut.x0:sky130_fd_pr_
+          l                 5e-07                 1e-06
+          w                 8e-06                 4e-06
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad                 4e-12                 2e-12
+         as                 4e-12                 2e-12
+         pd               1.7e-05                 9e-06
+         ps               1.7e-05                 9e-06
+        nrd                     0                     0
+        nrs                     0                     0
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs           5.60121e-05           3.60284e-05
+         gm           0.000328582           0.000157054
+        gds           2.34437e-06            1.4425e-06
+      vdsat             0.0967343              0.153072
+        vth              0.732748              0.594359
+         id           1.98414e-05            1.4291e-05
+        ibd          -1.81104e-12          -5.60488e-13
+        ibs          -5.66681e-13          -4.98172e-16
+        gbd                 1e-12                 1e-12
+        gbs                 1e-12           1.17351e-12
+       isub           3.72467e-11           3.41127e-20
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs             -0.555345          -0.000424116
+        vgs              0.794655              0.749575
+        vds               1.24436              0.554188
+        cgg           1.95342e-14           2.15904e-14
+        cgs          -1.77356e-14          -1.93877e-14
+        cgd           1.95943e-17          -3.98255e-17
+        cbg          -3.63915e-15          -3.75675e-15
+        cbd           6.98218e-19           -2.2987e-17
+        cbs           -1.1424e-15          -3.05124e-15
+        cdg          -6.36032e-15          -7.16197e-15
+        cdd          -7.29784e-18           4.93729e-17
+        cds           7.55318e-15           8.98859e-15
+        csg          -9.53476e-15          -1.06717e-14
+        csd          -1.29947e-17           1.34397e-17
+        css           1.13248e-14           1.34504e-14
+        cgb           -1.8182e-15          -2.16285e-15
+        cdb          -1.18556e-15          -1.87599e-15
+        csb          -1.77709e-15          -2.79213e-15
+        cbb           4.78085e-15           6.83098e-15
+      capbd           4.24477e-15           2.93031e-15
+      capbs           5.82238e-15           3.80872e-15
+         qg           1.83318e-14           1.82936e-14
+         qb          -1.43243e-14          -1.25051e-14
+         qd          -1.60349e-15          -2.32063e-15
+         qs          -2.40404e-15          -3.46791e-15
+       qinv                     0                     0
+       qdef                     0                     0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff             0.0694489              0.152298
+     vdseff             0.0958992              0.149382
+       cgso           1.97051e-15           9.85254e-16
+       cgdo           1.97051e-15           9.85254e-16
+       cgbo           4.80242e-20           9.80242e-20
+       weff           7.95628e-06           3.95628e-06
+       leff           4.76136e-07           9.76136e-07
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v              0.555041
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                  vref                 vbias                   vin
+         dc                     0                  0.75                  1.35
+      acmag                     0                     0                     1
+      pulse                     -                     -                     -
+        sin                     -                     -                  1.35
+                                                                        0.001
+                                                                        1e+06
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i           5.55041e-06                     0                     0
+          p                     0                     0                     0
+
+ Vsource: Independent voltage source
+     device                  vvdd
+         dc                   1.8
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+    portnum                     0
+         z0                     0
+        pwr                     0
+       freq                     0
+      phase                     0
+          i          -1.98414e-05
+          p          -3.57146e-05
+
+binary raw file "rl_tierra_op.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "rl_tierra.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.x1.msky130_fd_ m.xdut.x0.msky130_fd_
+      model xdut.x1:sky130_fd_pr_ xdut.x0:sky130_fd_pr_
+          l                 5e-07                 1e-06
+          w                 8e-06                 4e-06
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad                 4e-12                 2e-12
+         as                 4e-12                 2e-12
+         pd               1.7e-05                 9e-06
+         ps               1.7e-05                 9e-06
+        nrd                     0                     0
+        nrs                     0                     0
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs           4.36043e-05           3.60805e-05
+         gm           0.000256491           0.000157287
+        gds           1.82736e-06           1.40856e-06
+      vdsat             0.0865656              0.153072
+        vth              0.735686              0.594359
+         id           1.43139e-05           1.43139e-05
+        ibd          -1.81112e-12          -5.76658e-13
+        ibs          -5.82767e-13          -4.98978e-16
+        gbd                 1e-12                 1e-12
+        gbs                 1e-12           1.17351e-12
+       isub           2.46322e-11           3.55206e-20
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs             -0.571431          -0.000424802
+        vgs              0.778569              0.749575
+        vds               1.22836              0.570358
+        cgg           1.91045e-14           2.15864e-14
+        cgs          -1.72307e-14          -1.93869e-14
+        cgd           1.91383e-17           -3.5655e-17
+        cbg          -3.63177e-15          -3.75905e-15
+        cbd            7.2945e-19          -2.05798e-17
+        cbs           -1.1351e-15          -3.05055e-15
+        cdg          -6.19134e-15          -7.15704e-15
+        cdd          -7.17494e-18           4.42305e-17
+        cds           7.34827e-15           8.98738e-15
+        csg          -9.28144e-15          -1.06703e-14
+        csd          -1.26928e-17           1.20044e-17
+        css           1.10176e-14             1.345e-14
+        cgb          -1.89297e-15          -2.16387e-15
+        cdb          -1.14975e-15          -1.87457e-15
+        csb          -1.72342e-15          -2.79174e-15
+        cbb           4.76614e-15           6.83018e-15
+      capbd           4.24471e-15           2.91328e-15
+      capbs           5.78852e-15           3.80871e-15
+         qg           1.80505e-14            1.8293e-14
+         qb          -1.43426e-14          -1.25055e-14
+         qd          -1.48362e-15          -2.31986e-15
+         qs          -2.22431e-15          -3.46769e-15
+       qinv                     0                     0
+       qdef                     0                     0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff             0.0556811              0.152298
+     vdseff             0.0858145              0.149519
+       cgso           1.97051e-15           9.85254e-16
+       cgdo           1.97051e-15           9.85254e-16
+       cgbo           4.80242e-20           9.80242e-20
+       weff           7.95628e-06           3.95628e-06
+       leff           4.76136e-07           9.76136e-07
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v              0.571211
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                  vref                 vbias                   vin
+         dc              0.571211                  0.75                  1.35
+      acmag                     0                     0                     1
+      pulse                     -                     -                     -
+        sin                     -                     -                  1.35
+                                                                        0.001
+                                                                        1e+06
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i           3.55754e-20                     0                     0
+          p           2.03211e-20                     0                     0
+
+ Vsource: Independent voltage source
+     device                  vvdd
+         dc                   1.8
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+    portnum                     0
+         z0                     0
+        pwr                     0
+       freq                     0
+      phase                     0
+          i          -1.43139e-05
+          p          -2.57651e-05
+
+binary raw file "rl_compensada_op.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  2.51189e+09
+No. of Data Rows : 801
+binary raw file "rl_compensada.raw"
+ngspice-47 done

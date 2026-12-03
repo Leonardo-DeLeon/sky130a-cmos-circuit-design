@@ -1,0 +1,9 @@
+actividad,fase,ruta,filas,alertas,detalle
+17,pre,@MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/ventanas.csv,15,0,[]
+17,post,@MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/ventanas.csv,15,0,[]
+18,pre,@MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/20261124T164654Z_principal/pre/captura.csv,9,0,[]
+18,post,@MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/20261124T164654Z_principal/post/captura.csv,9,0,[]
+19,pre,@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/20261124T184815Z_principal/pre/captura.csv,17,0,[]
+19,post,@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/20261124T184815Z_principal/post/captura.csv,17,0,[]
+20,pre,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/pre/nominal/captura.csv,47,0,[]
+20,post,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/post/nominal/captura.csv,47,0,[]

@@ -1,0 +1,50 @@
+Latch SR - puntos de operacion con entradas fijas
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options reltol=1e-5 abstol=1e-13 vntol=1e-7
+VP VDD 0 1.8
+VS_off s_off 0 0
+VR_off r_off 0 0
+XD_off s_off r_off q_off qb_off VDD 0 LATCH_SR
+VS_set s_set 0 1.8
+VR_set r_set 0 0
+XD_set s_set r_set q_set qb_set VDD 0 LATCH_SR
+VS_reset s_reset 0 0
+VR_reset r_reset 0 1.8
+XD_reset s_reset r_reset q_reset qb_reset VDD 0 LATCH_SR
+VS_forbid s_forbid 0 1.8
+VR_forbid r_forbid 0 1.8
+XD_forbid s_forbid r_forbid q_forbid qb_forbid VDD 0 LATCH_SR
+.subckt LATCH_SR S R Q Qbar VDD GND
+*.ipin S
+*.ipin R
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xQ R Qbar Q VDD GND NOR2_COMPACT
+xQbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+.subckt NOR2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 Z A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 Z B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+.control
+set wr_vecnames
+set wr_singlescale
+op
+print v(q_off) v(qb_off) v(q_set) v(qb_set) v(q_reset) v(qb_reset) v(q_forbid) v(qb_forbid)
+wrdata dc.tsv v(q_off) v(qb_off) v(q_set) v(qb_set) v(q_reset) v(qb_reset) v(q_forbid) v(qb_forbid)
+.endc
+.end

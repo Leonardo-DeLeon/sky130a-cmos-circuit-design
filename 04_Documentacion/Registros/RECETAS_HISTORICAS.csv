@@ -1,0 +1,50 @@
+variante,tipo,ruta_original,estado
+INV corregido,spice,,Receta histórica archivada
+INV corregido,magic,extraccion.tcl,Receta histórica archivada
+NAND2,spice,,Receta histórica archivada
+NAND2,magic,extraccion.tcl,Receta histórica archivada
+NOR2 compacta,spice,,Receta histórica archivada
+NOR2 compacta,magic,verify.tcl,Receta histórica archivada
+NOR2 compacta,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/03_NOR2_COMPACT/reproducir.sh,Receta histórica archivada
+AND2 compacta 2026-10-19,spice,,Receta histórica archivada
+AND2 compacta 2026-10-19,magic,verify.tcl,Receta histórica archivada
+AND2 compacta 2026-10-19,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/04_AND2_COMPACT/reproducir.sh,Receta histórica archivada
+OR2,spice,,Receta histórica archivada
+OR2,magic,verificar.tcl,Receta histórica archivada
+OR2,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/05_OR2/reproducir.sh,Receta histórica archivada
+XOR2 CMOS,spice,,Receta histórica archivada
+XOR2 CMOS,magic,XOR2_CMOS_verify.tcl,Receta histórica archivada
+XOR2 con NAND,spice,,Receta histórica archivada
+XOR2 con NAND,magic,XOR2_NAND_verify.tcl,Receta histórica archivada
+XNOR2,spice,,Receta histórica archivada
+XNOR2,magic,verificar.tcl,Receta histórica archivada
+XNOR2,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/07_XNOR2/reproducir.sh,Receta histórica archivada
+NAND4,spice,,Receta histórica archivada
+NAND4,magic,verificar.tcl,Receta histórica archivada
+NAND4,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/08_NAND4/reproducir.sh,Receta histórica archivada
+NOR4,spice,,Receta histórica archivada
+NOR4,magic,verificar.tcl,Receta histórica archivada
+NOR4,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/09_NOR4/reproducir.sh,Receta histórica archivada
+MUX4:1 jerárquico,script,@MAGIC_HISTORICO@/etapa7_20261124T032409Z_MUX/scripts/reproducir.sh,Receta histórica archivada
+MUX4:1 jerárquico,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/10_MUX4/reproducir.sh,Receta histórica archivada
+Decodificador 3 a 8,script,@MAGIC_HISTORICO@/etapa8_20261124T035624Z_DEC38/scripts/reproducir.sh,Receta histórica archivada
+Decodificador 3 a 8,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/11_DEC38/reproducir.sh,Receta histórica archivada
+Medio sumador,script,@MAGIC_HISTORICO@/etapa9_20261124T041950Z_HALF_ADDER/scripts/reproducir.sh,Receta histórica archivada
+Sumador completo,script,@MAGIC_HISTORICO@/etapa10_20261124T043549Z_FULL_ADDER/scripts/reproducir.sh,Receta histórica archivada
+RCA4,script,@MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/scripts/reproducir.sh,Receta histórica archivada
+CMP2,script,@MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/scripts/reproducir.sh,Receta histórica archivada
+CMP4,script,@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/reproducir.sh,Receta histórica archivada
+Latch SR CMOS,script,@MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/scripts/reproducir.sh,Receta histórica archivada
+Flip-Flop D maestro-esclavo,script,@MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/scripts/reproduce.sh,Receta histórica archivada
+Flip-Flop JK,script,@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/scripts/reproduce.sh,Receta histórica archivada
+CONTADOR4,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/scripts/reproduce.sh,Receta histórica archivada
+INV como amplificador,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/scripts/reproducir.sh,Receta histórica archivada
+CS_AMP · Núcleo NMOS con 20 kΩ externos,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/scripts/reproducir.sh,Receta histórica archivada
+CS_TRIODE_LOAD · NMOS y carga PMOS integrada,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/scripts/reproducir.sh,Receta histórica archivada
+Seguidor NMOS con sumidero NMOS,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/scripts/reproducir.sh,Receta histórica archivada
+Espejo NMOS 1:1,copia,simular.sh,Receta histórica archivada
+Espejo NMOS 1:1,copia,verificar.sh,Receta histórica archivada
+Fuente PMOS programada por VBIAS,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/scripts/reproducir.sh,Receta histórica archivada
+Operacional de una etapa · antecedente didáctico,analogico,run.sh,Receta histórica archivada
+Operacional CMOS de dos etapas · revisión definitiva,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/scripts/reproducir.sh,Receta histórica archivada
+RING5 · cinco etapas y buffer integrado,script,@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/scripts/reproducir.sh,Receta histórica archivada

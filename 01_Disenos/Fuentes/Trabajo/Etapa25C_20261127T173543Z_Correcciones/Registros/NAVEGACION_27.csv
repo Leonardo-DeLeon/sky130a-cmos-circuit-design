@@ -1,0 +1,28 @@
+categoria,actividad,nombre,revision,pasos_con_archivos,resultado
+1,1,Inversor CMOS (NOT),etapa2_20261123T222746Z_INV,8/8,PASS
+1,2,NAND de dos entradas,etapa2_20261123T222746Z_NAND2,8/8,PASS
+1,3,NOR de dos entradas,etapa1_20261123T221824Z,8/8,PASS
+1,4,AND de dos entradas,etapa1_20261123T221824Z,8/8,PASS
+1,5,OR de dos entradas,etapa3_OR2_20261123T223246Z,8/8,PASS
+1,6,XOR de dos entradas,etapa1_20261123T221824Z_XOR2_CMOS,8/8,PASS
+1,7,XNOR de dos entradas,etapa4B_XNOR2_20261124T015229Z,8/8,PASS
+2,8,NAND de cuatro entradas,etapa5_NAND4_20261124T021845Z,8/8,PASS
+2,9,NOR de cuatro entradas,etapa6_NOR4_20261124T024313Z,8/8,PASS
+2,10,Multiplexor 4:1,20261124T032409Z_r01,8/8,PASS
+2,11,Decodificador 3 a 8,20261124T035624Z_r03,8/8,PASS
+2,12,Medio sumador,20261124T041950Z_r01,8/8,PASS
+2,13,Sumador completo,20261124T043549Z_r01,8/8,PASS
+2,14,Sumador de 4 bits,20261124T054525Z_r03,8/8,PASS
+2,15,Comparador de 2 bits,20261124T061021Z_r02,8/8,PASS
+2,16,Comparador de 4 bits,20261124T062634Z_r02,8/8,PASS
+3,17,Latch SR CMOS,20261124T065918Z_principal,8/8,PASS
+3,18,Flip-Flop tipo D,20261124T164654Z_principal,8/8,PASS
+3,19,Flip-Flop JK,20261124T184815Z_principal,8/8,PASS
+3,20,Contador binario de 4 bits,20261126T212356Z_principal,8/8,PASS
+4,27,Inversor como amplificador,20261126T221216Z_principal,8/8,PASS
+4,28,Amplificador CMOS de fuente común,20261127T010238Z_principal,8/8,PASS
+4,29,Seguidor de fuente,20261127T015532237141882Z_principal,8/8,PASS
+4,30,Espejo de corriente,Espejo NMOS 1:1 · Work 2026-11-23 recuperado,8/8,PASS
+4,31,Fuente de corriente CMOS,20261127T025526509781999Z_principal,8/8,PASS
+4,32,Amplificador operacional CMOS,20261127T032118198076986Z_principal,8/8,PASS
+4,33,Oscilador en anillo,20261127T035756447924365Z_principal,8/8,PASS

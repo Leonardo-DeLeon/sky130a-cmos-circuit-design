@@ -1,0 +1,42 @@
+{
+  "requisitos_pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "sha256_pdf": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa2_20261123T222746Z/MANIFIESTO_SHA256.json",
+  "layout_local": "@MAGIC_HISTORICO@/INV.mag",
+  "layout_sha256": "c8c4ba80e1d32f941a559de8826c6d80051d5a6100824fc4f9252abfb4ec486d",
+  "esquema_local": "@XSCHEM_HISTORICO@/inver.sch",
+  "esquema_sha256": "a5f275d8771c952e1046bf587f5681201640550cd4b7db63b032711f86bba254",
+  "referencia_zip": "correccion_cmos_etapas_0_1_2026-11-09/NOT/inver.spice",
+  "layout_zip": "correccion_cmos_etapas_0_1_2026-11-09/layouts/INV/INV.mag",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "drc_historico": 0,
+  "lvs_extraccion_equivalente": true,
+  "gds_sha256": "ac26104add3b0a70f3173914a02dd7b4cbf833caddad868669c9c75850928196",
+  "capacitores": [
+    [
+      "input",
+      "VDD",
+      "0.03575f"
+    ],
+    [
+      "VDD",
+      "out",
+      "0.02072f"
+    ],
+    [
+      "input",
+      "out",
+      "0.01428f"
+    ],
+    [
+      "out",
+      "GND",
+      "0.22709f"
+    ],
+    [
+      "VDD",
+      "GND",
+      "0.39553f"
+    ]
+  ]
+}

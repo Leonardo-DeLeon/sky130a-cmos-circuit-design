@@ -1,0 +1,13 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa18_20261126t220725z_act27_inv_amp/diseno/tb_inv_amp.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00 Reference value :  2.70900e-01 Reference value :  5.98100e-01 Reference value :  8.95900e-01 Reference value :  1.24280e+00 Reference value :  1.56350e+00
+No. of Data Rows : 18001
+binary raw file "dc.raw"
+ngspice-47 done

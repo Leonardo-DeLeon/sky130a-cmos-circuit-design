@@ -1,0 +1,74 @@
+* NGSPICE file created from CMP4.ext - technology: sky130A
+
+.subckt AND2_COMPACT A B Z VDD GND
+X0 VDD B a_0_0# VDD sky130_fd_pr__pfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+X1 Z a_0_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X2 a_0_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 Z a_0_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X4 a_88_0# A a_0_0# GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt OR2 A B Y VDD GND
+X0 Y a_88_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 a_88_188# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X2 Y a_88_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 a_88_0# B a_88_188# VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X4 a_88_0# A GND GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt XNOR2 A B VDD GND Y
+X0 a_6660_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X1 a_13060_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X2 a_22400_0# a_13060_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X3 Y xor_ab GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X4 a_260_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X5 xor_ab a_6660_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X6 xor_ab a_13060_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X7 xor_ab a_6660_0# a_22400_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X8 a_3200_0# B GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X9 a_9600_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X10 a_260_0# A a_3200_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X11 a_260_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X12 a_16000_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X13 a_6660_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X14 a_6660_0# A a_9600_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X15 a_13060_0# B a_16000_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X16 a_13060_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X17 Y xor_ab VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt INV input out VDD GND
+X0 out input VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out input GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt CMP1 A B GT EQ LT VDD GND
+XxGT A xGT/B GT VDD GND AND2_COMPACT
+XxEQ A B VDD GND EQ XNOR2
+XxIA A xLT/A VDD GND INV
+XxIB B xGT/B VDD GND INV
+XxLT xLT/A B LT VDD GND AND2_COMPACT
+.ends
+
+.subckt CMP2 A1 A0 B1 B0 GT EQ LT VDD GND
+XxEQ E1 E0 EQ VDD GND AND2_COMPACT
+XxGT xGT/A xPG/Z GT VDD GND OR2
+XxMSB A1 B1 xGT/A E1 xLT/A VDD GND CMP1
+XxPG E1 xPG/B xPG/Z VDD GND AND2_COMPACT
+XxPL E1 xPL/B xPL/Z VDD GND AND2_COMPACT
+XxLSB A0 B0 xPG/B E0 xPL/B VDD GND CMP1
+XxLT xLT/A xPL/Z LT VDD GND OR2
+.ends
+
+.subckt CMP4 A3 A2 A1 A0 B3 B2 B1 B0 GT EQ LT VDD GND
+XxEQ EQ_H EQ_L EQ VDD GND AND2_COMPACT
+XxGT GT_H PG GT VDD GND OR2
+XxPG EQ_H GT_L PG VDD GND AND2_COMPACT
+XxPL EQ_H LT_L PL VDD GND AND2_COMPACT
+XxCMP2_H A3 A2 B3 B2 GT_H EQ_H LT_H VDD GND CMP2
+XxCMP2_L A1 A0 B1 B0 GT_L EQ_L LT_L VDD GND CMP2
+XxLT LT_H PL LT VDD GND OR2
+.ends
+

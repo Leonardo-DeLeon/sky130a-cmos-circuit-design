@@ -1,0 +1,143 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/diseno/SOURCE_FOLLOWER_TEST.sch
+**.subckt SOURCE_FOLLOWER_TEST
+xDUT VIN VOUT 0 VDD VBIAS SOURCE_FOLLOWER
+VVDD VDD 0 1.8
+VIN VIN 0 DC 'VB' AC 'VAC' SIN('VB' 'VA' 'FTR')
+CLOAD VOUT 0 'CL'
+VBIAS VBIAS 0 'VP'
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options klu itl1=1000 itl2=1000 reltol=1e-7 abstol=1e-15 vntol=1e-9
+.param VB=1.35 VP=0.75 VAC=1 VA=0.001 FTR=1e6 CL=10f
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  SOURCE_FOLLOWER.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/diseno/SOURCE_FOLLOWER.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/diseno/SOURCE_FOLLOWER.sch
+.subckt SOURCE_FOLLOWER VIN VOUT GND VDD VBIAS
+*.ipin VIN
+*.opin VOUT
+*.iopin GND
+*.iopin VDD
+*.ipin VBIAS
+XM1 VDD VIN VOUT GND sky130_fd_pr__nfet_01v8 L=0.5 W=8 nf=1 ad=2.32 as=2.32 pd=16.58 ps=16.58 nrd=0.03625 nrs=0.03625 sa=0 sb=0
++ sd=0 mult=1
+XM2 VOUT VBIAS GND GND sky130_fd_pr__nfet_01v8 L=1 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
+
+.param IAC=0
+IINJECT 0 VOUT DC 0 AC 'IAC'
+
+.save v(vin) v(vout) v(vbias) i(vvdd) i(vin) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gm] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gmbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[gds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vbs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[id] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[gm] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[gmbs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[gds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vbs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[id]
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+alterparam VB=1.35
+alterparam VA=0.001
+reset
+tran 1n 8u 0 1n
+write tran_1mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_1mV.tsv v(vin) v(vout)
+wrdata tran_1mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.01
+reset
+tran 1n 8u 0 1n
+write tran_10mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_10mV.tsv v(vin) v(vout)
+wrdata tran_10mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.05
+reset
+tran 1n 8u 0 1n
+write tran_50mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_50mV.tsv v(vin) v(vout)
+wrdata tran_50mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.1
+reset
+tran 1n 8u 0 1n
+write tran_100mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_100mV.tsv v(vin) v(vout)
+wrdata tran_100mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.2
+reset
+tran 1n 8u 0 1n
+write tran_200mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_200mV.tsv v(vin) v(vout)
+wrdata tran_200mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.28
+reset
+tran 1n 8u 0 1n
+write tran_280mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_280mV.tsv v(vin) v(vout)
+wrdata tran_280mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.32
+reset
+tran 1n 8u 0 1n
+write tran_320mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_320mV.tsv v(vin) v(vout)
+wrdata tran_320mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.36
+reset
+tran 1n 8u 0 1n
+write tran_360mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_360mV.tsv v(vin) v(vout)
+wrdata tran_360mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.4
+reset
+tran 1n 8u 0 1n
+write tran_400mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_400mV.tsv v(vin) v(vout)
+wrdata tran_400mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.35
+alterparam VA=0.45
+reset
+tran 1n 8u 0 1n
+write tran_450mV.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_450mV.tsv v(vin) v(vout)
+wrdata tran_450mV_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+alterparam VB=1.2
+alterparam VA=0.55
+reset
+tran 1n 8u 0 1n
+write tran_sobrecarga.raw v(vin) v(vout) i(vvdd) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+linearize v(vin) v(vout) @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+wrdata tran_sobrecarga.tsv v(vin) v(vout)
+wrdata tran_sobrecarga_bsim.tsv @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds] @m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+destroy all
+quit
+.endc
+.end

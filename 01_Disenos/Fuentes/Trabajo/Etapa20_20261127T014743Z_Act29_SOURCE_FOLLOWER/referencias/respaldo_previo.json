@@ -1,0 +1,190 @@
+{
+  "@PERFIL_HISTORICO@/.local/bin/compuertas": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PERFIL_HISTORICO@/.local/bin/compuertas",
+    "sha256": "0b0e56942148b252b3dca0e55f63e39fca03e067c6a0cc116692214b389f7962"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/27/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/27/README.md",
+    "sha256": "afe0c0677062b6dbe2b26fefeeec7f51f528f11655fae4200119c3fda704c464"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/28/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/28/README.md",
+    "sha256": "4c22253c52d14d68d1e7b54a9732484fa416913164c2d4be0cebf8a67ac5a3de"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/29/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/29/README.md",
+    "sha256": "93ce88547578140fe271a9e42540dad5194445ba74daf08fd1d7602164431e7f"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/30/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/30/README.md",
+    "sha256": "37c8627fac87b5b808f5fdef2d7571c4e8a5a39aa254d542b39e3eef8ad57fbf"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/31/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/31/README.md",
+    "sha256": "52f457b538aee7f153d7d0a5f89ffa3cd9e69bf396c123e08118861be701ecb4"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/32/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/32/README.md",
+    "sha256": "6092a94afe7e8453738690b5a965dd36cec6c6b39b54843ce535d74803a684ae"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/33/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/33/README.md",
+    "sha256": "423206bac4a8165243829e1d0fa151e567d14d6158716e59ae4898884665a184"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_analogicos_CMOS/README.md",
+    "sha256": "9becedbcf2f11084017f19bdf0d225064efd9cedecb48e1ef23e7e3802c7e5ac"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/08/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/08/README.md",
+    "sha256": "3fb4aab167d3b6b30abaaccddc6fcdac814e30985ed1b19476b6d46112cd5386"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/09/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/09/README.md",
+    "sha256": "51d5fcf8f4ec6bbc36185534f40aca6d87076b74c0e13348b0148992c204af1d"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/10/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/10/README.md",
+    "sha256": "ea88e4f4db7bf27e870921fcfb1f6c29e15f747aaec078c8b4a5f76b0ae385fc"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/11/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/11/README.md",
+    "sha256": "ae32b15f3cb26a513d7ffe4ead992f04664fc5a867d657d84de3d7e7b308240c"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/12/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/12/README.md",
+    "sha256": "8183219ba1aab2aedb2560abc156f3252898ac303d46fb06232f5b5fb8d4ebe5"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/13/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/13/README.md",
+    "sha256": "4ab0cc3e0cb681eeed856533596ef9f945350997e65319f5d51ad8b7052f300d"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/14/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/14/README.md",
+    "sha256": "b4b812b4e4442fa8d79a1e6e3ca9e7f14c6f3913ab08b1717cc859064a981c29"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/15/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/15/README.md",
+    "sha256": "c4a717c9c6647870fd4f22504b6d5d5a35c1a75ce426234d90af14ea0e10197f"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/16/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/16/README.md",
+    "sha256": "6a8a96fdc4d96320ff840c89400e0bebd6cbd8040565596c2b7bf27ebbb94732"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_combinacionales/README.md",
+    "sha256": "30eacafa3290e55f464fce93a0eb75f61a23644545f580feaf1c9e21d75c73d4"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/17/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/17/README.md",
+    "sha256": "3836c0a47240a1afe084ebcdfb0b42d4d8afee1035e06fcc15e21890d0bcf69a"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/18/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/18/README.md",
+    "sha256": "426e93940470e9998e35b6ec1ed0c5aa3ff5e28803571b07f55cec5bb4074925"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/19/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/19/README.md",
+    "sha256": "b10a3cad39f09d80a3f4a0f5644fe6990499c3256dad1e7cd0db060830b3471a"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/20/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/20/README.md",
+    "sha256": "6fde2856c0c4d7bb4a0628c8ee74d002c4bcb0be6315f3197899a695dfced842"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Circuitos_secuenciales/README.md",
+    "sha256": "5a93303709c21cca1eb753b912ebb896536d7aa1cbff220f12673c681bc42f92"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/01/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/01/README.md",
+    "sha256": "586de4d35c12635ec530ccb1020a4eb8f7133c4bfd15b0a4260923d9595aecff"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/02/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/02/README.md",
+    "sha256": "56317579ccd509f5a50c34b1f4afa2760ea65dbfbeb7ea9bcdb0d3e44bb0701c"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/03/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/03/README.md",
+    "sha256": "b4ce24cac753d652c67f777a57478532799765734d8c9b2e61d21f74e5c22859"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/04/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/04/README.md",
+    "sha256": "519cbc739fcaca29df5b59a4363344c235bb332ae87e44139047f2e6fe65c5c2"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/05/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/05/README.md",
+    "sha256": "885e124792ed7e9a49343c2410f771609345276ce3d51e37ac0156f4802b9bb4"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/06/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/06/README.md",
+    "sha256": "43b3cc4b20facc32b71d40637ea4d44bf32bdb70cfbea2f761a5958abed395a3"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/07/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/07/README.md",
+    "sha256": "21f2add823c79eaf14c45f825007f5e01359df0cd33ac314543a8327598b0cba"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Compuertas_logicas_CMOS/README.md",
+    "sha256": "19ce93d5b2c7ce32e014d0a18be75832c78414e41076b72464e8fe3417f6754e"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/README.md",
+    "sha256": "d10d80f810e57c3f091a7da8c71ed2604772a155b5221ee48f7962ff9c50ba24"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/integracion/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/integracion/README.md",
+    "sha256": "10719cd3f88ebd2934f4ad0bcfdc887a894a853c315504a59f5bcb4af792ddf5"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/integracion/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/integracion/README.md",
+    "sha256": "ebc89f4649a6a16e464c45e962c125b81b45a040a5199a3141b4181ed59fa4d8"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/integracion/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/integracion/README.md",
+    "sha256": "5fe95f496fad03380f045d22ee0bed3717aa909b4b85b30d07196fad0373f26d"
+  },
+  "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/01_Disenos/Trabajo/README.md",
+    "sha256": "a43dbaaf0be7e47586b9122096651c7fd46a37d44a70d1993f69b9d4e7fe1d23"
+  },
+  "@PROYECTO_HISTORICO@/02_Simulaciones/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/02_Simulaciones/README.md",
+    "sha256": "31e569f7280a23932c060f469df922e24a3b05370a0a2749317bfba0950c53c2"
+  },
+  "@PROYECTO_HISTORICO@/03_Verificaciones/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/03_Verificaciones/README.md",
+    "sha256": "5fabf93faad309cc43db526ae027f2aa3d50f3e34248092ccca1c6501ac902fd"
+  },
+  "@DOCUMENTACION_HISTORICA@/ESTADO_PROYECTO.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@DOCUMENTACION_HISTORICA@/ESTADO_PROYECTO.md",
+    "sha256": "35c06030604a01867f9922921ce5d3c8ed460d7ba6f26679900d8a5449b68022"
+  },
+  "@PROYECTO_HISTORICO@/04_Documentacion/FALTANTES.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/04_Documentacion/FALTANTES.md",
+    "sha256": "9c102ab70b9ff33d038062cf95edbba4b29ebced5cc30c2991e0627bbf949b4b"
+  },
+  "@PROYECTO_HISTORICO@/04_Documentacion/INFORMES_Y_MATRICES.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/04_Documentacion/INFORMES_Y_MATRICES.md",
+    "sha256": "43a0c9cdce42c2957dc390f2e29845312089a5e47315cb9360ba96b2d2fa08bd"
+  },
+  "@PROYECTO_HISTORICO@/04_Documentacion/INFORME_ORGANIZACION.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/04_Documentacion/INFORME_ORGANIZACION.md",
+    "sha256": "c80e663185a84427e040364fa18e02e04359aec7f7fd6a09c380a00c292c7508"
+  },
+  "@PROYECTO_HISTORICO@/04_Documentacion/INVENTARIO.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/04_Documentacion/INVENTARIO.md",
+    "sha256": "a2187eadab417bc1dd76f76fd37aa33c50f121939ef1acfd771b897e6d72a441"
+  },
+  "@PROYECTO_HISTORICO@/04_Documentacion/REQUISITOS_PDF.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/04_Documentacion/REQUISITOS_PDF.md",
+    "sha256": "57af8cf7a5c66933823fdfdaed870a6c03e0387536e6f70540b0150b0ee1c6b8"
+  },
+  "@PROYECTO_HISTORICO@/06_Visor_Circuitos/catalogo.json": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/06_Visor_Circuitos/catalogo.json",
+    "sha256": "68886cd45807b9f9ea69c45fe8ab5dd778076ddd845b837e15aa51772874c728"
+  },
+  "@PROYECTO_HISTORICO@/README.md": {
+    "copia": "@RESPALDO_HISTORICO@/Etapa20_20261127T014710Z_Act29@PROYECTO_HISTORICO@/README.md",
+    "sha256": "3a9d15573946d7d052796a388bcf75592b2d1db9301416233245ddcad31782be"
+  }
+}

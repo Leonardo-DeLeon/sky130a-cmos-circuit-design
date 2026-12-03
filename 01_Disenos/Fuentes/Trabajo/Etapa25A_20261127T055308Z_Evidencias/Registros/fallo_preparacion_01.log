@@ -1,0 +1,3 @@
+Etapa de preparación, antes de copia o simulación. Comando: python3 -B scripts/adquirir.py desde la raíz, con la ruta del script relativa a la raíz.
+Python del sistema carece de hashlib.file_digest. La enumeración del primer banco abortó con AttributeError en sha().
+Se sustituyó por hashlib.sha256 con lectura por bloques.

@@ -1,0 +1,17 @@
+mos_esquematico,mos_rc,modelo,x_ext,orientacion_rc,pre_D,pre_G,pre_S,pre_B,post_D,post_G,post_S,post_B,rc_D_contraido,rc_G_contraido,rc_S_contraido,rc_B_contraido
+x1.xm1,x13,sky130_fd_pr__nfet_01v8,58,directa,xosc.n1,xosc.n5,0,0,xosc.n1.t1,xosc.n5.t5,xosc.gnd.t15,xosc.gnd.t14,n1,n5,gnd,gnd
+x1.xm2,x1,sky130_fd_pr__pfet_01v8,58,directa,xosc.n1,xosc.n5,vdd,vdd,xosc.n1.t0,xosc.n5.t9,xosc.vdd.t9,xosc.vdd.t8,n1,n5,vdd,vdd
+x2.xm1,x10,sky130_fd_pr__nfet_01v8,398,directa,xosc.n2,xosc.n1,0,0,xosc.n2.t1,xosc.n1.t2,xosc.gnd.t13,xosc.gnd.t12,n2,n1,gnd,gnd
+x2.xm2,x14,sky130_fd_pr__pfet_01v8,398,directa,xosc.n2,xosc.n1,vdd,vdd,xosc.n2.t0,xosc.n1.t3,xosc.vdd.t15,xosc.vdd.t14,n2,n1,vdd,vdd
+x3.xm1,x7,sky130_fd_pr__nfet_01v8,738,directa,xosc.n3,xosc.n2,0,0,xosc.n3.t0,xosc.n2.t2,xosc.gnd.t1,xosc.gnd.t0,n3,n2,gnd,gnd
+x3.xm2,x2,sky130_fd_pr__pfet_01v8,738,directa,xosc.n3,xosc.n2,vdd,vdd,xosc.n3.t1,xosc.n2.t3,xosc.vdd.t3,xosc.vdd.t2,n3,n2,vdd,vdd
+x4.xm1,x11,sky130_fd_pr__nfet_01v8,1078,directa,xosc.n4,xosc.n3,0,0,xosc.n4.t0,xosc.n3.t2,xosc.gnd.t5,xosc.gnd.t4,n4,n3,gnd,gnd
+x4.xm2,x4,sky130_fd_pr__pfet_01v8,1078,directa,xosc.n4,xosc.n3,vdd,vdd,xosc.n4.t1,xosc.n3.t3,xosc.vdd.t5,xosc.vdd.t4,n4,n3,vdd,vdd
+x5.xm1,x8,sky130_fd_pr__nfet_01v8,1418,directa,xosc.n5,xosc.n4,0,0,xosc.n5.t0,xosc.n4.t2,xosc.gnd.t11,xosc.gnd.t10,n5,n4,gnd,gnd
+x5.xm2,x9,sky130_fd_pr__pfet_01v8,1418,directa,xosc.n5,xosc.n4,vdd,vdd,xosc.n5.t1,xosc.n4.t3,xosc.vdd.t1,xosc.vdd.t0,n5,n4,vdd,vdd
+xbuf1.xm1,x0,sky130_fd_pr__nfet_01v8,1758,directa,out,xosc.n5,0,0,xosc.out.t2,xosc.n5.t4,xosc.gnd.t9,xosc.gnd.t8,out,n5,gnd,gnd
+xbuf1.xm2,x12,sky130_fd_pr__pfet_01v8,1758,directa,out,xosc.n5,vdd,vdd,xosc.out.t4,xosc.n5.t8,xosc.vdd.t11,xosc.vdd.t10,out,n5,vdd,vdd
+xbuf2.xm1,x5,sky130_fd_pr__nfet_01v8,2098,directa,out,xosc.n5,0,0,xosc.out.t0,xosc.n5.t3,xosc.gnd.t3,xosc.gnd.t2,out,n5,gnd,gnd
+xbuf2.xm2,x6,sky130_fd_pr__pfet_01v8,2098,directa,out,xosc.n5,vdd,vdd,xosc.out.t5,xosc.n5.t7,xosc.vdd.t13,xosc.vdd.t12,out,n5,vdd,vdd
+xbuf3.xm1,x3,sky130_fd_pr__nfet_01v8,2438,directa,out,xosc.n5,0,0,xosc.out.t1,xosc.n5.t2,xosc.gnd.t7,xosc.gnd.t6,out,n5,gnd,gnd
+xbuf3.xm2,x15,sky130_fd_pr__pfet_01v8,2438,directa,out,xosc.n5,vdd,vdd,xosc.out.t3,xosc.n5.t6,xosc.vdd.t7,xosc.vdd.t6,out,n5,vdd,vdd

@@ -1,0 +1,25 @@
+OK sha256sum --quiet -c SHA256SUMS.txt · 85 entradas · cwd @MAGIC_HISTORICO@/NOR2_COMPACT/etapa1_20261123T221824Z
+OK sha256sum --quiet -c SHA256SUMS.txt · 94 entradas · cwd @MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/etapa1_20261123T221824Z
+OK sha256sum --quiet -c SHA256SUMS.txt · 401 entradas · cwd @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal
+OK sha256sum --quiet -c SHA256SUMS.txt · 1580 entradas · cwd @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5
+OK sha256sum --quiet -c SHA256SUMS_AUDITORIA.txt · 116 entradas · cwd @PROYECTO_HISTORICO@/04_Documentacion/Auditorias/2026-11-26_ETAPA_24
+OK sha256sum --quiet -c SHA256SUMS_REVISION_CANONICA.txt · 137 entradas · cwd @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo
+OK réplica íntegra de NOR2 · @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/NOR2/historico
+OK réplica íntegra de AND2 · @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/AND2/historico
+OK datos idénticos para los 9 vectores comunes de pre/C_pos en trap 2 ps
+OK datos idénticos para los 9 vectores comunes de pre/VDD_1p85 en trap 2 ps
+OK datos idénticos para los 9 vectores comunes de post/C_pos en trap 2 ps
+OK datos idénticos para los 9 vectores comunes de post/VDD_1p85 en trap 2 ps
+OK 306 copias de fuentes originales verificadas
+OK 156 copias de respaldo verificadas antes de la integración, 142 archivos de la copia activa
+OK compuertas y huellas de las 170 dependencias TT
+Traceback (most recent call last):
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/scripts/verificar_evidencia.py", line 124, in <module>
+    check_ring_exports()
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/scripts/verificar_evidencia.py", line 113, in check_ring_exports
+    starts,ends=intervals(time,trace,float(item[limit]),above=greater)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/scripts/analizar.py", line 31, in intervals
+    edge = np.flatnonzero(mask[:-1] != mask[1:])
+                          ~~~~^^^^^
+TypeError: 'bool' object is not subscriptable

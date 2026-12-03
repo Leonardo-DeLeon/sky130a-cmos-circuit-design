@@ -1,0 +1,142 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · Fuente PMOS programada por VBIAS
+Revisión  20261127T025526509781999Z_principal
+Diseño  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE
+Resultados  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/20261127T025526509781999Z_principal
+Esquemático Xschem  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE.sch
+Layout Magic  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/20261127T025526509781999Z_principal/fisico/CURRENT_SOURCE.mag
+Nominal. TT, 1.8 V, 27 °C. VBIAS = 0.444 V, VOUT = 0.9 V y 10 fF para impedancia y transitorio.
+Alcance. VBIAS externa. El margen de saturación y la banda de ±1 % miden cosas distintas.
+PMOS de lado alto con VBIAS externa, 14.967 µA y Rout de 4.513 MΩ post-layout RC en TT.
+
+=== 31 · Fuente de corriente CMOS [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+  0) Regresar
+Elige una opción: 
+=== Consultar extracción · C, RC distribuida y dispositivos para LVS ===
+  2) Extracción distribuida RC
+  3) Configuración y cotejos de extracción
+  4) Extracción de dispositivos para LVS
+  0) Volver
+Elige una opción: 
+=== Extracción distribuida RC ===
+  1) RC original de Magic · CURRENT_SOURCE_RC.spice
+  2) RC orientado para simulación · CURRENT_SOURCE_RC_sim.spice
+  0) Volver
+Elige una opción: 
+@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/20261127T025526509781999Z_principal/fisico/CURRENT_SOURCE_RC.spice
+
+* NGSPICE file created from CURRENT_SOURCE.ext - technology: sky130A
+
+.subckt CURRENT_SOURCE VBIAS VOUT VDD GND
+X0 VDD.t1 VBIAS.t0 VOUT.t0 VDD.t0 sky130_fd_pr__pfet_01v8 ad=4 pd=17 as=4 ps=17 w=8 l=2
+R0 VOUT VOUT.t0 37.6577
+R1 VBIAS VBIAS.t0 269.173
+R2 VDD.n49 VDD.n48 223.113
+R3 VDD.n47 VDD.t0 212.843
+R4 VDD.n46 VDD.n45 189.347
+R5 VDD.n50 VDD.n13 185
+R6 VDD.n16 VDD.n11 185
+R7 VDD.n54 VDD.n10 185
+R8 VDD.n55 VDD.n9 185
+R9 VDD.n56 VDD.n8 185
+R10 VDD.n19 VDD.n6 185
+R11 VDD.n60 VDD.n5 185
+R12 VDD.n61 VDD.n4 185
+R13 VDD.n62 VDD.n3 185
+R14 VDD.n14 VDD.n2 185
+R15 VDD.n36 VDD.n35 185
+R16 VDD.n37 VDD.n34 185
+R17 VDD.n32 VDD.n31 185
+R18 VDD.n41 VDD.n30 185
+R19 VDD.n42 VDD.n29 185
+
+[Vista previa de 24 líneas. La ruta anterior contiene el archivo completo.]
+
+=== Extracción distribuida RC ===
+  1) RC original de Magic · CURRENT_SOURCE_RC.spice
+  2) RC orientado para simulación · CURRENT_SOURCE_RC_sim.spice
+  0) Volver
+Elige una opción: 
+=== Consultar extracción · C, RC distribuida y dispositivos para LVS ===
+  2) Extracción distribuida RC
+  3) Configuración y cotejos de extracción
+  4) Extracción de dispositivos para LVS
+  0) Volver
+Elige una opción: 
+=== 31 · Fuente de corriente CMOS [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+  0) Regresar
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

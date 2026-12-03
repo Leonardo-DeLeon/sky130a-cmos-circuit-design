@@ -1,0 +1,7 @@
+# Criterios de la actividad 32
+
+El PDF oficial, página 2, sección IV, fila 32, pide un amplificador operacional CMOS con diseño de dos etapas. La página 1, sección 1, establece los ocho pasos de verificación. SHA-256 `bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7`.
+
+Para la revisión nominal se fija TT, 1.8 V, 27 °C y 100 fF externos. Criterios de ingeniería fijados antes de la caracterización: ganancia diferencial ≥40 dB, un único cruce de 0 dB en el barrido de lazo, margen de fase ≥60°, margen de ganancia ≥6 dB si hay cruce de −180°, margen BSIM4 estrictamente positivo en todos los MOS en reposo y potencia total ≤150 µW incluida la referencia. Se exige seguimiento unitario en una ventana continua de al menos 200 mV, sin oscilación sostenida. Para escalones pequeños de 20 mV, sobreimpulso ≤25 % y asentamiento al 1 % de la amplitud final en ≤1 µs. La verificación nominal se aplica al pre-layout y al post-layout RC.
+
+La carga de 10 fF y 1 pF, otros valores de Cc, los extremos de modo común, saturación, PVT, rechazo y distorsión se caracterizan. Se registran explícitamente los límites observados. Para la reproducción se exige DRC cero, coincidencia LVS única y la misma topología GDS (el sello temporal puede modificar el SHA). Tolerancias de simulación entre corridas independientes: 0.05 dB en ganancias y rechazos, 0.1° en margen de fase, 0.5 % en frecuencias, impedancias, potencia, slew y tiempos, 1 mV en DC y 0.1 puntos porcentuales en sobreimpulso y THD.

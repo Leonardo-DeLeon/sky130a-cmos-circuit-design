@@ -1,0 +1,11 @@
+# Portabilidad de la candidata
+
+SKY130A_PORTABLE conserva 27 fichas definitivas, sus variantes, los bancos, las evidencias pre y post, las extracciones C y RC, DRC, LVS, GDSII e informes. En el visor se mantienen las cuatro categorías, la consulta por revisión y la confirmación REPRODUCIR. La opción de LVS de DEC38 muestra primero el top. Los datos y los diseños se copiaron dentro del árbol. Las rutas de origen quedan en el mapa de trazabilidad. [Mapa](MAPA_RUTAS_PORTABLE.csv) · [Árbol](ARBOL_ENTREGA_PORTABLE.txt)
+
+La navegación de 27 fichas y las pruebas representativas se hicieron en una copia completa bajo una ruta temporal con espacios. Las pruebas usaron un perfil vacío y se desactivó el uso del entorno Python del usuario. Se inspeccionaron referencias operativas de los bancos y se comprobó que se resolvieran dentro de la copia o del PDK configurado. El sandbox impidió adjuntar strace. La validación fue en el mismo equipo WSL2. [Navegación](Registros/NAVEGACION_PORTABLE.csv) · [EDA](Registros/PRUEBA_EDA_TRASLADO.log) · [Bancos](Registros/BANCOS_PORTABLE.csv)
+
+Se verificaron 199 entradas SPICE mediante preparación aislada y se conservaron los 46 bancos Xschem definitivos, de variantes y antecedentes del inventario de 25C. El visor puede lanzar bancos pre y post cuando están catalogados. Incluye flujos completos adaptados de DEC38 y 29, 31, 32 y 33. Las demás recetas históricas se conservan como referencia de procedimiento con su propio contexto. [Recetas](Registros/RECETAS_HISTORICAS.csv)
+
+El PDK, los programas EDA y los entornos Python se instalan por separado. La candidata incluye las 27 fichas y los archivos seleccionados por catálogo. Se excluyeron respaldos masivos y derivados voluminosos no requeridos por los menús. El listado mantiene evidencia de esa selección. [Exclusiones](Registros/EXCLUSIONES_PORTABLE.csv)
+
+La ubicación preferida Entregas_SKY130A estaba montada en modo de solo lectura para la sesión. La candidata quedó en una unidad nueva dentro del espacio autorizado. Quedan pendientes la validación en otro entorno, la apertura GUI en el contexto WSL actual y la habilitación o verificación integral de las recetas archivadas fuera del subconjunto adaptado. [Instalación](GUIA_INSTALACION_SKY130A.md)

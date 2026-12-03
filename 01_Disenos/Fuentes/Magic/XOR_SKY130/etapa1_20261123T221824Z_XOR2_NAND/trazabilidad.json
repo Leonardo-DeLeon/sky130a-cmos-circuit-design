@@ -1,0 +1,168 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "zip": "@DOCUMENTACION_HISTORICA@/auditorias_work/Auditoria_SKY130A_20261123.zip",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa1_20261123T221824Z/MANIFIESTO_SHA256.json",
+  "modelos": "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice",
+  "esquina": "tt",
+  "temperatura_C": 27,
+  "alimentacion_V": 1.8,
+  "carga_fF": 10,
+  "evidencias": {
+    "XOR_SKY130/XOR2_NAND.sch": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_NAND.sch",
+      "local_sha256": "7078eb367568ec98fdf21b9292dc1179ead09e61f129c91fbf10b25758e556d1",
+      "zip_sha256": "7078eb367568ec98fdf21b9292dc1179ead09e61f129c91fbf10b25758e556d1",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND.mag": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_NAND.mag",
+      "local_sha256": "70694d9db6509f4cad7aa6654ef9c2c1f525da9c6b735144d67ca82b4316651b",
+      "zip_sha256": "70694d9db6509f4cad7aa6654ef9c2c1f525da9c6b735144d67ca82b4316651b",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND.gds": {
+      "zip_sha256": "e26b5134b9aa6c3f9f6061de56e7360e7ad4967d57569a3e6d6f534e788baac9",
+      "revision": "GDSII conservado por Work",
+      "klayout": {
+        "path": "XOR_SKY130/XOR2_NAND.gds",
+        "sha256": "e26b5134b9aa6c3f9f6061de56e7360e7ad4967d57569a3e6d6f534e788baac9",
+        "dbu_um": 0.001,
+        "cells": [
+          {
+            "top": "XOR2_NAND",
+            "bbox_um": "(-0.85,-13.2;124.025,3.3)",
+            "area_bbox_um2": 2060.4375,
+            "channels": 16,
+            "layers": [
+              {
+                "layer": 64,
+                "datatype": 20,
+                "shapes": 8
+              },
+              {
+                "layer": 65,
+                "datatype": 20,
+                "shapes": 16
+              },
+              {
+                "layer": 65,
+                "datatype": 44,
+                "shapes": 16
+              },
+              {
+                "layer": 94,
+                "datatype": 20,
+                "shapes": 16
+              },
+              {
+                "layer": 93,
+                "datatype": 44,
+                "shapes": 16
+              },
+              {
+                "layer": 66,
+                "datatype": 20,
+                "shapes": 32
+              },
+              {
+                "layer": 66,
+                "datatype": 44,
+                "shapes": 64
+              },
+              {
+                "layer": 95,
+                "datatype": 20,
+                "shapes": 16
+              },
+              {
+                "layer": 67,
+                "datatype": 20,
+                "shapes": 64
+              },
+              {
+                "layer": 67,
+                "datatype": 44,
+                "shapes": 64
+              },
+              {
+                "layer": 68,
+                "datatype": 20,
+                "shapes": 64
+              },
+              {
+                "layer": 68,
+                "datatype": 44,
+                "shapes": 64
+              },
+              {
+                "layer": 69,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 69,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 69,
+                "datatype": 16,
+                "shapes": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "XOR_SKY130/XOR2_NAND.spice": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_NAND.spice",
+      "local_sha256": "bb8711b4dc2e07f09920b5340b9a2a4986cdc981eb678d8def14eb538a7e21cd",
+      "zip_sha256": "bb8711b4dc2e07f09920b5340b9a2a4986cdc981eb678d8def14eb538a7e21cd",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND_POST.spice": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_NAND_POST.spice",
+      "local_sha256": "06f938182a4c851b5843e6b4ba4bf7ebf26d1bca2ad932915dcca01c66afc436",
+      "zip_sha256": "06f938182a4c851b5843e6b4ba4bf7ebf26d1bca2ad932915dcca01c66afc436",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND_magic.log": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_NAND_magic.log",
+      "local_sha256": "6c06e3718274c63fca2d087219d0dbdb6952300225813c5ed65859eecd73586e",
+      "zip_sha256": "6c06e3718274c63fca2d087219d0dbdb6952300225813c5ed65859eecd73586e",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/XOR_SKY130/XOR2_NAND_lvs.out",
+      "local_sha256": "47502641847fc80f24c58460623e41309565ec963a2bb697029ac8c7ca5b5c90",
+      "zip_sha256": "47502641847fc80f24c58460623e41309565ec963a2bb697029ac8c7ca5b5c90",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND_verify.tcl": {
+      "zip_sha256": "3d0a66140a8bd4ffe7072c156937170fa5d578364cb3c19823f617902dcfc9a9",
+      "revision": "Conservado en Work"
+    },
+    "XOR_SKY130/XOR2_NAND_TEST.sch": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_NAND_TEST.sch",
+      "local_sha256": "2b579e734d85e5baa2b6fc2c60eae0dc6a05849cd9a87ef806dcbe45b9dcc1dc",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/XOR2_NAND.sym": {
+      "local": "@XSCHEM_HISTORICO@/XOR2_NAND.sym",
+      "local_sha256": "cd927595d9467a13bd62b1ae982923620fc4dd63cd2d8b57f198e9ea36835c61",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/NAND.sch": {
+      "local": "@XSCHEM_HISTORICO@/NAND.sch",
+      "local_sha256": "53efa2c5163017307387eb090de3664fee0c86c1f4de264e73ce802b1415b144",
+      "revision": "SHA-256 idéntico"
+    },
+    "XOR_SKY130/NAND.sym": {
+      "local": "@XSCHEM_HISTORICO@/NAND.sym",
+      "local_sha256": "7b424c79e36e6fca11261e460d2b1bbe21178c2c5e38b7810e12c722fae454c3",
+      "revision": "SHA-256 idéntico"
+    }
+  }
+}

@@ -1,0 +1,3465 @@
+{
+  "01_Disenos/Fuentes/Xschem/inver_TEST.sch": {
+    "number": 1,
+    "revision": "etapa2_20261123T222746Z_INV",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.0000000000000002e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "input",
+            "input",
+            "v(input)"
+          ]
+        ],
+        "raw": "inver_TEST.raw",
+        "digital": false,
+        "box": [
+          -510,
+          470,
+          170,
+          783
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.0000000000000002e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "inver_TEST.raw",
+        "digital": false,
+        "box": [
+          215,
+          470,
+          895,
+          783
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      417,
+      905,
+      790
+    ],
+    "launcher": [
+      125,
+      450
+    ],
+    "control": true,
+    "historical": "@XSCHEM_HISTORICO@/inver_TEST.sch",
+    "original_sha256": "5254162e9f129d99a3d1bfa0cffc6d9e5b319e1233b5f1ac149c86a9bcbb5744"
+  },
+  "01_Disenos/Fuentes/Xschem/NAND_TEST.sch": {
+    "number": 2,
+    "revision": "etapa2_20261123T222746Z_NAND2",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-08
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "NAND_TEST.raw",
+        "digital": true,
+        "box": [
+          -510,
+          610,
+          170,
+          923
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-08
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "z",
+            "z",
+            "v(z)"
+          ]
+        ],
+        "raw": "NAND_TEST.raw",
+        "digital": false,
+        "box": [
+          215,
+          610,
+          895,
+          923
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      557,
+      905,
+      930
+    ],
+    "launcher": [
+      125,
+      590
+    ],
+    "control": true,
+    "historical": "@XSCHEM_HISTORICO@/NAND_TEST.sch",
+    "original_sha256": "627f73b903c81e54db8579a9f0eac8f42d0c9c3b0d2bdc11b26ec8a5c013ba0a"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/03_NOR2_COMPACT/TB_NOR2_COMPACT.sch": {
+    "number": 3,
+    "revision": "etapa1_20261123T221824Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.4000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "TB_NOR2_COMPACT.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.4000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "z",
+            "z",
+            "v(z)"
+          ]
+        ],
+        "raw": "TB_NOR2_COMPACT.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/03_NOR2_COMPACT/TB_NOR2_COMPACT.sch",
+    "original_sha256": "5327db06f413744bec41389d4440c6df8a41752aaab124f00f905dc955b35747"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/04_AND2_COMPACT/TB_AND2_COMPACT.sch": {
+    "number": 4,
+    "revision": "etapa1_20261123T221824Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.4000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "TB_AND2_COMPACT.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.4000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "z",
+            "z",
+            "v(z)"
+          ]
+        ],
+        "raw": "TB_AND2_COMPACT.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/04_AND2_COMPACT/TB_AND2_COMPACT.sch",
+    "original_sha256": "be63b07b82c960c0f9d6df3e5d0d4dd6dbff794e4ab249ffb6aff6cab16a5ecd"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/05_OR2/TB_OR2.sch": {
+    "number": 5,
+    "revision": "etapa3_OR2_20261123T223246Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "TB_OR2.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "TB_OR2.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/05_OR2/TB_OR2.sch",
+    "original_sha256": "351e5c81337a6c75276d2c0c38f20e278fb29193afc6beeffbfcb87094e9d160"
+  },
+  "01_Disenos/Fuentes/Magic/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS/historico_work/XOR2_CMOS_TEST.sch": {
+    "number": 6,
+    "revision": "etapa1_20261123T221824Z_XOR2_CMOS",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          4.0000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "XOR2_CMOS_TEST.raw",
+        "digital": true,
+        "box": [
+          -510,
+          510,
+          170,
+          823
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          4.0000000000000003e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "XOR2_CMOS_TEST.raw",
+        "digital": false,
+        "box": [
+          215,
+          510,
+          895,
+          823
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      457,
+      905,
+      830
+    ],
+    "launcher": [
+      125,
+      490
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/XOR_SKY130/etapa1_20261123T221824Z_XOR2_CMOS/historico_work/XOR2_CMOS_TEST.sch",
+    "original_sha256": "44b6cbdca6c4ba4dbb8924031062b388821dca964747c24c074b4fb960a4acea"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/07_XNOR2/TB_XNOR2.sch": {
+    "number": 7,
+    "revision": "etapa4B_XNOR2_20261124T015229Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.2e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "TB_XNOR2.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.2e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "TB_XNOR2.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/07_XNOR2/TB_XNOR2.sch",
+    "original_sha256": "a0906c11ada94e685eb9c5261fe5bd8bc4789ef6547d31def90e74c9fad7a70b"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/08_NAND4/TB_NAND4.sch": {
+    "number": 8,
+    "revision": "etapa5_NAND4_20261124T021845Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ],
+          [
+            "c",
+            "c",
+            "v(c)"
+          ],
+          [
+            "d",
+            "d",
+            "v(d)"
+          ]
+        ],
+        "raw": "TB_NAND4.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "TB_NAND4.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/08_NAND4/TB_NAND4.sch",
+    "original_sha256": "111d541c9b7815e9b9ddcf3f864d8c6704fda394daf9ba1c85fe1e553b44affa"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/09_NOR4/TB_NOR4.sch": {
+    "number": 9,
+    "revision": "etapa6_NOR4_20261124T024313Z",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ],
+          [
+            "c",
+            "c",
+            "v(c)"
+          ],
+          [
+            "d",
+            "d",
+            "v(d)"
+          ]
+        ],
+        "raw": "TB_NOR4.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.000000000000001e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "TB_NOR4.raw",
+        "digital": false,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1030
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/09_NOR4/TB_NOR4.sch",
+    "original_sha256": "47f2efd7b29fad8586c92b26aeb11c830e5c3e4ada57aebff40a789525baf2c2"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/10_MUX4/TB_MUX4.sch": {
+    "number": 10,
+    "revision": "20261124T032409Z_r01",
+    "groups": [
+      {
+        "title": "Transitorio · Datos de entrada · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          9.72e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "d0",
+            "d0",
+            "v(d0)"
+          ],
+          [
+            "d1",
+            "d1",
+            "v(d1)"
+          ],
+          [
+            "d2",
+            "d2",
+            "v(d2)"
+          ],
+          [
+            "d3",
+            "d3",
+            "v(d3)"
+          ]
+        ],
+        "raw": "TB_MUX4.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Selección · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          9.72e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "s0",
+            "s0",
+            "v(s0)"
+          ],
+          [
+            "s1",
+            "s1",
+            "v(s1)"
+          ]
+        ],
+        "raw": "TB_MUX4.raw",
+        "digital": true,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          9.72e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y",
+            "y",
+            "v(y)"
+          ]
+        ],
+        "raw": "TB_MUX4.raw",
+        "digital": false,
+        "box": [
+          -510,
+          1010,
+          170,
+          1323
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1330
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/10_MUX4/TB_MUX4.sch",
+    "original_sha256": "0e6e09c186f64772dc69d5d8192024e7255325201893da2b3f0b10879eb2524c"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/11_DEC38/TB_DEC38.sch": {
+    "number": 11,
+    "revision": "20261124T035624Z_r03",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4080000000000001e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ],
+          [
+            "c",
+            "c",
+            "v(c)"
+          ]
+        ],
+        "raw": "TB_DEC38.raw",
+        "digital": true,
+        "box": [
+          -510,
+          710,
+          170,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas Y0–Y3 · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4080000000000001e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y0",
+            "y0",
+            "v(y0)"
+          ],
+          [
+            "y1",
+            "y1",
+            "v(y1)"
+          ],
+          [
+            "y2",
+            "y2",
+            "v(y2)"
+          ],
+          [
+            "y3",
+            "y3",
+            "v(y3)"
+          ]
+        ],
+        "raw": "TB_DEC38.raw",
+        "digital": true,
+        "box": [
+          215,
+          710,
+          895,
+          1023
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas Y4–Y7 · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4080000000000001e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "y4",
+            "y4",
+            "v(y4)"
+          ],
+          [
+            "y5",
+            "y5",
+            "v(y5)"
+          ],
+          [
+            "y6",
+            "y6",
+            "v(y6)"
+          ],
+          [
+            "y7",
+            "y7",
+            "v(y7)"
+          ]
+        ],
+        "raw": "TB_DEC38.raw",
+        "digital": true,
+        "box": [
+          -510,
+          1010,
+          170,
+          1323
+        ]
+      }
+    ],
+    "box": [
+      -522,
+      657,
+      905,
+      1330
+    ],
+    "launcher": [
+      125,
+      690
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/11_DEC38/TB_DEC38.sch",
+    "original_sha256": "1bf970f4323b78fcc9b1fca8f9a1cda03d8f057572d402724d27ae60148dcfe4"
+  },
+  "01_Disenos/Fuentes/Magic/etapa9_20261124T041950Z_HALF_ADDER/diseno/TB_HALF_ADDER.sch": {
+    "number": 12,
+    "revision": "20261124T041950Z_r01",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.2e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ]
+        ],
+        "raw": "TB_HALF_ADDER.raw",
+        "digital": true,
+        "box": [
+          -10,
+          740,
+          670,
+          1053
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3.2e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "s",
+            "s",
+            "v(s)"
+          ],
+          [
+            "c",
+            "c",
+            "v(c)"
+          ]
+        ],
+        "raw": "TB_HALF_ADDER.raw",
+        "digital": true,
+        "box": [
+          715,
+          740,
+          1395,
+          1053
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      687,
+      1405,
+      1060
+    ],
+    "launcher": [
+      625,
+      720
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa9_20261124T041950Z_HALF_ADDER/diseno/TB_HALF_ADDER.sch",
+    "original_sha256": "3b82544ed1a4b70947c7f02387f0944b6ec9cc216d28538ace5941c8491eb44c"
+  },
+  "01_Disenos/Fuentes/Magic/etapa10_20261124T043549Z_FULL_ADDER/diseno/TB_FULL_ADDER.sch": {
+    "number": 13,
+    "revision": "20261124T043549Z_r01",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.1120000000000003e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a",
+            "a",
+            "v(a)"
+          ],
+          [
+            "b",
+            "b",
+            "v(b)"
+          ],
+          [
+            "cin",
+            "cin",
+            "v(cin)"
+          ]
+        ],
+        "raw": "TB_FULL_ADDER.raw",
+        "digital": true,
+        "box": [
+          -10,
+          870,
+          670,
+          1183
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.1120000000000003e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "s",
+            "s",
+            "v(s)"
+          ],
+          [
+            "cout",
+            "cout",
+            "v(cout)"
+          ]
+        ],
+        "raw": "TB_FULL_ADDER.raw",
+        "digital": true,
+        "box": [
+          715,
+          870,
+          1395,
+          1183
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      817,
+      1405,
+      1190
+    ],
+    "launcher": [
+      625,
+      850
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa10_20261124T043549Z_FULL_ADDER/diseno/TB_FULL_ADDER.sch",
+    "original_sha256": "f2e36f9cf3d18e3bd8347534d421e6934025d82c61d789155b01027531970ddb"
+  },
+  "01_Disenos/Fuentes/Magic/etapa11_20261124T052902Z_RCA4/diseno/TB_RCA4.sch": {
+    "number": 14,
+    "revision": "20261124T054525Z_r03",
+    "groups": [
+      {
+        "title": "Transitorio · Entrada A · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000002e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a0",
+            "a0",
+            "v(a0)"
+          ],
+          [
+            "a1",
+            "a1",
+            "v(a1)"
+          ],
+          [
+            "a2",
+            "a2",
+            "v(a2)"
+          ],
+          [
+            "a3",
+            "a3",
+            "v(a3)"
+          ]
+        ],
+        "raw": "TB_RCA4.raw",
+        "digital": true,
+        "box": [
+          -10,
+          1000,
+          670,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Entrada B · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000002e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "b0",
+            "b0",
+            "v(b0)"
+          ],
+          [
+            "b1",
+            "b1",
+            "v(b1)"
+          ],
+          [
+            "b2",
+            "b2",
+            "v(b2)"
+          ],
+          [
+            "b3",
+            "b3",
+            "v(b3)"
+          ]
+        ],
+        "raw": "TB_RCA4.raw",
+        "digital": true,
+        "box": [
+          715,
+          1000,
+          1395,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Acarreo · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000002e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "cin",
+            "cin",
+            "v(cin)"
+          ],
+          [
+            "cout",
+            "cout",
+            "v(cout)"
+          ]
+        ],
+        "raw": "TB_RCA4.raw",
+        "digital": true,
+        "box": [
+          -10,
+          1300,
+          670,
+          1613
+        ]
+      },
+      {
+        "title": "Transitorio · Suma · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.0000000000000002e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "s0",
+            "s0",
+            "v(s0)"
+          ],
+          [
+            "s1",
+            "s1",
+            "v(s1)"
+          ],
+          [
+            "s2",
+            "s2",
+            "v(s2)"
+          ],
+          [
+            "s3",
+            "s3",
+            "v(s3)"
+          ]
+        ],
+        "raw": "TB_RCA4.raw",
+        "digital": true,
+        "box": [
+          715,
+          1300,
+          1395,
+          1613
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      947,
+      1405,
+      1620
+    ],
+    "launcher": [
+      625,
+      980
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa11_20261124T052902Z_RCA4/diseno/TB_RCA4.sch",
+    "original_sha256": "ee2368a6c08ed49e91a443bae0eff9ed4500bf543dfd3b1228675544c662225d"
+  },
+  "01_Disenos/Fuentes/Magic/etapa12_20261124T060503Z_CMP2/diseno/TB_CMP2.sch": {
+    "number": 15,
+    "revision": "20261124T061021Z_r02",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.12e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a1",
+            "a1",
+            "v(a1)"
+          ],
+          [
+            "a0",
+            "a0",
+            "v(a0)"
+          ],
+          [
+            "b1",
+            "b1",
+            "v(b1)"
+          ],
+          [
+            "b0",
+            "b0",
+            "v(b0)"
+          ]
+        ],
+        "raw": "TB_CMP2.raw",
+        "digital": true,
+        "box": [
+          -10,
+          980,
+          670,
+          1293
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.12e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "gt",
+            "gt",
+            "v(gt)"
+          ],
+          [
+            "eq",
+            "eq",
+            "v(eq)"
+          ],
+          [
+            "lt",
+            "lt",
+            "v(lt)"
+          ]
+        ],
+        "raw": "TB_CMP2.raw",
+        "digital": true,
+        "box": [
+          715,
+          980,
+          1395,
+          1293
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      927,
+      1405,
+      1300
+    ],
+    "launcher": [
+      625,
+      960
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa12_20261124T060503Z_CMP2/diseno/TB_CMP2.sch",
+    "original_sha256": "fdd039fb972e5c8986eac4004dd3f56a380005fae9d2bf30b9cffe77ee5db6c7"
+  },
+  "01_Disenos/Fuentes/Magic/etapa13_20261124T062204Z_CMP4/diseno/TB_CMP4.sch": {
+    "number": 16,
+    "revision": "20261124T062634Z_r02",
+    "groups": [
+      {
+        "title": "Transitorio · Entrada A · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          6.4e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "a3",
+            "a3",
+            "v(a3)"
+          ],
+          [
+            "a2",
+            "a2",
+            "v(a2)"
+          ],
+          [
+            "a1",
+            "a1",
+            "v(a1)"
+          ],
+          [
+            "a0",
+            "a0",
+            "v(a0)"
+          ]
+        ],
+        "raw": "TB_CMP4.raw",
+        "digital": true,
+        "box": [
+          -10,
+          990,
+          670,
+          1303
+        ]
+      },
+      {
+        "title": "Transitorio · Entrada B · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          6.4e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "b3",
+            "b3",
+            "v(b3)"
+          ],
+          [
+            "b2",
+            "b2",
+            "v(b2)"
+          ],
+          [
+            "b1",
+            "b1",
+            "v(b1)"
+          ],
+          [
+            "b0",
+            "b0",
+            "v(b0)"
+          ]
+        ],
+        "raw": "TB_CMP4.raw",
+        "digital": true,
+        "box": [
+          715,
+          990,
+          1395,
+          1303
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          6.4e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "gt",
+            "gt",
+            "v(gt)"
+          ],
+          [
+            "eq",
+            "eq",
+            "v(eq)"
+          ],
+          [
+            "lt",
+            "lt",
+            "v(lt)"
+          ]
+        ],
+        "raw": "TB_CMP4.raw",
+        "digital": true,
+        "box": [
+          -10,
+          1290,
+          670,
+          1603
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      937,
+      1405,
+      1610
+    ],
+    "launcher": [
+      625,
+      970
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/diseno/TB_CMP4.sch",
+    "original_sha256": "dbc88f7c0da965a0cf0011c95f59e00b97c6c0922f51820050e94c83e9ef8819"
+  },
+  "01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/diseno/TB_LATCH_SR.sch": {
+    "number": 17,
+    "revision": "20261124T065918Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.55e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "s",
+            "s",
+            "v(s)"
+          ],
+          [
+            "r",
+            "r",
+            "v(r)"
+          ]
+        ],
+        "raw": "TB_LATCH_SR.raw",
+        "digital": true,
+        "box": [
+          -10,
+          810,
+          670,
+          1123
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.55e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "q",
+            "q",
+            "v(q)"
+          ],
+          [
+            "qbar",
+            "qbar",
+            "v(qbar)"
+          ]
+        ],
+        "raw": "TB_LATCH_SR.raw",
+        "digital": true,
+        "box": [
+          715,
+          810,
+          1395,
+          1123
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      757,
+      1405,
+      1130
+    ],
+    "launcher": [
+      625,
+      790
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/TB_LATCH_SR.sch",
+    "original_sha256": "b44a9eac5cc6704599308882f86801d4a7e418de24e66995fc3c1cfd63a85230"
+  },
+  "01_Disenos/Fuentes/Magic/etapa15_20261124T164531Z_DFF_MS/diseno/TB_DFF_MS.sch": {
+    "number": 18,
+    "revision": "20261124T164654Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.0500000000000002e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "d",
+            "d",
+            "v(d)"
+          ],
+          [
+            "clk",
+            "clk",
+            "v(clk)"
+          ]
+        ],
+        "raw": "TB_DFF_MS.raw",
+        "digital": true,
+        "box": [
+          -10,
+          800,
+          670,
+          1113
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          2.0500000000000002e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "q",
+            "q",
+            "v(q)"
+          ],
+          [
+            "qbar",
+            "qbar",
+            "v(qbar)"
+          ]
+        ],
+        "raw": "TB_DFF_MS.raw",
+        "digital": true,
+        "box": [
+          715,
+          800,
+          1395,
+          1113
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      747,
+      1405,
+      1120
+    ],
+    "launcher": [
+      625,
+      780
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/TB_DFF_MS.sch",
+    "original_sha256": "77ea4f54dcffc830597c8f7873df40dba805bb377ddefbb41302174f90bfada9"
+  },
+  "01_Disenos/Fuentes/Magic/etapa16_20261124T184643Z_JK_FF/diseno/TB_JK_FF.sch": {
+    "number": 19,
+    "revision": "20261124T184815Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          4.64e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "j",
+            "j",
+            "v(j)"
+          ],
+          [
+            "k",
+            "k",
+            "v(k)"
+          ],
+          [
+            "clk",
+            "clk",
+            "v(clk)"
+          ]
+        ],
+        "raw": "TB_JK_FF.raw",
+        "digital": true,
+        "box": [
+          -10,
+          890,
+          670,
+          1203
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          4.64e-07
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "q",
+            "q",
+            "v(q)"
+          ],
+          [
+            "qbar",
+            "qbar",
+            "v(qbar)"
+          ]
+        ],
+        "raw": "TB_JK_FF.raw",
+        "digital": true,
+        "box": [
+          715,
+          890,
+          1395,
+          1203
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      837,
+      1405,
+      1210
+    ],
+    "launcher": [
+      625,
+      870
+    ],
+    "control": true,
+    "historical": "@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/diseno/TB_JK_FF.sch",
+    "original_sha256": "ec63b906e3743678848709873865313faf73a4d383707e284a3f518ee72f76ee"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/TB_CONTADOR4.sch": {
+    "number": 20,
+    "revision": "20261126T212356Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entradas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.357e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "clk",
+            "clk",
+            "v(clk)"
+          ],
+          [
+            "rst",
+            "rst",
+            "v(rst)"
+          ]
+        ],
+        "raw": "TB_CONTADOR4.raw",
+        "digital": true,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      },
+      {
+        "title": "Transitorio · Salidas · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.357e-06
+        ],
+        "limits": [
+          -0.15,
+          1.95
+        ],
+        "waves": [
+          [
+            "q0",
+            "q0",
+            "v(q0)"
+          ],
+          [
+            "q1",
+            "q1",
+            "v(q1)"
+          ],
+          [
+            "q2",
+            "q2",
+            "v(q2)"
+          ],
+          [
+            "q3",
+            "q3",
+            "v(q3)"
+          ]
+        ],
+        "raw": "TB_CONTADOR4.raw",
+        "digital": true,
+        "box": [
+          715,
+          790,
+          1395,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      1405,
+      1110
+    ],
+    "launcher": [
+      625,
+      770
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/TB_CONTADOR4.sch",
+    "original_sha256": "c2a2f2555415e9224ed08255a59868f6b710db3f49576dfd24ba71ac20da86f4"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/TB_INV_AMP.sch": {
+    "number": 27,
+    "revision": "20261126T221216Z_principal",
+    "groups": [
+      {
+        "title": "DC · Curva de transferencia · VIN (V) / VOUT (V)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "TB_INV_AMP.raw",
+        "digital": false,
+        "box": [
+          -10,
+          670,
+          670,
+          983
+        ]
+      },
+      {
+        "title": "AC · Ganancia · Frecuencia (Hz) / Magnitud (dB)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -120,
+          45
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "TB_INV_AMP.raw",
+        "digital": false,
+        "box": [
+          715,
+          670,
+          1395,
+          983
+        ]
+      },
+      {
+        "title": "AC · Fase · Frecuencia (Hz) / Fase (°)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -185,
+          185
+        ],
+        "waves": [
+          [
+            "Fase vout",
+            "ph(vout)",
+            "v(vout)"
+          ]
+        ],
+        "raw": "TB_INV_AMP.raw",
+        "digital": false,
+        "box": [
+          -10,
+          970,
+          670,
+          1283
+        ]
+      },
+      {
+        "title": "Transitorio · Entrada · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          0.8175,
+          0.8205
+        ],
+        "waves": [
+          [
+            "vin",
+            "vin",
+            "v(vin)"
+          ]
+        ],
+        "raw": "TB_INV_AMP.raw",
+        "digital": false,
+        "box": [
+          715,
+          970,
+          1395,
+          1283
+        ]
+      },
+      {
+        "title": "Transitorio · Salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          1.034,
+          1.08
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "TB_INV_AMP.raw",
+        "digital": false,
+        "box": [
+          -10,
+          1270,
+          670,
+          1583
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      617,
+      1405,
+      1590
+    ],
+    "launcher": [
+      625,
+      650
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/TB_INV_AMP.sch",
+    "original_sha256": "80aa46c3bc1b1b51bb6343c7e3e02e3872572654cc78b8070d5f863b5f749d9e"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD_TEST.sch": {
+    "number": 28,
+    "revision": "20261127T010238Z_principal",
+    "groups": [
+      {
+        "title": "DC · Curva de transferencia · VIN (V) / VOUT (V)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "CS_TRIODE_LOAD_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          700,
+          670,
+          1013
+        ]
+      },
+      {
+        "title": "AC · Ganancia · Frecuencia (Hz) / Magnitud (dB)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -110,
+          35
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "CS_TRIODE_LOAD_TEST.raw",
+        "digital": false,
+        "box": [
+          715,
+          700,
+          1395,
+          1013
+        ]
+      },
+      {
+        "title": "AC · Fase · Frecuencia (Hz) / Fase (°)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -185,
+          185
+        ],
+        "waves": [
+          [
+            "Fase vout",
+            "ph(vout)",
+            "v(vout)"
+          ]
+        ],
+        "raw": "CS_TRIODE_LOAD_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          1000,
+          670,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Entrada · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          0.73405,
+          0.73435
+        ],
+        "waves": [
+          [
+            "vin",
+            "vin",
+            "v(vin)"
+          ]
+        ],
+        "raw": "CS_TRIODE_LOAD_TEST.raw",
+        "digital": false,
+        "box": [
+          715,
+          1000,
+          1395,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          1.411,
+          1.413
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "CS_TRIODE_LOAD_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          1300,
+          670,
+          1613
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      647,
+      1405,
+      1620
+    ],
+    "launcher": [
+      625,
+      680
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD_TEST.sch",
+    "original_sha256": "322544450c0212efe8ba009f342100863e6e9b70c9826627fc6f745a17e1c29a"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/diseno/SOURCE_FOLLOWER_TEST.sch": {
+    "number": 29,
+    "revision": "20261127T015532237141882Z_principal",
+    "groups": [
+      {
+        "title": "DC · Curva de transferencia · VIN (V) / VOUT (V)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "SOURCE_FOLLOWER_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          700,
+          670,
+          1013
+        ]
+      },
+      {
+        "title": "AC · Ganancia · Frecuencia (Hz) / Magnitud (dB)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -85,
+          10
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "SOURCE_FOLLOWER_TEST.raw",
+        "digital": false,
+        "box": [
+          715,
+          700,
+          1395,
+          1013
+        ]
+      },
+      {
+        "title": "AC · Fase · Frecuencia (Hz) / Fase (°)",
+        "analysis": "ac",
+        "bounds": [
+          3,
+          11
+        ],
+        "limits": [
+          -185,
+          185
+        ],
+        "waves": [
+          [
+            "Fase vout",
+            "ph(vout)",
+            "v(vout)"
+          ]
+        ],
+        "raw": "SOURCE_FOLLOWER_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          1000,
+          670,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Entrada · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          1.3485,
+          1.3515
+        ],
+        "waves": [
+          [
+            "vin",
+            "vin",
+            "v(vin)"
+          ]
+        ],
+        "raw": "SOURCE_FOLLOWER_TEST.raw",
+        "digital": false,
+        "box": [
+          715,
+          1000,
+          1395,
+          1313
+        ]
+      },
+      {
+        "title": "Transitorio · Salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          8e-06
+        ],
+        "limits": [
+          0.5701,
+          0.5722
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "SOURCE_FOLLOWER_TEST.raw",
+        "digital": false,
+        "box": [
+          -10,
+          1300,
+          670,
+          1613
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      647,
+      1405,
+      1620
+    ],
+    "launcher": [
+      625,
+      680
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa20_20261127T014743Z_Act29_SOURCE_FOLLOWER/diseno/SOURCE_FOLLOWER_TEST.sch",
+    "original_sha256": "f27c862312820a3b44df7dc46eb9a7e89133595b5e89f05ac5258de653662735"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/tb_espejo_corriente.sch": {
+    "number": 30,
+    "revision": "Espejo NMOS 1:1 · Work 2026-11-23 recuperado",
+    "groups": [
+      {
+        "title": "DC · Corriente de salida · VOUT (V) / Corriente (A)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -1e-06,
+          3e-05
+        ],
+        "waves": [
+          [
+            "IOUT",
+            "i(vout) -1 *",
+            "i(vout)"
+          ]
+        ],
+        "raw": "tb_espejo_corriente.raw",
+        "digital": false,
+        "box": [
+          -10,
+          980,
+          670,
+          1293
+        ]
+      },
+      {
+        "title": "DC · Polarización · VOUT (V) / Tensión (V)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "iref",
+            "iref",
+            "v(iref)"
+          ],
+          [
+            "id2",
+            "id2",
+            "v(id2)"
+          ]
+        ],
+        "raw": "tb_espejo_corriente.raw",
+        "digital": false,
+        "box": [
+          715,
+          980,
+          1395,
+          1293
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      927,
+      1405,
+      1300
+    ],
+    "launcher": [
+      625,
+      960
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/tb_espejo_corriente.sch",
+    "original_sha256": "007e5bc77af742655d4c3f4c1be64a80b519d9e381d16395fbe15605850f0393"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_DC.sch": {
+    "number": 31,
+    "revision": "20261127T025526509781999Z_principal",
+    "groups": [
+      {
+        "title": "DC · Cumplimiento · VOUT (V) / IOUT (A)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -1e-06,
+          2.3e-05
+        ],
+        "waves": [
+          [
+            "VBIAS .394 V",
+            "i(vclamp) %0",
+            "i(vclamp)"
+          ],
+          [
+            "VBIAS .444 V",
+            "i(vclamp) %1",
+            "i(vclamp)"
+          ],
+          [
+            "VBIAS .494 V",
+            "i(vclamp) %2",
+            "i(vclamp)"
+          ]
+        ],
+        "raw": "CURRENT_SOURCE_DC.raw",
+        "digital": false,
+        "box": [
+          -10,
+          640,
+          670,
+          953
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      587,
+      680,
+      960
+    ],
+    "launcher": [
+      475,
+      640
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_DC.sch",
+    "original_sha256": "c1bf6c11fee3bb1e7d31afb0559468a5953343a4ef626d1b303a0c8df141a426"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_VBIAS.sch": {
+    "number": 31,
+    "revision": "20261127T025526509781999Z_principal",
+    "groups": [
+      {
+        "title": "DC · Control de corriente · VBIAS (V) / IOUT (A)",
+        "analysis": "dc",
+        "bounds": [
+          0,
+          1.8
+        ],
+        "limits": [
+          -2e-06,
+          8.2e-05
+        ],
+        "waves": [
+          [
+            "IOUT",
+            "i(vclamp)",
+            "i(vclamp)"
+          ]
+        ],
+        "raw": "CURRENT_SOURCE_VBIAS.raw",
+        "digital": false,
+        "box": [
+          -10,
+          640,
+          670,
+          953
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      587,
+      680,
+      960
+    ],
+    "launcher": [
+      475,
+      640
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_VBIAS.sch",
+    "original_sha256": "5acb46461f60c638b6e51768fb55c2c18bee32a4c0b54b8ea82e5bc43dfec8a0"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_ROUT.sch": {
+    "number": 31,
+    "revision": "20261127T025526509781999Z_principal",
+    "groups": [
+      {
+        "title": "AC · Impedancia de salida · Frecuencia (Hz) / Magnitud (Ω)",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          0,
+          5000000.0
+        ],
+        "waves": [
+          [
+            "|Zout|",
+            "vout 1u /",
+            "v(vout)"
+          ]
+        ],
+        "raw": "CURRENT_SOURCE_ROUT.raw",
+        "digital": false,
+        "box": [
+          -10,
+          640,
+          670,
+          953
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      587,
+      680,
+      960
+    ],
+    "launcher": [
+      475,
+      640
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_ROUT.sch",
+    "original_sha256": "6ab8fb6c3901f33ad0a1d19de4c306e7c72b4dde22ebe28fb52b1e7c17df20a2"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_TRAN.sch": {
+    "number": 31,
+    "revision": "20261127T025526509781999Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Control · Tiempo (s) / VBIAS (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4e-07
+        ],
+        "limits": [
+          0.37,
+          0.47
+        ],
+        "waves": [
+          [
+            "vbias",
+            "vbias",
+            "v(vbias)"
+          ]
+        ],
+        "raw": "CURRENT_SOURCE_TRAN.raw",
+        "digital": false,
+        "box": [
+          -10,
+          640,
+          670,
+          953
+        ]
+      },
+      {
+        "title": "Transitorio · Salida · Tiempo (s) / Corriente (A)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4e-07
+        ],
+        "limits": [
+          0,
+          3.2e-05
+        ],
+        "waves": [
+          [
+            "IOUT",
+            "i(vio)",
+            "i(vio)"
+          ]
+        ],
+        "raw": "CURRENT_SOURCE_TRAN.raw",
+        "digital": false,
+        "box": [
+          715,
+          640,
+          1395,
+          953
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      587,
+      1405,
+      960
+    ],
+    "launcher": [
+      625,
+      620
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa21_20261127T024128Z_Act31_CURRENT_SOURCE/diseno/CURRENT_SOURCE_TRAN.sch",
+    "original_sha256": "21d3bab206f42c6f0c73a825dd58e6b43c59d706537bb8c42740f7f5b41dacf3"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_DC.sch": {
+    "number": 32,
+    "revision": "20261127T032118198076986Z_principal",
+    "groups": [
+      {
+        "title": "DC · Barrido descendente · VINP (V) / VOUT (V)",
+        "analysis": "dc",
+        "bounds": [
+          0.2,
+          1.03
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "dc_descendente.raw",
+        "digital": false,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      },
+      {
+        "title": "DC · Barrido ascendente · VINP (V) / VOUT (V)",
+        "analysis": "dc",
+        "bounds": [
+          1.03,
+          1.65
+        ],
+        "limits": [
+          -0.1,
+          1.9
+        ],
+        "waves": [
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "dc.raw",
+        "digital": false,
+        "box": [
+          715,
+          790,
+          1395,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      1405,
+      1110
+    ],
+    "launcher": [
+      625,
+      770
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_DC.sch",
+    "original_sha256": "5eaa5a454955aea64dbcbf38d0793e7a392a9c6f9bd1bce1185bb10b9db923a8"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_AC.sch": {
+    "number": 32,
+    "revision": "20261127T032118198076986Z_principal",
+    "groups": [
+      {
+        "title": "AC · Ganancia diferencial · Frecuencia (Hz) / Magnitud (dB)",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -125,
+          100
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "ac.raw",
+        "digital": false,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      },
+      {
+        "title": "AC · Fase diferencial · Frecuencia (Hz) / Fase (°)",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -185,
+          185
+        ],
+        "waves": [
+          [
+            "Fase vout",
+            "ph(vout)",
+            "v(vout)"
+          ]
+        ],
+        "raw": "ac.raw",
+        "digital": false,
+        "box": [
+          715,
+          790,
+          1395,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      1405,
+      1110
+    ],
+    "launcher": [
+      625,
+      770
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_AC.sch",
+    "original_sha256": "9ea112e8ed7def94beb6a71eb64e34855bb5c3dfcd6a39974cafe774e1e28446"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_ESTABILIDAD.sch": {
+    "number": 32,
+    "revision": "20261127T032118198076986Z_principal",
+    "groups": [
+      {
+        "title": "AC · Retorno de lazo · Frecuencia (Hz) / Magnitud (dB)",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -100,
+          100
+        ],
+        "waves": [
+          [
+            "Ganancia de lazo",
+            "lazo db20()",
+            "lazo"
+          ]
+        ],
+        "raw": "estabilidad.raw",
+        "digital": false,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      },
+      {
+        "title": "AC · Retorno de lazo · Frecuencia (Hz) / Fase (°)",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -185,
+          185
+        ],
+        "waves": [
+          [
+            "Fase de lazo",
+            "ph(lazo)",
+            "lazo"
+          ]
+        ],
+        "raw": "estabilidad.raw",
+        "digital": false,
+        "box": [
+          715,
+          790,
+          1395,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      1405,
+      1110
+    ],
+    "launcher": [
+      625,
+      770
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_ESTABILIDAD.sch",
+    "original_sha256": "625f3c303db8a2c850fbe699aaf0ce7d835ce2d8994381e6097f408f7710aa80"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_TRAN.sch": {
+    "number": 32,
+    "revision": "20261127T032118198076986Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entrada y salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          3e-06
+        ],
+        "limits": [
+          1.01,
+          1.05
+        ],
+        "waves": [
+          [
+            "vinp",
+            "vinp",
+            "v(vinp)"
+          ],
+          [
+            "vout",
+            "vout",
+            "v(vout)"
+          ]
+        ],
+        "raw": "tran.raw",
+        "digital": false,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      680,
+      1110
+    ],
+    "launcher": [
+      475,
+      790
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_TRAN.sch",
+    "original_sha256": "3746e6f16f240c873cedc0c7062b226c8ec5f28faa0075d9ac15d2bd105b93d1"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_RECHAZO.sch": {
+    "number": 32,
+    "revision": "20261127T032118198076986Z_principal",
+    "groups": [
+      {
+        "title": "AC · Excitación en modo común · Hz / dB",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -70,
+          26
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "modo_comun.raw",
+        "digital": false,
+        "box": [
+          -10,
+          790,
+          670,
+          1103
+        ]
+      },
+      {
+        "title": "AC · Excitación de alimentación · Hz / dB",
+        "analysis": "ac",
+        "bounds": [
+          0,
+          10
+        ],
+        "limits": [
+          -10,
+          28
+        ],
+        "waves": [
+          [
+            "dB(vout)",
+            "vout db20()",
+            "v(vout)"
+          ]
+        ],
+        "raw": "rechazo.raw",
+        "digital": false,
+        "box": [
+          715,
+          790,
+          1395,
+          1103
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      737,
+      1405,
+      1110
+    ],
+    "launcher": [
+      625,
+      770
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_RECHAZO.sch",
+    "original_sha256": "8b00f1eea8045404a642d7a58c4e378cc35c425d50145a3d7357cfb87b95bcec"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_ARRANQUE.sch": {
+    "number": 33,
+    "revision": "20261127T035756447924365Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Alimentación y salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "vdd",
+            "vdd",
+            "v(vdd)"
+          ],
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "TB_ARRANQUE.raw",
+        "digital": false,
+        "box": [
+          -10,
+          480,
+          670,
+          793
+        ]
+      },
+      {
+        "title": "Transitorio · Corriente de alimentación · Tiempo (s) / Corriente (A)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.5e-08
+        ],
+        "limits": [
+          -2e-05,
+          0.00032
+        ],
+        "waves": [
+          [
+            "I de alimentación",
+            "i(vvdd) -1 *",
+            "i(vvdd)"
+          ]
+        ],
+        "raw": "TB_ARRANQUE.raw",
+        "digital": false,
+        "box": [
+          715,
+          480,
+          1395,
+          793
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      427,
+      1405,
+      800
+    ],
+    "launcher": [
+      625,
+      460
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_ARRANQUE.sch",
+    "original_sha256": "352c2de1ec6afdd04b3289e2d29027cd4ea2e87f5a839135488329a86221b90e"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_ESTACIONARIO.sch": {
+    "number": 33,
+    "revision": "20261127T035756447924365Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Alimentación y salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          4.5e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "vdd",
+            "vdd",
+            "v(vdd)"
+          ],
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "TB_ESTACIONARIO.raw",
+        "digital": false,
+        "box": [
+          -10,
+          480,
+          670,
+          793
+        ]
+      },
+      {
+        "title": "Transitorio · Corriente de alimentación · Tiempo (s) / Corriente (A)",
+        "analysis": "tran",
+        "bounds": [
+          4.5e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -2e-05,
+          0.00032
+        ],
+        "waves": [
+          [
+            "I de alimentación",
+            "i(vvdd) -1 *",
+            "i(vvdd)"
+          ]
+        ],
+        "raw": "TB_ESTACIONARIO.raw",
+        "digital": false,
+        "box": [
+          715,
+          480,
+          1395,
+          793
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      427,
+      1405,
+      800
+    ],
+    "launcher": [
+      625,
+      460
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_ESTACIONARIO.sch",
+    "original_sha256": "564fd90d2adf1f46672919ff68ac8f050c81870908cd557e67a67d7069aeac73"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_CONSTANTE.sch": {
+    "number": 33,
+    "revision": "20261127T035756447924365Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Alimentación y salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "vdd",
+            "vdd",
+            "v(vdd)"
+          ],
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "TB_CONSTANTE.raw",
+        "digital": false,
+        "box": [
+          -10,
+          480,
+          670,
+          793
+        ]
+      },
+      {
+        "title": "Transitorio · Corriente de alimentación · Tiempo (s) / Corriente (A)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          5.5e-08
+        ],
+        "limits": [
+          -2e-05,
+          0.00032
+        ],
+        "waves": [
+          [
+            "I de alimentación",
+            "i(vvdd) -1 *",
+            "i(vvdd)"
+          ]
+        ],
+        "raw": "TB_CONSTANTE.raw",
+        "digital": false,
+        "box": [
+          715,
+          480,
+          1395,
+          793
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      427,
+      1405,
+      800
+    ],
+    "launcher": [
+      625,
+      460
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_CONSTANTE.sch",
+    "original_sha256": "e21d99469575968368e58fa604988279da588f39b317721e3f7978016993b608"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_RETARDOS.sch": {
+    "number": 33,
+    "revision": "20261127T035756447924365Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Entrada y excitación · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4e-08
+        ],
+        "limits": [
+          -0.3,
+          2.2
+        ],
+        "waves": [
+          [
+            "vin",
+            "vin",
+            "v(vin)"
+          ],
+          [
+            "vdrv",
+            "vdrv",
+            "v(vdrv)"
+          ],
+          [
+            "vgate",
+            "vgate",
+            "v(vgate)"
+          ]
+        ],
+        "raw": "TB_RETARDOS.raw",
+        "digital": false,
+        "box": [
+          -10,
+          500,
+          670,
+          813
+        ]
+      },
+      {
+        "title": "Transitorio · Recepción y salida · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          0,
+          1.4e-08
+        ],
+        "limits": [
+          -0.3,
+          2.2
+        ],
+        "waves": [
+          [
+            "vrx",
+            "vrx",
+            "v(vrx)"
+          ],
+          [
+            "vterm",
+            "vterm",
+            "v(vterm)"
+          ]
+        ],
+        "raw": "TB_RETARDOS.raw",
+        "digital": false,
+        "box": [
+          715,
+          500,
+          1395,
+          813
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      447,
+      1405,
+      820
+    ],
+    "launcher": [
+      625,
+      480
+    ],
+    "control": false,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_RETARDOS.sch",
+    "original_sha256": "25edced276359251c57d83d03791d6a842474690b431d172b0966640bbbac68c"
+  },
+  "01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_CARGA.sch": {
+    "number": 33,
+    "revision": "20261127T035756447924365Z_principal",
+    "groups": [
+      {
+        "title": "Transitorio · Carga 1 fF · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          4.8e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "carga_1f.raw",
+        "digital": false,
+        "box": [
+          -10,
+          640,
+          670,
+          953
+        ]
+      },
+      {
+        "title": "Transitorio · Carga 10 fF · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          4.8e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "carga_10f.raw",
+        "digital": false,
+        "box": [
+          715,
+          640,
+          1395,
+          953
+        ]
+      },
+      {
+        "title": "Transitorio · Carga 50 fF · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          4.8e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "carga_50f.raw",
+        "digital": false,
+        "box": [
+          -10,
+          940,
+          670,
+          1253
+        ]
+      },
+      {
+        "title": "Transitorio · Carga 100 fF · Tiempo (s) / Tensión (V)",
+        "analysis": "tran",
+        "bounds": [
+          4.8e-08,
+          5.5e-08
+        ],
+        "limits": [
+          -0.5,
+          2.3
+        ],
+        "waves": [
+          [
+            "out",
+            "out",
+            "v(out)"
+          ]
+        ],
+        "raw": "carga_100f.raw",
+        "digital": false,
+        "box": [
+          715,
+          940,
+          1395,
+          1253
+        ]
+      }
+    ],
+    "box": [
+      -22,
+      587,
+      1405,
+      1260
+    ],
+    "launcher": [
+      625,
+      620
+    ],
+    "control": true,
+    "historical": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_CARGA.sch",
+    "original_sha256": "fc181856ffa3f062ac23dcd72d4593a97c05d42de2e51336f63be0d8f93a7586"
+  }
+}

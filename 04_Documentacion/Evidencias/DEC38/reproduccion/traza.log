@@ -1,0 +1,110 @@
++ date -u +%FT%TZ
+2026-11-27T19:22:03Z
++ env -u DISPLAY xschem -x -v
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
++ ngspice -v
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
++ for cell in PREDEC_AB DEC38
++ env -u DISPLAY xschem -x -q -n -s --rcfile '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/diseno/xschemrc' --tcl 'set top_is_subckt 1' -o '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e' '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/diseno/PREDEC_AB.sch'
++ test -s PREDEC_AB.spice
++ for cell in PREDEC_AB DEC38
++ env -u DISPLAY xschem -x -q -n -s --rcfile '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/diseno/xschemrc' --tcl 'set top_is_subckt 1' -o '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e' '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/diseno/DEC38.sch'
++ test -s DEC38.spice
++ bash '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/electrica.sh' '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e' pre
+Ngspice DEC38_pre_dc exit=0
+Ngspice DEC38_pre_tran exit=0
++ /usr/bin/python3 -B '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/evaluar.py'
++ mkdir fisico
++ cd fisico
++ magicrc=/usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc
++ /usr/bin/python3 -B '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/fisico.py'
++ run_magic generar.log generar.tcl
++ local log=generar.log script=generar.tcl code
++ magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc generar.tcl
++ code=0
++ printf 'Magic %s exit=%s\n' generar.log 0
++ tee -a '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/codigos.txt'
+Magic generar.log exit=0
++ return 0
++ run_magic drc.log '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/drc.tcl'
++ local log=drc.log 'script=/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/drc.tcl' code
++ magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/drc.tcl'
++ code=0
++ printf 'Magic %s exit=%s\n' drc.log 0
++ tee -a '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/codigos.txt'
+Magic drc.log exit=0
++ return 0
++ for cell in INV AND2_COMPACT PREDEC_AB DEC38
++ grep -Fx 'DRC_COUNT INV 0' drc.log
+DRC_COUNT INV 0
++ for cell in INV AND2_COMPACT PREDEC_AB DEC38
++ grep -Fx 'DRC_COUNT AND2_COMPACT 0' drc.log
+DRC_COUNT AND2_COMPACT 0
++ for cell in INV AND2_COMPACT PREDEC_AB DEC38
++ grep -Fx 'DRC_COUNT PREDEC_AB 0' drc.log
+DRC_COUNT PREDEC_AB 0
++ for cell in INV AND2_COMPACT PREDEC_AB DEC38
++ grep -Fx 'DRC_COUNT DEC38 0' drc.log
+DRC_COUNT DEC38 0
++ for cell in PREDEC_AB DEC38
++ export TOP_CELL=PREDEC_AB
++ TOP_CELL=PREDEC_AB
++ run_magic PREDEC_AB_extract_lvs.log '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl'
++ local log=PREDEC_AB_extract_lvs.log 'script=/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl' code
++ magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl'
++ code=0
++ printf 'Magic %s exit=%s\n' PREDEC_AB_extract_lvs.log 0
++ tee -a '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/codigos.txt'
+Magic PREDEC_AB_extract_lvs.log exit=0
++ return 0
++ test -s PREDEC_AB_lvs.spice
++ for cell in PREDEC_AB DEC38
++ export TOP_CELL=DEC38
++ TOP_CELL=DEC38
++ run_magic DEC38_extract_lvs.log '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl'
++ local log=DEC38_extract_lvs.log 'script=/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl' code
++ magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_lvs.tcl'
++ code=0
++ printf 'Magic %s exit=%s\n' DEC38_extract_lvs.log 0
++ tee -a '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/codigos.txt'
+Magic DEC38_extract_lvs.log exit=0
++ return 0
++ test -s DEC38_lvs.spice
++ mkdir rc
++ cp -- AND2_COMPACT.mag DEC38.mag INV.mag PREDEC_AB.mag rc/
++ cd rc
++ run_magic extraer_rc.log '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_rc.tcl'
++ local log=extraer_rc.log 'script=/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_rc.tcl' code
++ magic -dnull -noconsole -rcfile /usr/local/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_rc.tcl'
++ code=0
++ printf 'Magic %s exit=%s\n' extraer_rc.log 0
++ tee -a '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/codigos.txt'
+Magic extraer_rc.log exit=0
++ return 0
++ cp DEC38_RC.spice '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e/DEC38_parasitos.spice'
++ cd '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e'
++ bash '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/electrica.sh' '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e' post
+Ngspice DEC38_post_dc exit=0
+Ngspice DEC38_post_tran exit=0
++ /usr/bin/python3 -B '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/evaluar.py' --post
++ bash '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/lvs_gds.sh' '/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/20261127T192203Z_DEC38_aXMi9e' fisico
+Netgen PREDEC_AB exit=0
+Final result: Circuits match uniquely.
+Netgen DEC38 exit=0
+Final result: Circuits match uniquely.
+Magic GDSII exit=0
++ date -u +%FT%TZ
+2026-11-27T19:24:06Z

@@ -1,0 +1,41 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@WINDOWS_HISTORICO@/AND2_SKY130/gds_check/roundtrip.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: AND2_COMPACT
+Reading "AND2_COMPACT".
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.820 x 2.130   (-0.740, -0.455), ( 2.080,  1.675)  6.007     
+lambda:   282.00 x 213.00  (-74.00, -45.50), ( 208.00,  167.50)  60066.00  
+internal:    564 x 426     (  -148, -91   ), (   416,  335  )  240264    
+BBOX=-148 -91 416 335
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+GDS_DRC_COUNT=0
+No errors found.
+GDS_DRC_DETAILS=
+Extracting AND2_COMPACT into AND2_COMPACT.ext:
+Processing AND2_COMPACT
+exttospice finished.
+ 
+GDS LVS passed
+GDS actual envelope um: -0.74 -0.475 2.08 1.675
+matplotlib None

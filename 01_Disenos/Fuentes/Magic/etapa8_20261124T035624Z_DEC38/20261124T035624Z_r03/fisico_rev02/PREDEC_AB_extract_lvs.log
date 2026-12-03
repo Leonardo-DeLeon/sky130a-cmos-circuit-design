@@ -1,0 +1,30 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa8_20261124T035624Z_DEC38/scripts/extraer_lvs.tcl" from command line.
+Cell PREDEC_AB read from current working directory
+The current style is "ngspice()".
+Cell AND2_COMPACT read from current working directory
+Cell INV read from current working directory
+Extracting AND2_COMPACT into AND2_COMPACT.ext:
+Processing AND2_COMPACT
+Extracting INV into INV.ext:
+Processing INV
+Extracting PREDEC_AB into PREDEC_AB.ext:
+Processing PREDEC_AB
+exttospice finished.

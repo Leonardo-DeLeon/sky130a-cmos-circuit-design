@@ -1,0 +1,150 @@
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/TB_DFF_MS.sch
+**.subckt TB_DFF_MS
+xDUT D CLK Q Qbar VDD 0 DFF_MS
+VD D 0 PWL(0 0 23.950000n 0 24.050000n 1.8 25.950000n 1.8 26.050000n 0 31.950000n 0 32.050000n 1.8 43.950000n 1.8 44.050000n 0
++ 45.950000n 0 46.050000n 1.8 51.950000n 1.8 52.050000n 0 63.950000n 0 64.050000n 1.8 65.950000n 1.8 66.050000n 0 71.950000n 0 72.050000n 1.8
++ 83.950000n 1.8 84.050000n 0 85.950000n 0 86.050000n 1.8 89.990000n 1.8 90.090000n 0 103.950000n 0 104.050000n 1.8 105.950000n 1.8
++ 106.050000n 0 111.950000n 0 112.050000n 1.8 123.950000n 1.8 124.050000n 0 125.950000n 0 126.050000n 1.8 131.950000n 1.8 132.050000n 0
++ 143.950000n 0 144.050000n 1.8 145.950000n 1.8 146.050000n 0 151.950000n 0 152.050000n 1.8 163.950000n 1.8 164.050000n 0 165.950000n 0
++ 166.050000n 1.8 173.950000n 1.8 174.050000n 0 175.950000n 0 176.050000n 1.8 183.950000n 1.8 184.050000n 0 185.950000n 0 186.050000n 1.8
++ 194.950000n 1.8 195.050000n 0)
+VCLK CLK 0 PWL(0 0 19.950000n 0 20.050000n 1.8 29.950000n 1.8 30.050000n 0 39.950000n 0 40.050000n 1.8 49.950000n 1.8 50.050000n 0
++ 59.950000n 0 60.050000n 1.8 69.950000n 1.8 70.050000n 0 79.950000n 0 80.050000n 1.8 89.950000n 1.8 90.050000n 0 99.950000n 0 100.050000n 1.8
++ 109.950000n 1.8 110.050000n 0 119.950000n 0 120.050000n 1.8 129.950000n 1.8 130.050000n 0 139.950000n 0 140.050000n 1.8 149.950000n 1.8
++ 150.050000n 0 159.950000n 0 160.050000n 1.8 169.950000n 1.8 170.050000n 0 179.950000n 0 180.050000n 1.8 189.950000n 1.8 190.050000n 0)
+VVDD VDD 0 1.8
+CQ Q 0 10f
+CQbar Qbar 0 10f
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options reltol=1e-5 abstol=1e-13 vntol=1e-7
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=13
+save v(d) v(clk) v(q) v(qbar)
+tran 0.005n 205n 0 0.005n
+wrdata ondas.tsv v(d) v(clk) v(q) v(qbar)
+quit
+.endc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  DFF_MS.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/DFF_MS.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/DFF_MS.sch
+.subckt DFF_MS D CLK Q Qbar VDD GND
+*.ipin D
+*.ipin CLK
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xClock1 CLK VDD GND DLY1 inver
+xClock2 DLY1 VDD GND DLY2 inver
+xClock3 DLY2 VDD GND DLY3 inver
+xClock4 DLY3 VDD GND DLY4 inver
+xClock5 DLY4 VDD GND DLY5 inver
+xClock6 DLY5 VDD GND DLY6 inver
+xEnableM CLK DLY6 EN_M VDD GND NOR2_COMPACT
+xEnableS CLK DLY6 EN_S VDD GND AND2_COMPACT
+xMaster D EN_M QM QMB VDD GND LATCH_D
+xSlave QM EN_S Q Qbar VDD GND LATCH_D
+.ends
+
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/inver.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  NOR2_COMPACT.sym # of pins=5
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/NOR2_COMPACT.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/NOR2_COMPACT.sch
+.subckt NOR2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 Z A GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 Z B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z B net1 VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  AND2_COMPACT.sym # of pins=5
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/AND2_COMPACT.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/AND2_COMPACT.sch
+.subckt AND2_COMPACT A B Z VDD GND
+*.ipin A
+*.ipin B
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 X A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 X B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM3 Z X VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM4 X A N GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM5 N B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM6 Z X GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  LATCH_D.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_D.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_D.sch
+.subckt LATCH_D D EN Q Qbar VDD GND
+*.ipin D
+*.ipin EN
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xNotD D VDD GND DB inver
+xGateS D EN S VDD GND AND2_COMPACT
+xGateR DB EN R VDD GND AND2_COMPACT
+xSR S R Q Qbar VDD GND LATCH_SR
+.ends
+
+
+* expanding   symbol:  LATCH_SR.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_SR.sym
+** sch_path: @MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/diseno/LATCH_SR.sch
+.subckt LATCH_SR S R Q Qbar VDD GND
+*.ipin S
+*.ipin R
+*.opin Q
+*.opin Qbar
+*.iopin VDD
+*.iopin GND
+xQ R Qbar Q VDD GND NOR2_COMPACT
+xQbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+
+.GLOBAL VDD
+.end

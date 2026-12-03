@@ -1,0 +1,17 @@
+* NGSPICE file created from XOR2_CMOS.ext - technology: sky130A
+
+.subckt XOR2_CMOS A VDD GND B Y
+X0 a_6660_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X1 a_12800_0# B GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X2 a_260_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X3 Y A a_12800_0# GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X4 Y a_3460_0# a_6660_0# VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X5 a_3460_0# B GND GND sky130_fd_pr__nfet_01v8 ad=1 pd=4 as=1 ps=4 w=1 l=0.3
+X6 a_3460_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X7 Y a_260_0# a_6660_0# VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X8 a_16000_0# a_3460_0# GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X9 a_6660_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X10 Y a_260_0# a_16000_0# GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X11 a_260_0# A GND GND sky130_fd_pr__nfet_01v8 ad=1 pd=4 as=1 ps=4 w=1 l=0.3
+.ends
+

@@ -1,0 +1,61 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa7_20261124T032409Z_MUX/scripts/extraer_rc.tcl" from command line.
+Cell MUX2 read from current working directory
+Cell NAND2 read from current working directory
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  37.630 x 18.000  (-10.930, -5.400), ( 26.700,  12.600)  677.340   
+lambda:   3763.00 x 1800.00  (-1093.00, -540.00), ( 2670.00,  1260.00)  6773400.00
+internal:   7526 x 3600    ( -2186, -1080 ), (  5340,  2520 )  27093600  
+The current style is "ngspice()".
+Extracting MUX2_RC into MUX2_RC.ext:
+Processing MUX2_RC
+Processing cell MUX2_RC for resistance extraction.
+Extracting x_lo.B
+Extracting x_y.A
+Extracting x_y.B
+Extracting GND
+Extracting VDD
+Extracting D0
+Extracting D1
+Extracting S
+Extracting Y
+Total Nets: 12
+Nets extracted: 9 (0.750000)
+Nets output: 2 (0.166667)
+Extracting x_lo.B
+Extracting x_y.A
+Extracting x_y.B
+Extracting a_680_n800#
+Extracting a_2550_n800#
+Extracting a_4420_n800#
+Extracting GND
+Extracting VDD
+Extracting D0
+Extracting D1
+Extracting S
+Extracting Y
+Total Nets: 12
+Nets extracted: 12 (1.000000)
+Nets output: 12 (1.000000)
+off
+exttospice finished.

@@ -1,0 +1,102 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa15_20261124T164531Z_DFF_MS/scripts/extraer_rc.tcl" from command line.
+Cell DFF_MS read from current working directory
+Cell INV read from current working directory
+Cell NOR2_COMPACT read from current working directory
+Cell AND2_COMPACT read from current working directory
+Cell LATCH_D read from current working directory
+Cell LATCH_SR read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  139.880 x 38.475  (-12.240, -2.575), ( 127.640,  35.900)  5381.883  
+lambda:   13988.00 x 3847.50  (-1224.00, -257.50), ( 12764.00,  3590.00)  53818832.00
+internal:  27976 x 7695    ( -2448, -515  ), ( 25528,  7180 )  215275320 
+The current style is "ngspice()".
+Extracting DFF_MS_RC into DFF_MS_RC.ext:
+Processing DFF_MS_RC
+Processing cell DFF_MS_RC for resistance extraction.
+Extracting DLY1
+Extracting DLY2
+Extracting DLY3
+Extracting DLY4
+Extracting DLY5
+Extracting DLY6
+Extracting EN_M
+Extracting EN_S
+Extracting Master.DB
+Extracting Master.S
+Extracting Master.R
+Extracting Master.Qbar
+Extracting QM
+Extracting Slave.DB
+Extracting Slave.S
+Extracting Slave.R
+Extracting GND
+Extracting VDD
+Extracting CLK
+Extracting D
+Extracting Qbar
+Extracting Q
+Total Nets: 37
+Nets extracted: 22 (0.594595)
+Nets output: 1 (0.027027)
+Extracting DLY1
+Extracting DLY2
+Extracting DLY3
+Extracting DLY4
+Extracting DLY5
+Extracting DLY6
+Extracting a_7700_0#
+Extracting a_6488_188#
+Extracting EN_M
+Extracting EN_S
+Extracting a_12450_0#
+Extracting Master.DB
+Extracting a_13750_0#
+Extracting Master.S
+Extracting Master.R
+Extracting Master.Qbar
+Extracting QM
+Extracting a_21050_0#
+Extracting Slave.DB
+Extracting a_22350_0#
+Extracting a_15288_188#
+Extracting a_16088_188#
+Extracting Slave.S
+Extracting Slave.R
+Extracting a_23888_188#
+Extracting a_24688_188#
+Extracting a_7788_0#
+Extracting a_12538_0#
+Extracting a_13838_0#
+Extracting a_21138_0#
+Extracting a_22438_0#
+Extracting GND
+Extracting VDD
+Extracting CLK
+Extracting D
+Extracting Qbar
+Extracting Q
+Total Nets: 37
+Nets extracted: 37 (1.000000)
+Nets output: 37 (1.000000)
+off
+exttospice finished.

@@ -1,0 +1,123 @@
+
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+Entrega definitiva · Operacional CMOS de dos etapas · revisión definitiva
+Revisión  20261127T032118198076986Z_principal
+Diseño  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE
+Resultados  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/20261127T032118198076986Z_principal
+Esquemático Xschem  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE.sch
+Layout Magic  @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/20261127T032118198076986Z_principal/fisico/OPAMP_2STAGE.mag
+Nominal. TT, 1.8 V, 27 °C. 100 fF en VOUT e IREF = 4 µA.
+Alcance. IREF externa. El margen RC baja a 58.04° con 1 pF. Ventana de seguidor de 0.870 a 1.315 V.
+79.879 dB y margen de fase 69.092° post-layout RC a 1.8 V, 27 °C, TT y 100 fF. Reposo, lazo, transitorios, DRC, LVS y reimportación verificados.
+
+=== 32 · Amplificador operacional CMOS [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Otras revisiones, variantes y subceldas ===
+  1) Variante didáctica · Operacional de una etapa · antecedente didáctico · Avance OPAMP_1STAGE
+  0) Volver
+Elige una opción: 
+Variante didáctica · Operacional de una etapa · antecedente didáctico
+Revisión  Avance OPAMP_1STAGE
+Diseño  @XSCHEM_HISTORICO@/Analogicos_SKY130/OPAMP_1STAGE
+Resultados  @XSCHEM_HISTORICO@/Analogicos_SKY130/OPAMP_1STAGE
+Esquemático Xschem  @XSCHEM_HISTORICO@/Analogicos_SKY130/OPAMP_1STAGE/OPAMP_1STAGE.sch
+Condiciones del banco histórico en el informe de la variante.
+Alcance. Antecedente de una etapa con caracterización esquemática.
+Antecedente histórico con caracterización nominal en lazo abierto. La revisión oficial de dos etapas se consulta en la segunda variante.
+
+=== 32 · Amplificador operacional CMOS [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  5) Comparativas, mediciones y caracterización complementaria
+ 11) Informes, limitaciones e incidencias
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+  0) Regresar
+Elige una opción: 
+=== Otras revisiones, variantes y subceldas ===
+  1) Variante didáctica · Operacional de una etapa · antecedente didáctico · Avance OPAMP_1STAGE
+  0) Volver
+Elige una opción: 
+=== 32 · Amplificador operacional CMOS [COMPLETA] ===
+  1) Abrir esquemático en Xschem
+  2) Abrir testbench Xschem de esta revisión
+  3) Consultar resultados pre-layout
+  4) Consultar resultados post-layout
+  5) Comparativas, mediciones y caracterización complementaria
+  6) Abrir layout en Magic
+  7) Abrir GDSII en KLayout
+  8) Consultar DRC
+  9) Consultar LVS
+ 10) Consultar extracción · C, RC distribuida y dispositivos para LVS
+ 11) Informes, limitaciones e incidencias
+ 12) Consultar matriz de cumplimiento
+ 13) Consultar evidencias de los ocho pasos del PDF
+ 14) Abrir carpeta de resultados
+ 15) Reproducir verificaciones con confirmación explícita
+ 16) Consultar inventario y archivos faltantes
+ 18) Símbolos, bancos SPICE y dependencias
+ 19) Consultar capturas físicas e inspección KLayout
+ 20) Otras revisiones, variantes y subceldas
+  0) Regresar
+Elige una opción: 
+=== Circuitos analógicos CMOS ===
+ 27) Inversor como amplificador [COMPLETA]
+ 28) Amplificador CMOS de fuente común [COMPLETA]
+ 29) Seguidor de fuente [COMPLETA]
+ 30) Espejo de corriente [COMPLETA]
+ 31) Fuente de corriente CMOS [COMPLETA]
+ 32) Amplificador operacional CMOS [COMPLETA]
+ 33) Oscilador en anillo [COMPLETA]
+  0) Regresar
+Elige una opción: 
+=== Circuitos SKY130A ===
+  1) Compuertas lógicas CMOS
+  2) Circuitos combinacionales
+  3) Circuitos secuenciales
+  4) Circuitos analógicos CMOS
+  5) Actividades parciales y pendientes
+  6) Estado y documentación general
+  0) Salir
+Elige una opción: 

@@ -1,0 +1,37 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/scripts/reimportar.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: CS_TRIODE_LOAD
+Reading "CS_TRIODE_LOAD".
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   3.700 x 15.650  (-1.775, -0.750), ( 1.925,  14.900)  57.905    
+lambda:   370.00 x 1565.00  (-177.50, -75.00), ( 192.50,  1490.00)  579050.00 
+internal:    740 x 3130    (  -355, -150  ), (   385,  2980 )  2316200   
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT GDS_CS_TRIODE_LOAD 0
+No errors found.
+DRC_DETAILS GDS_CS_TRIODE_LOAD 
+Extracting CS_TRIODE_LOAD into CS_TRIODE_LOAD.ext:
+Processing CS_TRIODE_LOAD
+exttospice finished.

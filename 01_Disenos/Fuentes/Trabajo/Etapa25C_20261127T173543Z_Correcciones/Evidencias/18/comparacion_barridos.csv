@@ -1,0 +1,9 @@
+suite,captured,tested_min_ns,tested_max_ns,pre_fail_ns,pre_pass_ns,post_fail_ns,post_pass_ns,delta_pass_ns,nonmonotone_pre,nonmonotone_post
+high,0,0.15,8,0.3,0.4,2,2.5,2.1,False,False
+high,1,0.15,8,0.3,0.4,2,2.5,2.1,False,False
+hold,0,-1,2,-0.05,-0.025,-0.5,-0.4,-0.375,False,False
+hold,1,-1,2,-0.075,-0.05,-0.4,-0.3,-0.25,False,False
+low,0,0.15,8,0.3,0.4,2,2.5,2.1,False,False
+low,1,0.15,8,0.3,0.4,2,2.5,2.1,False,False
+setup,0,-1,3,0.05,0.075,0.3,0.4,0.325,False,False
+setup,1,-1,3,0.025,0.05,0.4,0.5,0.45,False,False

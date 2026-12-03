@@ -1,0 +1,101 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/TB_MUX4.sch
+**.subckt TB_MUX4
+xDUT D0 D1 D2 D3 S0 S1 Y VDD 0 MUX4
+Vsupply VDD 0 1.8
+VD0 D0 0 PWL(0 0 12n 0 12.15n 1.8 36n 1.8 36.15n 0 60n 0 60.15n 1.8 84n 1.8 84.15n 0 108n 0 108.15n 1.8 132n 1.8 132.15n 0 156n 0
++ 156.15n 1.8 180n 1.8 180.15n 0 204n 0 204.15n 1.8 228n 1.8 228.15n 0 252n 0 252.15n 1.8 276n 1.8 276.15n 0 300n 0 300.15n 1.8 324n 1.8
++ 324.15n 0 348n 0 348.15n 1.8 372n 1.8 372.15n 0 396n 0 396.15n 1.8 420n 1.8 420.15n 0 444n 0 444.15n 1.8 468n 1.8 468.15n 0 492n 0
++ 492.15n 1.8 516n 1.8 516.15n 0 540n 0 540.15n 1.8 564n 1.8 564.15n 0 588n 0 588.15n 1.8 612n 1.8 612.15n 0 636n 0 636.15n 1.8 660n 1.8
++ 660.15n 0 684n 0 684.15n 1.8 708n 1.8 708.15n 0 732n 0 732.15n 1.8 756n 1.8 756.15n 0 780n 0 780.15n 1.8 792n 1.8 792.15n 0 )
+VD1 D1 0 PWL(0 0 24n 0 24.15n 1.8 72n 1.8 72.15n 0 120n 0 120.15n 1.8 168n 1.8 168.15n 0 216n 0 216.15n 1.8 264n 1.8 264.15n 0
++ 312n 0 312.15n 1.8 360n 1.8 360.15n 0 408n 0 408.15n 1.8 456n 1.8 456.15n 0 504n 0 504.15n 1.8 552n 1.8 552.15n 0 600n 0 600.15n 1.8
++ 648n 1.8 648.15n 0 696n 0 696.15n 1.8 744n 1.8 744.15n 0 816n 0 816.15n 1.8 828n 1.8 828.15n 0 912n 0 912.15n 1.8 )
+VD2 D2 0 PWL(0 0 48n 0 48.15n 1.8 144n 1.8 144.15n 0 240n 0 240.15n 1.8 336n 1.8 336.15n 0 432n 0 432.15n 1.8 528n 1.8 528.15n 0
++ 624n 0 624.15n 1.8 720n 1.8 720.15n 0 852n 0 852.15n 1.8 864n 1.8 864.15n 0 912n 0 912.15n 1.8 )
+VD3 D3 0 PWL(0 0 96n 0 96.15n 1.8 288n 1.8 288.15n 0 480n 0 480.15n 1.8 672n 1.8 672.15n 0 888n 0 888.15n 1.8 900n 1.8 900.15n 0 )
+VS0 S0 0 PWL(0 0 192n 0 192.15n 1.8 576n 1.8 576.15n 0 804n 0 804.15n 1.8 840n 1.8 840.15n 0 876n 0 876.15n 1.8 912n 1.8 912.15n 0
++ 924n 0 924.15n 1.8 948n 1.8 948.15n 0 )
+VS1 S1 0 PWL(0 0 384n 0 384.15n 1.8 768n 1.8 768.15n 0 840n 0 840.15n 1.8 912n 1.8 912.15n 0 936n 0 936.15n 1.8 960n 1.8 960.15n 0
++ )
+C_Y Y 0 10f
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.tran 20p 972n 0 20p
+.save v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y) v(VDD) i(Vsupply)
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  MUX4.sym # of pins=9
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/MUX4.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/MUX4.sch
+.subckt MUX4 D0 D1 D2 D3 S0 S1 Y VDD GND
+*.ipin D0
+*.ipin D1
+*.ipin D2
+*.ipin D3
+*.ipin S0
+*.ipin S1
+*.opin Y
+*.iopin VDD
+*.iopin GND
+x_01 D0 D1 S0 Y01 VDD GND MUX2
+x_23 D2 D3 S0 Y23 VDD GND MUX2
+x_y Y01 Y23 S1 Y VDD GND MUX2
+.ends
+
+
+* expanding   symbol:  MUX2.sym # of pins=6
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/MUX2.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/MUX2.sch
+.subckt MUX2 D0 D1 S Y VDD GND
+*.ipin D0
+*.ipin D1
+*.ipin S
+*.opin Y
+*.iopin VDD
+*.iopin GND
+x_inv S VDD GND SN inver
+x_lo D0 SN VDD GND N0 NAND
+x_hi D1 S VDD GND N1 NAND
+x_y N0 N1 VDD GND Y NAND
+.ends
+
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+
+* expanding   symbol:  NAND.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/NAND.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Corridas/10_MUX4_20261127T164950940499Z/NAND.sch
+.subckt NAND A B VDD GND Z
+*.ipin B
+*.ipin A
+*.opin Z
+*.ipin VDD
+*.ipin GND
+XM1 Z A net1 GND sky130_fd_pr__nfet_01v8 L=0.3 W=3 nf=1 ad=0.87 as=0.87 pd=6.58 ps=6.58 nrd=0.0966666666666667
++ nrs=0.0966666666666667 sa=0 sb=0 sd=0 mult=1
+XM2 net1 B GND GND sky130_fd_pr__nfet_01v8 L=0.3 W=3 nf=1 ad=0.87 as=0.87 pd=6.58 ps=6.58 nrd=0.0966666666666667
++ nrs=0.0966666666666667 sa=0 sb=0 sd=0 mult=1
+XM3 Z A VDD VDD sky130_fd_pr__pfet_01v8 L=0.3 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0 mult=1
+XM4 Z B VDD VDD sky130_fd_pr__pfet_01v8 L=0.3 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.GLOBAL VDD
+.end

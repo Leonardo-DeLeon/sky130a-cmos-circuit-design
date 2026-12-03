@@ -1,0 +1,9 @@
+* NGSPICE file created from NOR2_COMPACT.ext - technology: sky130A
+
+.subckt NOR2_COMPACT A B Z VDD GND
+X0 a_88_188# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 Z B a_88_188# VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X2 Z A GND GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 GND B Z GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+

@@ -1,0 +1,25 @@
+{
+  "pre": {
+    "puntos_principal": 268,
+    "puntos_repetidos": 24,
+    "clasificaciones_iguales": true,
+    "max_delta_nominal_ps": 0.0,
+    "max_delta_rutas_ps": 0.0,
+    "max_delta_toggle_ps": 0.0,
+    "max_delta_fases_ps": 0.0
+  },
+  "post": {
+    "puntos_principal": 268,
+    "puntos_repetidos": 24,
+    "clasificaciones_iguales": true,
+    "max_delta_nominal_ps": 5.6843418860808015e-11,
+    "max_delta_rutas_ps": 7.318590178329032e-10,
+    "max_delta_toggle_ps": 0.0019448699504209799,
+    "max_delta_fases_ps": 5.115907697472721e-10
+  },
+  "max_delta_rc_capacitancia_ff": 0.0,
+  "drc_por_corrida": 0,
+  "lvs_por_corrida": "coincidencia única",
+  "gds_hash_geometrico": "86a1ef715c0c4c87ef8e55283435ef22ae739b4d3b542b80a35012c76ea324c8",
+  "klayout_por_corrida": "86 MOS y siete puertos"
+}

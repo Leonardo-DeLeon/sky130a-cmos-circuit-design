@@ -1,0 +1,138 @@
+{
+  "principal": "20261124T065918Z_principal",
+  "reproduccion": "20261124T065936Z_reproduccion",
+  "identicos": [
+    "LATCH_SR.spice",
+    "TB_LATCH_SR.spice",
+    "fisico/LATCH_SR.mag",
+    "fisico/NOR2_COMPACT.mag",
+    "fisico/LATCH_SR_lvs.spice",
+    "pre/ondas.tsv",
+    "pre/dc.tsv",
+    "pre/ventanas.csv"
+  ],
+  "gds": {
+    "principal": "8763a803e9075b1723d2e43643caebcc7e2c82a38c43aeba8c6ca6ec248234e4",
+    "reproduccion": "e8f127512980db0cf46fdb02e9810aa603525a05557aab5582f354cd3562c835",
+    "contenido_sin_fechas_identico": true,
+    "sha256_contenido_sin_fechas": "3017ec34689072d77e9d1417833ea6856280853ead542f647bc64bcd05398bba",
+    "fechas_BGNLIB_BGNSTR_principal": {
+      "6": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        23,
+        23,
+        59,
+        55
+      ],
+      "66": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        23,
+        23,
+        59,
+        55
+      ],
+      "3956": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        23,
+        23,
+        59,
+        55
+      ]
+    },
+    "fechas_BGNLIB_BGNSTR_reproduccion": {
+      "6": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        24,
+        0,
+        0,
+        13
+      ],
+      "66": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        24,
+        0,
+        0,
+        13
+      ],
+      "3956": [
+        69,
+        12,
+        31,
+        18,
+        0,
+        0,
+        126,
+        11,
+        24,
+        0,
+        0,
+        13
+      ]
+    }
+  },
+  "extraccion_RC": {
+    "mismo_multiconjunto_de_capacitores": true,
+    "orden_de_capacitores_identico": false
+  },
+  "ondas": {
+    "pre": {
+      "muestras": 127700,
+      "max_delta_t_s": 0.0,
+      "arranque_sin_mando": {
+        "max_delta_V": 0.0,
+        "tiempo_ns": null
+      },
+      "secuencia_desde_RESET": {
+        "max_delta_V": 0.0,
+        "tiempo_ns": null
+      }
+    },
+    "post": {
+      "muestras": 127702,
+      "max_delta_t_s": 6.098637220230962e-20,
+      "arranque_sin_mando": {
+        "max_delta_V": 0.0017956073980082976,
+        "tiempo_ns": 5.0856000000000146
+      },
+      "secuencia_desde_RESET": {
+        "max_delta_V": 4.3452796916199077e-10,
+        "tiempo_ns": 2040.0440467429203
+      }
+    }
+  }
+}

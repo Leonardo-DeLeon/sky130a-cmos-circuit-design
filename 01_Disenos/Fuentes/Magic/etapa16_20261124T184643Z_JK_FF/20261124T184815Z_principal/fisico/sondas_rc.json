@@ -1,0 +1,13 @@
+{
+  "d": "d_jk",
+  "kb": "kb",
+  "a": "j_qbar",
+  "b": "kb_q",
+  "em": "state.en_m",
+  "es": "state.en_s",
+  "qm": "state.qm",
+  "sm": "state.master.s",
+  "rm": "state.master.r",
+  "ss": "state.slave.s",
+  "rs": "state.slave.r"
+}

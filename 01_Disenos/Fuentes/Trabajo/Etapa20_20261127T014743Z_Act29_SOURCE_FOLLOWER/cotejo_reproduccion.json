@@ -1,0 +1,37 @@
+{
+  "principal": "20261127T015532237141882Z_principal",
+  "reproduccion": "20261127T015538788399535Z_reproduccion",
+  "cotejos_electricos": 748,
+  "cotejos_fisicos": {
+    "top": true,
+    "celdas": true,
+    "capas": true,
+    "canales_W_L_um": true,
+    "taps": true,
+    "puertos": true,
+    "sha256_geometria": true,
+    "orden_esquematico": true,
+    "orden_rc": true,
+    "dispositivos_DGSB": true,
+    "permutaciones_rc_por_puerta": true
+  },
+  "gds_identico_binario": false,
+  "rc_identico_binario": false,
+  "gds_sha256": [
+    "7831b6dfe47ee5f6975c44013986e430968bf671c84031ec1307d1cf581b6e68",
+    "4ad8acd7f73a32e32183b9250cd70a0875133cdac342972357342a21f144bb4a"
+  ],
+  "rc_sha256": [
+    "5225c4dd48e1c5707101f675cda1b6915702d4e5e1c3c97ea824462ed2637e8c",
+    "16b03fde26df71f1b1418cdebe25ff9c465eb9e60605f3279746874b2fc5ae94"
+  ],
+  "resistores": [
+    166,
+    167
+  ],
+  "capacitores": [
+    14,
+    14
+  ],
+  "cumple": true
+}

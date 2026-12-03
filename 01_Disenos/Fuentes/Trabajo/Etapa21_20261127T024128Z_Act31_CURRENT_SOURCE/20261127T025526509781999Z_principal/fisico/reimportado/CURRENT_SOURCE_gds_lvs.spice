@@ -1,0 +1,6 @@
+* NGSPICE file created from CURRENT_SOURCE.ext - technology: sky130A
+
+.subckt CURRENT_SOURCE VBIAS VOUT VDD GND
+X0 VDD VBIAS VOUT VDD sky130_fd_pr__pfet_01v8 ad=4 pd=17 as=4 ps=17 w=8 l=2
+.ends
+

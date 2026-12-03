@@ -1,0 +1,34 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: half adder pre, 10 ff por salida
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.x_sum.an                              1.8
+a                                            0
+xdut.x_sum.bn                              1.8
+b                                            0
+xdut.x_sum.p                               1.8
+s                                  4.51061e-09
+xdut.x_sum.n                       1.73956e-09
+xdut.x_sum.m                        2.2553e-09
+xdut.x_carry.x                             1.8
+c                                  3.05609e-08
+xdut.x_carry.n                       0.0112181
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                        -2.5524e-11
+
+ Reference value :  0.00000e+00 Reference value :  4.57140e-09 Reference value :  1.06925e-08 Reference value :  1.69675e-08 Reference value :  2.33675e-08 Reference value :  2.92125e-08 Reference value :  3.47825e-08 Reference value :  4.14175e-08 Reference value :  4.75375e-08 Reference value :  5.43375e-08 Reference value :  6.08825e-08 Reference value :  6.68325e-08 Reference value :  7.20425e-08 Reference value :  7.75525e-08 Reference value :  8.32675e-08 Reference value :  8.90925e-08 Reference value :  9.55075e-08 Reference value :  1.02143e-07 Reference value :  1.07783e-07 Reference value :  1.14073e-07 Reference value :  1.20418e-07 Reference value :  1.26123e-07 Reference value :  1.32298e-07 Reference value :  1.38243e-07 Reference value :  1.44368e-07 Reference value :  1.51223e-07 Reference value :  1.58298e-07 Reference value :  1.65038e-07 Reference value :  1.71368e-07 Reference value :  1.76363e-07 Reference value :  1.82973e-07 Reference value :  1.89713e-07 Reference value :  1.96863e-07 Reference value :  2.03163e-07 Reference value :  2.09173e-07 Reference value :  2.15783e-07 Reference value :  2.21103e-07 Reference value :  2.26803e-07 Reference value :  2.32433e-07 Reference value :  2.39488e-07 Reference value :  2.45947e-07 Reference value :  2.52812e-07 Reference value :  2.60117e-07 Reference value :  2.66352e-07 Reference value :  2.73427e-07 Reference value :  2.79282e-07 Reference value :  2.85322e-07 Reference value :  2.92562e-07 Reference value :  2.99552e-07 Reference value :  3.06907e-07 Reference value :  3.12782e-07 Reference value :  3.17782e-07
+No. of Data Rows : 64266
+ngspice-47 done

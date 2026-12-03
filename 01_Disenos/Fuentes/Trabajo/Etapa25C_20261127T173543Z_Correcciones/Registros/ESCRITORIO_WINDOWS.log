@@ -1,0 +1,5 @@
+$ ['/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/powershell.exe', '-NoProfile', '-NonInteractive', '-Command', '[Environment]::GetFolderPath([Environment+SpecialFolder]::DesktopDirectory)']
+Código 0
+@WINDOWS_HISTORICO@/OneDrive\Escritorio
+
+Ruta WSL @WINDOWS_HISTORICO@/OneDrive/Escritorio

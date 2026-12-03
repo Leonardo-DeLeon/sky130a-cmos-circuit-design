@@ -1,0 +1,36 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/TB_INV_AMP.sch
+**.subckt TB_INV_AMP
+xDUT VIN VDD 0 VOUT inver
+VVDD VDD 0 1.8
+VIN VIN 0 DC 'VB' AC 'VAC' SIN('VB' 'VA' 'FTR')
+CLOAD VOUT 0 'CL'
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options reltol=1e-7 abstol=1e-15 vntol=1e-9
+.param VB=0.8191 VAC=1 VA=0.001 FTR=1e6 CL=10f
+.op
+.dc VIN 0 1.8 0.0001
+.ac dec 100 1k 100G
+.tran 1n 8u 0 1n
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/diseno/inver.sch
+.subckt inver input VDD GND out
+*.ipin input
+*.opin out
+*.iopin VDD
+*.iopin GND
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.GLOBAL VDD
+.end

@@ -1,0 +1,37 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@WINDOWS_HISTORICO@/nor_work/gds_check/roundtrip.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: NOR2_COMPACT
+Reading "NOR2_COMPACT".
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.130 x 2.055   (-0.740, -0.455), ( 1.390,  1.600)  4.377     
+lambda:   213.00 x 205.50  (-74.00, -45.50), ( 139.00,  160.00)  43771.50  
+internal:    426 x 411     (  -148, -91   ), (   278,  320  )  175086    
+BBOX=-148 -91 278 320
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+GDS_DRC_COUNT=0
+No errors found.
+GDS_DRC_DETAILS=
+Extracting NOR2_COMPACT into NOR2_COMPACT.ext:
+Processing NOR2_COMPACT
+exttospice finished.

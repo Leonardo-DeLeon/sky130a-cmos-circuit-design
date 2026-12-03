@@ -1,0 +1,38 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@WINDOWS_HISTORICO@/XOR_SKY130/XOR2_CMOS_verify.tcl" from command line.
+Cell XOR2_CMOS read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  92.750 x 16.250  (-0.850, -11.400), ( 91.900,  4.850)  1507.188  
+lambda:   9275.00 x 1625.00  (-85.00, -1140.00), ( 9190.00,  485.00)  15071875.00
+internal:  18550 x 3250    (  -170, -2280 ), ( 18380,  970  )  60287500  
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT=0
+No errors found.
+DRC_DETAILS=
+BBOX=-170 -2280 18380 970
+Extracting XOR2_CMOS into XOR2_CMOS.ext:
+Processing XOR2_CMOS
+exttospice finished.
+exttospice finished.
+   Generating output for cell XOR2_CMOS
+"XOR2_CMOS" has a zero timestamp; it should be written out
+    to establish a correct timestamp.

@@ -1,0 +1,3316 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.x1.msky130_fd_ m.xdut.x0.msky130_fd_
+      model xdut.x1:sky130_fd_pr_ xdut.x0:sky130_fd_pr_
+          l                 1e-06                 1e-06
+          w                 1e-05              2.35e-06
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad                 5e-12             1.175e-12
+         as                 5e-12             1.175e-12
+         pd               2.1e-05               5.7e-06
+         ps               2.1e-05               5.7e-06
+        nrd                     0                     0
+        nrs                     0                     0
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs           9.75754e-05           1.71525e-05
+         gm           0.000418983            5.7584e-05
+        gds           1.80766e-06           5.86177e-05
+      vdsat              0.152301              0.702189
+        vth              0.576743              0.996323
+         id           3.66976e-05            3.6698e-05
+        ibd          -1.41322e-12          -3.97097e-13
+        ibs          -6.41003e-16          -5.40059e-15
+        gbd                 1e-12                 1e-12
+        gbs           1.41505e-12           1.04587e-12
+       isub           4.13856e-10           7.15012e-26
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs          -0.000452083           -0.00514645
+        vgs              0.733747               1.79485
+        vds               1.39871              0.390079
+        cgg           5.38024e-14           1.63933e-14
+        cgs          -4.77947e-14          -1.23398e-14
+        cgd          -3.81014e-18          -4.26598e-15
+        cbg          -9.36404e-15          -7.83453e-16
+        cbd          -2.13622e-18          -2.28733e-15
+        cbs          -8.51123e-15          -4.81812e-16
+        cdg          -1.77811e-14          -7.48639e-15
+        cdd           4.73604e-18           4.75864e-15
+        cds           2.25278e-14           4.45869e-15
+        csg          -2.66573e-14          -8.12348e-15
+        csd           1.21033e-18           1.79467e-15
+        css           3.37781e-14           8.36295e-15
+        cgb          -6.00395e-15           2.12483e-16
+        cdb          -4.75142e-15          -1.73094e-15
+        csb          -7.12205e-15          -2.03414e-15
+        cbb           1.78774e-14           3.55259e-15
+      capbd           5.73838e-15           1.47502e-15
+      capbs           9.46652e-15           1.75202e-15
+         qg           4.72592e-14           1.89474e-14
+         qb          -3.26337e-14          -7.75961e-15
+         qd          -5.85167e-15          -4.79932e-15
+         qs          -8.77379e-15           -6.3885e-15
+       qinv                     0                     0
+       qdef                     0                    -0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff              0.148826              0.798502
+     vdseff               0.15109              0.378393
+       cgso           2.46313e-15           1.73984e-16
+       cgdo           2.46313e-15           1.73979e-16
+       cgbo           9.80242e-20                     0
+       weff           9.95628e-06           2.33539e-06
+       leff           9.76136e-07           1.02799e-06
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v               1.39956
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                 vbias                   vin                  vvdd
+         dc                     0                0.7342                   1.8
+      acmag                     0                     1                     0
+      pulse                     -                     -                     -
+        sin                     -                0.7342                     -
+                                                 0.0001                      
+                                                  1e+06                      
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i                     0                     0           -3.6698e-05
+          p                     0                     0          -6.60564e-05
+
+binary raw file "op.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_10f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "ac_50f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 801
+binary raw file "ac_100f.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  1.00000e+03
+No. of Data Rows : 801
+binary raw file "rout.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  4.48280e-07 Reference value :  4.68280e-07 Reference value :  4.73280e-07 Reference value :  5.09280e-07 Reference value :  5.59280e-07 Reference value :  6.28280e-07 Reference value :  7.29280e-07 Reference value :  7.36280e-07 Reference value :  8.47280e-07 Reference value :  9.57280e-07 Reference value :  1.10528e-06 Reference value :  1.72228e-06 Reference value :  2.49628e-06 Reference value :  2.82428e-06 Reference value :  3.64728e-06 Reference value :  4.39428e-06 Reference value :  4.99328e-06 Reference value :  5.74928e-06 Reference value :  6.34628e-06 Reference value :  6.83828e-06 Reference value :  6.95528e-06 Reference value :  7.08728e-06 Reference value :  7.09028e-06 Reference value :  7.09328e-06 Reference value :  7.27528e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.1mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  9.06280e-07 Reference value :  1.59728e-06 Reference value :  2.46528e-06 Reference value :  3.20628e-06 Reference value :  3.64728e-06 Reference value :  4.16028e-06 Reference value :  4.30028e-06 Reference value :  4.65228e-06 Reference value :  5.73128e-06 Reference value :  6.40128e-06 Reference value :  6.40428e-06 Reference value :  6.91928e-06 Reference value :  7.54328e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.25mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  3.77280e-07 Reference value :  3.80280e-07 Reference value :  1.05528e-06 Reference value :  1.98328e-06 Reference value :  3.00628e-06 Reference value :  3.70528e-06 Reference value :  4.37728e-06 Reference value :  5.11228e-06 Reference value :  5.57928e-06 Reference value :  5.81928e-06 Reference value :  6.07628e-06 Reference value :  6.88328e-06 Reference value :  7.73828e-06
+No. of Data Rows : 8008
+binary raw file "tran_0.5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  5.52280e-07 Reference value :  1.15728e-06 Reference value :  1.72728e-06 Reference value :  2.45328e-06 Reference value :  3.27328e-06 Reference value :  3.90928e-06 Reference value :  4.50728e-06 Reference value :  5.08128e-06 Reference value :  5.81928e-06 Reference value :  6.50528e-06 Reference value :  7.24028e-06 Reference value :  7.89628e-06
+No. of Data Rows : 8008
+binary raw file "tran_1mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  8.41405e-08 Reference value :  8.74141e-07 Reference value :  1.31814e-06 Reference value :  1.74414e-06 Reference value :  2.17014e-06 Reference value :  2.73714e-06 Reference value :  3.53814e-06 Reference value :  4.58414e-06 Reference value :  5.49814e-06 Reference value :  6.36314e-06 Reference value :  6.81814e-06 Reference value :  7.21614e-06 Reference value :  7.57414e-06
+No. of Data Rows : 8008
+binary raw file "tran_2mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  6.81983e-07 Reference value :  1.22398e-06 Reference value :  1.72098e-06 Reference value :  2.12098e-06 Reference value :  2.24498e-06 Reference value :  2.24798e-06 Reference value :  2.25098e-06 Reference value :  2.88698e-06 Reference value :  3.57798e-06 Reference value :  4.35098e-06 Reference value :  5.03498e-06 Reference value :  5.66098e-06 Reference value :  6.48498e-06 Reference value :  7.14298e-06 Reference value :  7.74798e-06
+No. of Data Rows : 8009
+binary raw file "tran_3mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  4.50841e-07 Reference value :  9.90841e-07 Reference value :  1.67284e-06 Reference value :  2.48484e-06 Reference value :  3.11584e-06 Reference value :  3.81384e-06 Reference value :  4.47384e-06 Reference value :  4.97984e-06 Reference value :  5.46284e-06 Reference value :  5.70684e-06 Reference value :  6.01184e-06 Reference value :  6.52384e-06 Reference value :  6.84484e-06 Reference value :  7.18184e-06 Reference value :  7.46684e-06 Reference value :  7.51384e-06 Reference value :  7.51684e-06 Reference value :  7.56884e-06 Reference value :  7.59784e-06 Reference value :  7.63984e-06 Reference value :  7.64284e-06 Reference value :  7.66884e-06 Reference value :  7.67184e-06 Reference value :  7.69984e-06 Reference value :  7.70584e-06 Reference value :  7.70784e-06 Reference value :  7.71084e-06 Reference value :  7.71884e-06 Reference value :  7.73284e-06 Reference value :  7.73584e-06 Reference value :  7.73784e-06 Reference value :  7.73984e-06 Reference value :  7.74184e-06 Reference value :  7.74384e-06 Reference value :  7.74584e-06 Reference value :  7.74884e-06 Reference value :  7.74984e-06 Reference value :  7.75184e-06 Reference value :  7.76484e-06 Reference value :  7.76684e-06 Reference value :  7.77484e-06 Reference value :  7.77784e-06 Reference value :  7.77984e-06 Reference value :  7.78184e-06 Reference value :  7.78384e-06 Reference value :  7.81584e-06 Reference value :  7.81884e-06 Reference value :  7.82384e-06 Reference value :  7.82584e-06 Reference value :  7.82884e-06 Reference value :  7.84084e-06 Reference value :  7.84284e-06 Reference value :  7.85284e-06 Reference value :  7.85884e-06 Reference value :  7.86284e-06 Reference value :  7.88784e-06 Reference value :  7.92784e-06 Reference value :  7.96784e-06 Reference value :  7.96984e-06 Reference value :  7.97284e-06 Reference value :  7.98284e-06 Reference value :  7.98484e-06 Reference value :  7.98784e-06 Reference value :  7.98984e-06 Reference value :  7.99184e-06 Reference value :  7.99384e-06 Reference value :  7.99584e-06 Reference value :  7.99784e-06
+No. of Data Rows : 8009
+binary raw file "tran_4mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  2.00000e-11 Reference value :  3.76271e-08 Reference value :  4.56271e-08 Reference value :  4.86271e-08 Reference value :  5.06271e-08 Reference value :  6.06271e-08 Reference value :  6.26271e-08 Reference value :  6.46271e-08 Reference value :  6.66271e-08 Reference value :  7.26271e-08 Reference value :  7.56271e-08 Reference value :  9.56271e-08 Reference value :  9.96271e-08 Reference value :  1.02627e-07 Reference value :  1.19627e-07 Reference value :  1.31627e-07 Reference value :  1.58627e-07 Reference value :  1.60627e-07 Reference value :  1.80627e-07 Reference value :  2.02627e-07 Reference value :  2.28627e-07 Reference value :  2.52627e-07 Reference value :  2.54627e-07 Reference value :  2.56627e-07 Reference value :  2.59627e-07 Reference value :  2.62627e-07 Reference value :  3.12627e-07 Reference value :  3.14627e-07 Reference value :  3.17627e-07 Reference value :  3.19627e-07 Reference value :  3.21627e-07 Reference value :  3.23627e-07 Reference value :  3.26627e-07 Reference value :  3.28627e-07 Reference value :  3.30627e-07 Reference value :  4.13627e-07 Reference value :  4.21627e-07 Reference value :  4.24627e-07 Reference value :  4.63627e-07 Reference value :  4.84627e-07 Reference value :  5.12627e-07 Reference value :  5.13627e-07 Reference value :  5.16627e-07 Reference value :  5.19627e-07 Reference value :  5.21627e-07 Reference value :  5.60627e-07 Reference value :  5.72627e-07 Reference value :  6.00627e-07 Reference value :  6.19627e-07 Reference value :  6.47627e-07 Reference value :  6.57627e-07 Reference value :  6.80627e-07 Reference value :  6.85627e-07 Reference value :  6.87627e-07 Reference value :  6.90627e-07 Reference value :  6.93627e-07 Reference value :  6.96627e-07 Reference value :  6.98627e-07 Reference value :  7.03627e-07 Reference value :  7.36627e-07 Reference value :  7.40627e-07 Reference value :  7.84627e-07 Reference value :  7.86627e-07 Reference value :  7.89627e-07 Reference value :  9.05627e-07 Reference value :  9.39627e-07 Reference value :  9.73627e-07 Reference value :  9.75627e-07 Reference value :  9.77627e-07 Reference value :  9.86627e-07 Reference value :  9.95627e-07 Reference value :  1.01463e-06 Reference value :  1.01963e-06 Reference value :  1.02163e-06 Reference value :  1.02363e-06 Reference value :  1.02663e-06 Reference value :  1.02963e-06 Reference value :  1.03163e-06 Reference value :  1.03363e-06 Reference value :  1.03663e-06 Reference value :  1.03963e-06 Reference value :  1.06463e-06 Reference value :  1.06663e-06 Reference value :  1.07163e-06 Reference value :  1.07563e-06 Reference value :  1.08063e-06 Reference value :  1.08263e-06 Reference value :  1.08463e-06 Reference value :  1.08663e-06 Reference value :  1.08963e-06 Reference value :  1.09163e-06 Reference value :  1.09563e-06 Reference value :  1.09763e-06 Reference value :  1.09963e-06 Reference value :  1.10163e-06 Reference value :  1.17063e-06 Reference value :  1.17263e-06 Reference value :  1.17463e-06 Reference value :  1.18563e-06 Reference value :  1.19563e-06 Reference value :  1.19763e-06 Reference value :  1.20063e-06 Reference value :  1.20363e-06 Reference value :  1.23663e-06 Reference value :  1.24363e-06 Reference value :  1.26363e-06 Reference value :  1.26663e-06 Reference value :  1.28863e-06 Reference value :  1.29763e-06 Reference value :  1.29963e-06 Reference value :  1.30163e-06 Reference value :  1.30363e-06 Reference value :  1.30663e-06 Reference value :  1.33063e-06 Reference value :  1.33363e-06 Reference value :  1.33563e-06 Reference value :  1.33863e-06 Reference value :  1.35863e-06 Reference value :  1.36063e-06 Reference value :  1.36263e-06 Reference value :  1.36563e-06 Reference value :  1.36863e-06 Reference value :  1.37863e-06 Reference value :  1.38163e-06 Reference value :  1.38463e-06 Reference value :  1.40463e-06 Reference value :  1.40663e-06 Reference value :  1.40863e-06 Reference value :  1.41163e-06 Reference value :  1.41463e-06 Reference value :  1.41763e-06 Reference value :  1.41963e-06 Reference value :  1.42363e-06 Reference value :  1.42663e-06 Reference value :  1.42963e-06 Reference value :  1.43263e-06 Reference value :  1.45063e-06 Reference value :  1.45263e-06 Reference value :  1.45463e-06 Reference value :  1.45663e-06 Reference value :  1.47163e-06 Reference value :  1.50063e-06 Reference value :  1.51163e-06 Reference value :  1.51463e-06 Reference value :  1.51863e-06 Reference value :  1.54163e-06 Reference value :  1.54463e-06 Reference value :  1.58763e-06 Reference value :  1.59063e-06 Reference value :  1.64563e-06 Reference value :  1.69063e-06 Reference value :  1.72963e-06 Reference value :  1.73863e-06 Reference value :  1.74763e-06 Reference value :  1.76663e-06 Reference value :  1.77163e-06 Reference value :  1.77463e-06 Reference value :  1.77663e-06 Reference value :  1.81763e-06 Reference value :  1.82463e-06 Reference value :  1.84263e-06 Reference value :  1.84663e-06 Reference value :  1.86563e-06 Reference value :  1.89263e-06 Reference value :  1.89963e-06 Reference value :  1.90163e-06 Reference value :  1.90863e-06 Reference value :  2.33763e-06 Reference value :  3.24263e-06 Reference value :  4.20463e-06 Reference value :  5.10963e-06 Reference value :  5.70063e-06 Reference value :  6.22363e-06 Reference value :  6.77063e-06 Reference value :  7.32263e-06 Reference value :  7.89363e-06
+No. of Data Rows : 8009
+binary raw file "tran_5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  8.94395e-08 Reference value :  6.73440e-07 Reference value :  6.76440e-07 Reference value :  7.44440e-07 Reference value :  8.16440e-07 Reference value :  8.19440e-07 Reference value :  9.45440e-07 Reference value :  1.49344e-06 Reference value :  1.99544e-06 Reference value :  2.19944e-06 Reference value :  2.27144e-06 Reference value :  2.45244e-06 Reference value :  2.66544e-06 Reference value :  3.19444e-06 Reference value :  4.05044e-06 Reference value :  4.75444e-06 Reference value :  5.34344e-06 Reference value :  6.09544e-06 Reference value :  7.05244e-06 Reference value :  7.39544e-06 Reference value :  7.90344e-06
+No. of Data Rows : 8009
+binary raw file "tran_6mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  9.17475e-09 Reference value :  2.54175e-07 Reference value :  7.05175e-07 Reference value :  9.40175e-07 Reference value :  1.19517e-06 Reference value :  1.36317e-06 Reference value :  1.72017e-06 Reference value :  2.10717e-06 Reference value :  2.55917e-06 Reference value :  3.10517e-06 Reference value :  3.55317e-06 Reference value :  3.86117e-06 Reference value :  4.41917e-06 Reference value :  5.11517e-06 Reference value :  5.89817e-06 Reference value :  6.94617e-06 Reference value :  7.87517e-06
+No. of Data Rows : 8009
+binary raw file "tran_7.5mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  1.70104e-07 Reference value :  5.56104e-07 Reference value :  8.81104e-07 Reference value :  1.50310e-06 Reference value :  2.02910e-06 Reference value :  2.28210e-06 Reference value :  2.57010e-06 Reference value :  3.16010e-06 Reference value :  3.86310e-06 Reference value :  4.69510e-06 Reference value :  5.63410e-06 Reference value :  6.52810e-06 Reference value :  7.57310e-06
+No. of Data Rows : 8009
+binary raw file "tran_8mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  8.29982e-07 Reference value :  1.88098e-06 Reference value :  2.77198e-06 Reference value :  3.67198e-06 Reference value :  4.56098e-06 Reference value :  5.57498e-06 Reference value :  6.58898e-06 Reference value :  7.33298e-06
+No. of Data Rows : 8010
+binary raw file "tran_9mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  0.00000e+00 Reference value :  9.11879e-07 Reference value :  1.84488e-06 Reference value :  2.79888e-06 Reference value :  3.74388e-06 Reference value :  4.66888e-06 Reference value :  5.73988e-06 Reference value :  6.65488e-06 Reference value :  7.57788e-06
+No. of Data Rows : 8010
+binary raw file "tran_10mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  1.21790e-07 Reference value :  9.52790e-07 Reference value :  1.83679e-06 Reference value :  2.76879e-06 Reference value :  3.58379e-06 Reference value :  4.56579e-06 Reference value :  5.70079e-06 Reference value :  6.73179e-06 Reference value :  7.71979e-06
+No. of Data Rows : 8010
+binary raw file "tran_11mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  2.27714e-07 Reference value :  1.17771e-06 Reference value :  2.06671e-06 Reference value :  2.96271e-06 Reference value :  3.92571e-06 Reference value :  5.02971e-06 Reference value :  6.15271e-06 Reference value :  7.06671e-06 Reference value :  7.92071e-06
+No. of Data Rows : 8010
+binary raw file "tran_12mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  2.57384e-07 Reference value :  8.97384e-07 Reference value :  1.67738e-06 Reference value :  2.45338e-06 Reference value :  3.23338e-06 Reference value :  4.18038e-06 Reference value :  5.01838e-06 Reference value :  5.93838e-06 Reference value :  6.88838e-06 Reference value :  7.68638e-06
+No. of Data Rows : 8010
+binary raw file "tran_15mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  1.63954e-07 Reference value :  7.37954e-07 Reference value :  1.37595e-06 Reference value :  2.35895e-06 Reference value :  3.14595e-06 Reference value :  3.88095e-06 Reference value :  4.80295e-06 Reference value :  5.57295e-06 Reference value :  6.24095e-06 Reference value :  7.12795e-06 Reference value :  7.92995e-06
+No. of Data Rows : 8011
+binary raw file "tran_20mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  2.95178e-07 Reference value :  1.05218e-06 Reference value :  1.79018e-06 Reference value :  2.58618e-06 Reference value :  3.36018e-06 Reference value :  4.31218e-06 Reference value :  5.26018e-06 Reference value :  6.04918e-06 Reference value :  6.77318e-06 Reference value :  7.56518e-06
+No. of Data Rows : 8011
+binary raw file "tran_30mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+xdut.vout.t1                           1.40477
+xdut.vload.t0                                0
+xdut.vdd.t1                            1.79485
+xdut.vdd.t0                                1.8
+xdut.vout.t0                           1.39916
+xdut.vin.t0                             0.7342
+xdut.gnd.t1                        0.000453308
+xdut.gnd.t0                        1.21489e-06
+vin                                     0.7342
+xdut.vout.n28                          1.39927
+xdut.vout.n5                           1.39955
+xdut.vout.n3                           1.39956
+xdut.vout.n27                          1.39958
+xdut.vout.n26                           1.3996
+xdut.vout.n4                           1.39954
+xdut.vout.n6                           1.39955
+xdut.vout.n2                           1.39956
+xdut.vout.n7                           1.39957
+xdut.vout.n29                          1.39952
+xdut.vout.n1                           1.39955
+xdut.vout.n10                          1.39955
+xdut.vout.n12                          1.39956
+xdut.vout.n15                          1.39956
+xdut.vout.n19                          1.39957
+xdut.vout.n18                          1.39957
+xdut.vout.n23                          1.39958
+xdut.vout.n22                          1.39957
+xdut.vout.n8                           1.39958
+xdut.vout.n25                           1.3996
+xdut.vout.n24                          1.39959
+xdut.vout.n21                          1.39959
+xdut.vout.n20                          1.39958
+xdut.vout.n17                          1.39958
+xdut.vout.n16                          1.39958
+xdut.vout.n14                          1.39957
+xdut.vout.n13                          1.39957
+xdut.vout.n11                          1.39957
+xdut.vout.n9                           1.39956
+xdut.vout.n0                           1.39956
+vout                                   1.39956
+vload                                        0
+xdut.vdd.n11                               1.8
+xdut.vdd.n6                                1.8
+xdut.vdd.n3                                1.8
+xdut.vdd.n12                               1.8
+xdut.vdd.n13                               1.8
+xdut.vdd.n2                                1.8
+xdut.vdd.n1                                1.8
+xdut.vdd.n9                                1.8
+xdut.vdd.n8                                1.8
+xdut.vdd.n5                                1.8
+xdut.vdd.n4                                1.8
+xdut.vdd.n14                               1.8
+xdut.vdd.n10                               1.8
+xdut.vdd.n0                                1.8
+xdut.vdd.n7                                1.8
+vdd                                        1.8
+xdut.gnd.n75                       9.60167e-07
+xdut.gnd.n74                       9.48893e-07
+xdut.gnd.n76                       9.68994e-07
+xdut.gnd.n77                         9.587e-07
+xdut.gnd.n78                       9.48374e-07
+xdut.gnd.n2                        9.58709e-07
+xdut.gnd.n1                        9.48398e-07
+xdut.gnd.n43                       9.48441e-07
+xdut.gnd.n42                       9.58724e-07
+xdut.gnd.n46                       9.48487e-07
+xdut.gnd.n41                       9.58743e-07
+xdut.gnd.n47                       9.48532e-07
+xdut.gnd.n40                       9.58764e-07
+xdut.gnd.n48                       9.48576e-07
+xdut.gnd.n39                       9.58784e-07
+xdut.gnd.n37                       9.48617e-07
+xdut.gnd.n36                       9.58804e-07
+xdut.gnd.n52                       9.48656e-07
+xdut.gnd.n35                       9.58823e-07
+xdut.gnd.n53                       9.48693e-07
+xdut.gnd.n34                       9.58842e-07
+xdut.gnd.n54                       9.48727e-07
+xdut.gnd.n33                       9.58859e-07
+xdut.gnd.n31                       9.48759e-07
+xdut.gnd.n30                       9.58875e-07
+xdut.gnd.n7                         9.5889e-07
+xdut.gnd.n58                       9.48789e-07
+xdut.gnd.n59                       9.48816e-07
+xdut.gnd.n29                       9.58903e-07
+xdut.gnd.n60                       9.48842e-07
+xdut.gnd.n28                       9.58916e-07
+xdut.gnd.n27                       9.58927e-07
+xdut.gnd.n25                       9.48864e-07
+xdut.gnd.n64                       9.48885e-07
+xdut.gnd.n24                       9.58938e-07
+xdut.gnd.n14                       9.58947e-07
+xdut.gnd.n65                       9.48903e-07
+xdut.gnd.n66                       9.48919e-07
+xdut.gnd.n23                       9.58955e-07
+xdut.gnd.n21                       9.48933e-07
+xdut.gnd.n20                       9.58962e-07
+xdut.gnd.n70                       9.48944e-07
+xdut.gnd.n19                       9.58967e-07
+xdut.gnd.n71                       9.48954e-07
+xdut.gnd.n18                       9.58972e-07
+xdut.gnd.n3                        9.58975e-07
+xdut.gnd.n72                        9.4896e-07
+xdut.gnd.n16                       9.48965e-07
+xdut.gnd.n15                       9.58978e-07
+xdut.gnd.n11                       9.59937e-07
+xdut.gnd.n10                       9.59969e-07
+xdut.gnd.n9                        9.60005e-07
+xdut.gnd.n12                       9.60039e-07
+xdut.gnd.n8                        9.60069e-07
+xdut.gnd.n6                        9.60107e-07
+xdut.gnd.n13                       9.60127e-07
+xdut.gnd.n5                         9.6015e-07
+xdut.gnd.n4                         9.6016e-07
+xdut.gnd.n79                       9.48195e-07
+xdut.gnd.n0                        9.48224e-07
+xdut.gnd.n44                       9.48275e-07
+xdut.gnd.n45                       9.48324e-07
+xdut.gnd.n38                        9.4837e-07
+xdut.gnd.n49                       9.48415e-07
+xdut.gnd.n50                       9.48456e-07
+xdut.gnd.n51                       9.48496e-07
+xdut.gnd.n32                       9.48533e-07
+xdut.gnd.n55                       9.48567e-07
+xdut.gnd.n56                         9.486e-07
+xdut.gnd.n57                        9.4863e-07
+xdut.gnd.n26                       9.48657e-07
+xdut.gnd.n61                       9.48683e-07
+xdut.gnd.n62                       9.48706e-07
+xdut.gnd.n63                       9.48726e-07
+xdut.gnd.n22                       9.48745e-07
+xdut.gnd.n67                       9.48761e-07
+xdut.gnd.n68                       9.48775e-07
+xdut.gnd.n69                       9.48786e-07
+xdut.gnd.n17                       9.48796e-07
+xdut.gnd.n73                       9.48803e-07
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                        -3.6698e-05
+
+ Reference value :  3.69646e-08 Reference value :  8.60794e-07 Reference value :  1.45379e-06 Reference value :  2.11433e-06 Reference value :  2.76979e-06 Reference value :  3.59479e-06 Reference value :  4.48379e-06 Reference value :  5.15934e-06 Reference value :  5.79679e-06 Reference value :  6.41647e-06 Reference value :  7.09779e-06 Reference value :  7.72579e-06
+No. of Data Rows : 8069
+binary raw file "tran_50mV.raw"
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa19_20261127t005238z_act28_cs/diseno/cs_triode_load_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5: Berkeley Short Channel IGFET Model-4
+     device m.xdut.x1.msky130_fd_ m.xdut.x0.msky130_fd_
+      model xdut.x1:sky130_fd_pr_ xdut.x0:sky130_fd_pr_
+          l                 1e-06                 1e-06
+          w                 1e-05              2.35e-06
+          m                     1                     1
+         nf                     1                     1
+         sa                     0                     0
+         sb                     0                     0
+         sd                     0                     0
+        sca                     0                     0
+        scb                     0                     0
+        scc                     0                     0
+         sc                     0                     0
+        min                     0                     0
+         ad                 5e-12             1.175e-12
+         as                 5e-12             1.175e-12
+         pd               2.1e-05               5.7e-06
+         ps               2.1e-05               5.7e-06
+        nrd                     0                     0
+        nrs                     0                     0
+        off                     0                     0
+       rbdb                    50                    50
+       rbsb                    50                    50
+       rbpb                    50                    50
+       rbps                    50                    50
+       rbpd                    50                    50
+     delvto                     0                     0
+      mulu0                     1                     1
+        xgw                     0                     0
+      ngcon                     1                     1
+   trnqsmod                     0                     0
+   acnqsmod                     0                     0
+   rbodymod                     1                     1
+   rgatemod                     0                     0
+     geomod                     0                     0
+    rgeomod                     0                     0
+       gmbs           9.66144e-05           1.67334e-05
+         gm           0.000414804           5.59406e-05
+        gds           1.77977e-06           6.05778e-05
+      vdsat               0.15115              0.702279
+        vth               0.57674              0.996301
+         id           3.60545e-05            3.6055e-05
+        ibd          -1.42431e-12          -3.86106e-13
+        ibs          -6.29739e-16          -5.30628e-15
+        gbd                 1e-12                 1e-12
+        gbs           1.41515e-12           1.04598e-12
+       isub           4.64047e-10            6.6237e-26
+      igidl                     0                     0
+      igisl                     0                     0
+        igs                     0                     0
+        igd                     0                     0
+        igb                     0                     0
+       igcs                     0                     0
+       igcd                     0                     0
+        vbs          -0.000444123           -0.00505628
+        vgs              0.732155               1.79494
+        vds                1.4098              0.379179
+        cgg           5.37549e-14           1.64882e-14
+        cgs          -4.77306e-14          -1.22446e-14
+        cgd          -3.68504e-18          -4.47075e-15
+        cbg          -9.36868e-15          -7.32687e-16
+        cbd          -2.06626e-18          -2.39717e-15
+        cbs           -8.5119e-15          -4.40071e-16
+        cdg          -1.77601e-14          -7.58583e-15
+        cdd           4.58116e-18           4.97148e-15
+        cds           2.25023e-14           4.36734e-15
+        csg          -2.66261e-14          -8.16965e-15
+        csd           1.17014e-18           1.89643e-15
+        css           3.37401e-14           8.31733e-15
+        cgb          -6.02063e-15           2.27177e-16
+        cdb          -4.74679e-15            -1.753e-15
+        csb          -7.11523e-15          -2.04411e-15
+        cbb           1.78826e-14           3.56993e-15
+      capbd           5.72451e-15           1.48103e-15
+      capbs           9.46657e-15           1.75211e-15
+         qg           4.71735e-14           1.89966e-14
+         qb          -3.26187e-14          -7.73383e-15
+         qd          -5.82336e-15          -4.85319e-15
+         qs          -8.73142e-15          -6.40953e-15
+       qinv                     0                     0
+       qdef                     0                    -0
+       gcrg                     0                     0
+       gtau                     0                     0
+    vgsteff              0.147227              0.798614
+     vdseff               0.14996               0.36816
+       cgso           2.46313e-15           1.73984e-16
+       cgdo           2.46313e-15           1.73979e-16
+       cgbo           9.80242e-20                     0
+       weff           9.95628e-06           2.33539e-06
+       leff           9.76136e-07           1.02799e-06
+
+ Isource: Independent current source
+     device               iinject
+         dc                     0
+          m                     1
+      acmag                     0
+      pulse                     -
+        sin                     -
+        exp                     -
+        pwl                     -
+       sffm                     -
+         am                     -
+    trnoise                     -
+   trrandom                     -
+          v               1.41064
+          p                    -0
+    current                     0
+
+ Vsource: Independent voltage source
+     device                 vbias                   vin                  vvdd
+         dc                     0                0.7326                   1.8
+      acmag                     0                     1                     0
+      pulse                     -                     -                     -
+        sin                     -                0.7326                     -
+                                                   0.05                      
+                                                  1e+06                      
+        exp                     -                     -                     -
+        pwl                     -                     -                     -
+       sffm                     -                     -                     -
+         am                     -                     -                     -
+    trnoise                     -                     -                     -
+   trrandom                     -                     -                     -
+    portnum                     0                     0                     0
+         z0                     0                     0                     0
+        pwr                     0                     0                     0
+       freq                     0                     0                     0
+      phase                     0                     0                     0
+          i                     0                     0           -3.6055e-05
+          p                     0                     0           -6.4899e-05
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+ Reference value :  7.24436e+04
+No. of Data Rows : 801
+ngspice-47 done

@@ -1,0 +1,78 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: cmp2 pre tt 27 c 1.8 v
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.xmsb.na                               1.8
+a1                                           0
+xdut.xmsb.nb                       3.05609e-08
+b1                                         1.8
+xdut.xmsb.xeq.n1                           1.8
+xdut.xmsb.xeq.x1.net1              1.22701e-10
+xdut.xmsb.xeq.n2                           1.8
+xdut.xmsb.xeq.x2.net1              1.22701e-10
+xdut.xmsb.xeq.n3                   2.90893e-09
+xdut.xmsb.xeq.x3.net1              1.45447e-09
+xdut.xmsb.xeq.xor_ab                       1.8
+xdut.xmsb.xeq.x4.net1                  1.39782
+xdut.e1                            3.05609e-08
+xdut.xmsb.xgt.x                            1.8
+xdut.g1                            3.05609e-08
+xdut.xmsb.xgt.n                      0.0112181
+xdut.xmsb.xlt.x                    1.22243e-07
+xdut.l1                                    1.8
+xdut.xmsb.xlt.n                    6.11217e-08
+xdut.xlsb.na                       3.05609e-08
+a0                                         1.8
+xdut.xlsb.nb                       3.05609e-08
+b0                                         1.8
+xdut.xlsb.xeq.n1                   2.90893e-09
+xdut.xlsb.xeq.x1.net1              1.45447e-09
+xdut.xlsb.xeq.n2                           1.8
+xdut.xlsb.xeq.x2.net1                  1.39782
+xdut.xlsb.xeq.n3                           1.8
+xdut.xlsb.xeq.x3.net1                  1.39782
+xdut.xlsb.xeq.xor_ab               2.90893e-09
+xdut.xlsb.xeq.x4.net1              1.45447e-09
+xdut.e0                                    1.8
+xdut.xlsb.xgt.x                            1.8
+xdut.g0                            3.05609e-08
+xdut.xlsb.xgt.n                        1.37302
+xdut.xlsb.xlt.x                            1.8
+xdut.l0                            3.05609e-08
+xdut.xlsb.xlt.n                    6.59102e-11
+xdut.xpg.x                                 1.8
+xdut.pg                            3.05609e-08
+xdut.xpg.n                           0.0112181
+xdut.xeq.x                                 1.8
+eq                                 3.05609e-08
+xdut.xeq.n                         6.59102e-11
+xdut.xpl.x                                 1.8
+xdut.pl                            3.05609e-08
+xdut.xpl.n                           0.0112181
+xdut.xgt.nor_out                           1.8
+xdut.xgt.xnor.net1                         1.8
+gt                                 3.05609e-08
+xdut.xlt.nor_out                   2.81311e-08
+xdut.xlt.xnor.net1                    0.288945
+lt                                         1.8
+vb0#branch                                   0
+vb1#branch                                   0
+va0#branch                                   0
+va1#branch                                   0
+vvdd#branch                       -2.81526e-10
+
+ Reference value :  0.00000e+00 Reference value :  1.30028e-08 Reference value :  2.58850e-08 Reference value :  3.89650e-08 Reference value :  5.01750e-08 Reference value :  6.23250e-08 Reference value :  7.41950e-08 Reference value :  8.67250e-08 Reference value :  9.97950e-08 Reference value :  1.12125e-07 Reference value :  1.23585e-07 Reference value :  1.35755e-07 Reference value :  1.47125e-07 Reference value :  1.59865e-07 Reference value :  1.71385e-07 Reference value :  1.84225e-07 Reference value :  1.97385e-07 Reference value :  2.07635e-07 Reference value :  2.20425e-07 Reference value :  2.31625e-07 Reference value :  2.43635e-07 Reference value :  2.56725e-07 Reference value :  2.68945e-07 Reference value :  2.81185e-07 Reference value :  2.92955e-07 Reference value :  3.04275e-07 Reference value :  3.17435e-07 Reference value :  3.28965e-07 Reference value :  3.41315e-07 Reference value :  3.52105e-07 Reference value :  3.64695e-07 Reference value :  3.77165e-07 Reference value :  3.88125e-07 Reference value :  4.00965e-07 Reference value :  4.13265e-07 Reference value :  4.24115e-07 Reference value :  4.36965e-07 Reference value :  4.49315e-07 Reference value :  4.61635e-07 Reference value :  4.73485e-07 Reference value :  4.84325e-07 Reference value :  4.96205e-07 Reference value :  5.08565e-07 Reference value :  5.20975e-07 Reference value :  5.31905e-07 Reference value :  5.43555e-07 Reference value :  5.56745e-07 Reference value :  5.67475e-07 Reference value :  5.80355e-07 Reference value :  5.92255e-07 Reference value :  6.03565e-07 Reference value :  6.16615e-07 Reference value :  6.27205e-07 Reference value :  6.39665e-07 Reference value :  6.50375e-07 Reference value :  6.61135e-07 Reference value :  6.71745e-07 Reference value :  6.83735e-07 Reference value :  6.96615e-07 Reference value :  7.07455e-07 Reference value :  7.20175e-07 Reference value :  7.31085e-07 Reference value :  7.42625e-07 Reference value :  7.55155e-07 Reference value :  7.67195e-07 Reference value :  7.80003e-07 Reference value :  7.90695e-07 Reference value :  8.02445e-07 Reference value :  8.15015e-07 Reference value :  8.25825e-07 Reference value :  8.38645e-07 Reference value :  8.50735e-07 Reference value :  8.62315e-07 Reference value :  8.74065e-07 Reference value :  8.86045e-07 Reference value :  8.98895e-07 Reference value :  9.10275e-07 Reference value :  9.22465e-07 Reference value :  9.35255e-07 Reference value :  9.45985e-07 Reference value :  9.58845e-07 Reference value :  9.69505e-07 Reference value :  9.81665e-07 Reference value :  9.94365e-07 Reference value :  1.00487e-06 Reference value :  1.01728e-06 Reference value :  1.02778e-06 Reference value :  1.04023e-06 Reference value :  1.05233e-06 Reference value :  1.06278e-06 Reference value :  1.07172e-06 Reference value :  1.08187e-06 Reference value :  1.09317e-06 Reference value :  1.10361e-06 Reference value :  1.11602e-06
+No. of Data Rows : 112338
+ngspice-47 done

@@ -1,0 +1,170 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "zip": "@DOCUMENTACION_HISTORICA@/auditorias_work/Auditoria_SKY130A_20261123.zip",
+  "zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa1_20261123T221824Z/MANIFIESTO_SHA256.json",
+  "modelos": "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice",
+  "esquina": "tt",
+  "temperatura_C": 27,
+  "alimentacion_V": 1.8,
+  "carga_fF": 10,
+  "evidencias": {
+    "AND2_SKY130/AND2_COMPACT.sch": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_COMPACT.sch",
+      "local_sha256": "020625985049e3cde4f08bc8279f9a7ef72269ebe8f2bf1ad217623f124bddb6",
+      "zip_sha256": "020625985049e3cde4f08bc8279f9a7ef72269ebe8f2bf1ad217623f124bddb6",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/AND2_COMPACT.mag": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_COMPACT.mag",
+      "local_sha256": "da42190c28330fc010e95e644b3d7cf8968c5b85b7f0b8b9b784dd888b17c66a",
+      "zip_sha256": "3a58a9c747e44795e76f9809ebe54a2047036930048bca81360205f891f79010",
+      "revision": "Igual al excluir únicamente fechas"
+    },
+    "AND2_SKY130/AND2_COMPACT.gds": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_COMPACT.gds",
+      "local_sha256": "86087332b03bd38f1d5edc0e493fc7b91cecaeaab45f3b10c0ea9c5148d40168",
+      "zip_sha256": "7dc8107629f5170da9e9569ca219c7bc6638626570813ae1523be0f1d6e0e19d",
+      "revision": "Igual al excluir únicamente fechas",
+      "klayout": {
+        "path": "AND2_SKY130/AND2_COMPACT.gds",
+        "sha256": "7dc8107629f5170da9e9569ca219c7bc6638626570813ae1523be0f1d6e0e19d",
+        "dbu_um": 0.001,
+        "cells": [
+          {
+            "top": "AND2_COMPACT",
+            "bbox_um": "(-0.74,-0.475;2.08,1.675)",
+            "area_bbox_um2": 6.063000000000001,
+            "channels": 6,
+            "layers": [
+              {
+                "layer": 64,
+                "datatype": 20,
+                "shapes": 1
+              },
+              {
+                "layer": 65,
+                "datatype": 20,
+                "shapes": 2
+              },
+              {
+                "layer": 65,
+                "datatype": 44,
+                "shapes": 2
+              },
+              {
+                "layer": 94,
+                "datatype": 20,
+                "shapes": 7
+              },
+              {
+                "layer": 93,
+                "datatype": 44,
+                "shapes": 7
+              },
+              {
+                "layer": 66,
+                "datatype": 20,
+                "shapes": 7
+              },
+              {
+                "layer": 66,
+                "datatype": 44,
+                "shapes": 12
+              },
+              {
+                "layer": 95,
+                "datatype": 20,
+                "shapes": 2
+              },
+              {
+                "layer": 67,
+                "datatype": 20,
+                "shapes": 12
+              },
+              {
+                "layer": 67,
+                "datatype": 44,
+                "shapes": 9
+              },
+              {
+                "layer": 68,
+                "datatype": 20,
+                "shapes": 5
+              },
+              {
+                "layer": 68,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 68,
+                "datatype": 16,
+                "shapes": 4
+              },
+              {
+                "layer": 67,
+                "datatype": 5,
+                "shapes": 0
+              },
+              {
+                "layer": 67,
+                "datatype": 16,
+                "shapes": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "AND2_SKY130/AND2_COMPACT.spice": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_COMPACT.spice",
+      "local_sha256": "aa8bd9735bd27fb4b89d5b9ffa1ad57d71ec4c2a9cd2c0dab028eaeaa0575cca",
+      "zip_sha256": "aa8bd9735bd27fb4b89d5b9ffa1ad57d71ec4c2a9cd2c0dab028eaeaa0575cca",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/AND2_POST.spice": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_POST.spice",
+      "local_sha256": "2fad76253209e6588cf7ada6f35abfac60522fb211a77b9a3705b2307fe1aa7b",
+      "zip_sha256": "8ef40186a5c7a6e5861fe3583fb904fd4b8d49579dd639cdc3eb82e544dbf9d1",
+      "revision": "Misma red capacitiva; solo cambia enumeración u orden de terminales"
+    },
+    "AND2_SKY130/magic.log": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/magic.log",
+      "local_sha256": "55ba3a65d452d08ccb39b6509b5741ccdf74461937cf4b4f86bd77661564bc5c",
+      "zip_sha256": "7d91d717a578b233319a026da87f38975a72bba4828a072faeb350f3432232f3",
+      "revision": "Histórico Work y copia local diferenciados"
+    },
+    "AND2_SKY130/AND2_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_lvs.out",
+      "local_sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+      "zip_sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/GDS_lvs.out": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/GDS_lvs.out",
+      "local_sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+      "zip_sha256": "3ca37852df88186458473334af64af8fce7238d0198eb036567310cb3b9b0e2d",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/gds_roundtrip.log": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/gds_roundtrip.log",
+      "local_sha256": "64c9acc1cb78cff9f01198afbe981d0d7592467cf2310fdd1f274c73a7c3cb59",
+      "zip_sha256": "64c9acc1cb78cff9f01198afbe981d0d7592467cf2310fdd1f274c73a7c3cb59",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/verify.tcl": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/verify.tcl",
+      "local_sha256": "c35ba319f5bcfd0957cd061fa1a470e2c014e5eca603a6ed6a105fd3f5c89044",
+      "zip_sha256": "c35ba319f5bcfd0957cd061fa1a470e2c014e5eca603a6ed6a105fd3f5c89044",
+      "revision": "SHA-256 idéntico"
+    },
+    "AND2_SKY130/AND2_REFERENCE.spice": {
+      "local": "@MAGIC_HISTORICO@/AND2_COMPACT_2026-10-19/AND2_REFERENCE.spice",
+      "local_sha256": "6471a22652dd2d034c62ce4f402a095422fb7c913ecc83acd95d6d01e6f7ae23",
+      "zip_sha256": "6471a22652dd2d034c62ce4f402a095422fb7c913ecc83acd95d6d01e6f7ae23",
+      "revision": "SHA-256 idéntico"
+    }
+  }
+}

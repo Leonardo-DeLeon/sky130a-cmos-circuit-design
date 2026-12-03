@@ -1,0 +1,12 @@
+Actividades y fichas 27 | Bancos interactivos 38
+88 paneles físicos concordantes con JSON. Los 38 bancos son idénticos a R2.
+Símbolos 258 idénticos a R2 | Correcciones verificadas 177
+Enlaces internos Markdown 6416 válidos y 0 pendientes
+Enlaces internos en README 51
+Permisos de 121 ejecutables, incluido DEC38 habilitado | Bash 104 | Python 223
+Fallos de sintaxis presentes ya en R2 0
+Scripts de reproducción ejecutables registrados 5
+Bancos SPICE con validación estática de entradas 203/203
+RAW conservados 115. 61 con cambios limitados a títulos de plots.
+Criterios trazados 243 | Counter({'CUMPLE': 209, 'CUMPLE CON OBSERVACIONES': 34})
+Netlist Xschem sin simulación 38/38

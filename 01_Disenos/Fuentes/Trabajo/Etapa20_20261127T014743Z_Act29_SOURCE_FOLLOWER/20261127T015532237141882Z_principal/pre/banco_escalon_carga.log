@@ -1,0 +1,31 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Reset re-loads circuit ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa20_20261127t014743z_act29_source_follower/diseno/source_follower_test.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+vin                                       1.35
+vout                                  0.571157
+vbias                                     0.75
+vbias#branch                                 0
+vin#branch                                   0
+vvdd#branch                       -1.43972e-05
+
+ Reference value :  0.00000e+00 Reference value :  4.20300e-08 Reference value :  9.13700e-08
+No. of Data Rows : 5020
+binary raw file "carga_escalon.raw"
+ngspice-47 done

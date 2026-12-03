@@ -1,0 +1,212 @@
+{
+  "3": {
+    "corrida": "Corridas/03_NOR2_COMPACT_20261127T165326389439Z",
+    "subcircuitos": [
+      "nor2_compact"
+    ],
+    "mos_distintos": 4,
+    "pines": [
+      "A",
+      "B",
+      "Z",
+      "VDD",
+      "GND"
+    ],
+    "ventanas": 17,
+    "comparaciones": 17,
+    "estados_distintos": 4,
+    "dc": 0,
+    "dpre": 4.660592134442254e-09,
+    "dpost": 2.6107066696230315e-07,
+    "frecuencia_muestras": 17104,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "4": {
+    "corrida": "Corridas/04_AND2_COMPACT_20261127T165326455926Z",
+    "subcircuitos": [
+      "and2_compact"
+    ],
+    "mos_distintos": 6,
+    "pines": [
+      "A",
+      "B",
+      "Z",
+      "VDD",
+      "GND"
+    ],
+    "ventanas": 17,
+    "comparaciones": 17,
+    "estados_distintos": 4,
+    "dc": 0,
+    "dpre": 3.827376193754617e-09,
+    "dpost": 9.425171754173789e-09,
+    "frecuencia_muestras": 17104,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "5": {
+    "corrida": "Corridas/05_OR2_20261127T165326382054Z",
+    "subcircuitos": [
+      "or2",
+      "nor2_compact",
+      "inver"
+    ],
+    "mos_distintos": 6,
+    "pines": [
+      "A",
+      "B",
+      "Y",
+      "VDD",
+      "GND"
+    ],
+    "ventanas": 5,
+    "comparaciones": 5,
+    "estados_distintos": 4,
+    "dc": 0,
+    "dpre": 1.0613732115416497e-13,
+    "dpost": 2.479807470479045e-10,
+    "frecuencia_muestras": 10032,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "7": {
+    "corrida": "Corridas/07_XNOR2_20261127T165326386718Z",
+    "subcircuitos": [
+      "xnor2",
+      "nand",
+      "inver"
+    ],
+    "mos_distintos": 6,
+    "pines": [
+      "A",
+      "B",
+      "VDD",
+      "GND",
+      "Y"
+    ],
+    "ventanas": 11,
+    "comparaciones": 11,
+    "estados_distintos": 4,
+    "dc": 0,
+    "dpre": 2.9243274468626623e-13,
+    "dpost": 1.0077529255525519e-07,
+    "frecuencia_muestras": 44068,
+    "glitches": 1,
+    "max_onehot_ps": 0
+  },
+  "8": {
+    "corrida": "Corridas/08_NAND4_20261127T165326388169Z",
+    "subcircuitos": [
+      "nand4"
+    ],
+    "mos_distintos": 8,
+    "pines": [
+      "VDD",
+      "Y",
+      "A",
+      "B",
+      "C",
+      "D",
+      "GND"
+    ],
+    "ventanas": 25,
+    "comparaciones": 25,
+    "estados_distintos": 16,
+    "dc": 0,
+    "dpre": 1.3361289852298341e-10,
+    "dpost": 8.572924303784646e-06,
+    "frecuencia_muestras": 50152,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "9": {
+    "corrida": "Corridas/09_NOR4_20261127T165326381635Z",
+    "subcircuitos": [
+      "nor4"
+    ],
+    "mos_distintos": 8,
+    "pines": [
+      "VDD",
+      "A",
+      "Y",
+      "GND",
+      "B",
+      "C",
+      "D"
+    ],
+    "ventanas": 25,
+    "comparaciones": 25,
+    "estados_distintos": 16,
+    "dc": 0,
+    "dpre": 9.904903341961813e-09,
+    "dpost": 5.466775072186667e-07,
+    "frecuencia_muestras": 50152,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "10": {
+    "corrida": "Corridas/10_MUX4_20261127T165326449255Z",
+    "subcircuitos": [
+      "mux4",
+      "mux2",
+      "inver",
+      "nand"
+    ],
+    "mos_distintos": 6,
+    "pines": [
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "S0",
+      "S1",
+      "Y",
+      "VDD",
+      "GND"
+    ],
+    "ventanas": 81,
+    "comparaciones": 81,
+    "estados_distintos": 64,
+    "dc": 64,
+    "dpre": 4.789502128232925e-13,
+    "dpost": 6.805302317935968e-05,
+    "frecuencia_muestras": 49037,
+    "glitches": 0,
+    "max_onehot_ps": 0
+  },
+  "11": {
+    "corrida": "Corridas/11_DEC38_20261127T165326457492Z",
+    "subcircuitos": [
+      "dec38",
+      "predec_ab",
+      "inver",
+      "and2_compact"
+    ],
+    "mos_distintos": 8,
+    "pines": [
+      "A",
+      "B",
+      "C",
+      "Y0",
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y4",
+      "Y5",
+      "Y6",
+      "Y7",
+      "VDD",
+      "GND"
+    ],
+    "ventanas": 176,
+    "comparaciones": 1408,
+    "estados_distintos": 8,
+    "dc": 64,
+    "dpre": 4.785061236134425e-13,
+    "dpost": 9.324421124112803e-08,
+    "frecuencia_muestras": 142086,
+    "glitches": 0,
+    "max_onehot_ps": 286.786113999993
+  }
+}

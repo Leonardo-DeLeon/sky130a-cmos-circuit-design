@@ -1,0 +1,20 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+V {}
+S {}
+E {}
+B 4 -80 -50 80 50 {fill=false}
+T {Espejo NMOS} -70 -10 0 0 0.22 0.22 {}
+T {@name} -80 -75 0 0 0.2 0.2 {}
+B 5 -102.5 -2.5 -97.5 2.5 {name=IREF dir=inout}
+L 4 -100 0 -80 0 {}
+T {IREF} -115 -25 0 0 0.18 0.18 {}
+B 5 97.5 -2.5 102.5 2.5 {name=ID2 dir=inout}
+L 4 100 0 80 0 {}
+T {ID2} 85 -25 0 0 0.18 0.18 {}
+B 5 -2.5 67.5 2.5 72.5 {name=GND dir=inout}
+L 4 0 70 0 50 {}
+T {GND} -15 45 0 0 0.18 0.18 {}

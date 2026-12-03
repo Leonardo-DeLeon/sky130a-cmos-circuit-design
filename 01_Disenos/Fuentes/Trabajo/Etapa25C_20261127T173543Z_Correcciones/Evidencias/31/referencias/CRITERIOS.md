@@ -1,0 +1,8 @@
+# Criterios fijados antes de comparar las corridas
+
+- Nominal TT, 27 °C, VDD 1.8 V, VOUT 0.9 V, VBIAS 0.444 V y carga externa 10 fF. Se requiere IOUT de 10 a 20 µA en el nominal, control monotónico para tres polarizaciones y pérdida de corriente en triodo. El criterio del PDF, página 2, es generación y control de corrientes.
+- Barridos de 1 mV. Error admisible de los estímulos realizados 10 nV. Los intervalos de ±1 % y ±5 % son descriptivos, con interpolación entre muestras y referencia en el punto a 0.9 V de cada curva.
+- Concordancia local de Rout DC, 1/gds y AC de 1.5 %. Concordancia de la pendiente de control con AC y gm de 1.5 %. Se indica el signo de cada medida.
+- Transitorio con salida dentro de los rieles. Carga nominal, 45 kΩ, 75 kΩ y recuperación dentro de ±5 % de la corriente DC nominal, con margen de saturación positivo. Pérdida de regulación con 500 kΩ de al menos 20 % y margen de saturación negativo. Asentamiento en la banda conjunta de ±1 % de VOUT e IOUT finales. Referencia final promedio de los últimos 2 ns de cada meseta.
+- DRC Magic y reimportado con drc(full) y cero infracciones. Ambos LVS únicos con el setup original. KLayout valida top plano, cuatro puertos, un canal PMOS 8 × 2 µm y taps dentro y fuera de nwell.
+- Reproducción de tablas de simulación con diferencia admisible por muestra de 0.1 % de la magnitud o, cerca de cero, 1 nV, 1 pA, 1 pS, 1 mΩ o 1 fs según magnitud. Si la malla transitoria adaptativa cambia, el cotejo de ondas interpola sobre la malla primaria. Métricas escalares con 0.1 % relativo, estados físicos discretos idénticos y geometría GDSII idéntica. Las huellas de registros GDSII pueden diferir en fecha, si se acredita geometría idéntica.

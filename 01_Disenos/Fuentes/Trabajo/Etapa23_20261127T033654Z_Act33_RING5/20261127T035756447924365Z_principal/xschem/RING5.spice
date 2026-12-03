@@ -1,0 +1,24 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/RING5.sch
+.subckt RING5 VDD GND OUT
+*.PININFO VDD:B GND:B OUT:O
+x1 N5 VDD GND N1 inver
+x2 N1 VDD GND N2 inver
+x3 N2 VDD GND N3 inver
+x4 N3 VDD GND N4 inver
+x5 N4 VDD GND N5 inver
+xbuf1 N5 VDD GND OUT inver
+xbuf2 N5 VDD GND OUT inver
+xbuf3 N5 VDD GND OUT inver
+.ends
+
+* expanding   symbol:  inver.sym # of pins=4
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/inver.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/inver.sch
+.subckt inver input VDD GND out
+*.PININFO input:I out:O VDD:B GND:B
+XM1 out input GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+XM2 out input VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1
+.ends
+

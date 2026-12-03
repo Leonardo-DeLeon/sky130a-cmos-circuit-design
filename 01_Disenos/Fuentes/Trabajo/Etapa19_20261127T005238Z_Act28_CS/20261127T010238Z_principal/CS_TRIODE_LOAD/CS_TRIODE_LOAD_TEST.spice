@@ -1,0 +1,37 @@
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD_TEST.sch
+**.subckt CS_TRIODE_LOAD_TEST
+xDUT VIN VOUT 0 VDD VLOAD CS_TRIODE_LOAD
+VVDD VDD 0 1.8
+VIN VIN 0 DC 'VB' AC 'VAC' SIN('VB' 'VA' 'FTR')
+CLOAD VOUT 0 'CL'
+VBIAS VLOAD 0 'VP'
+**** begin user architecture code
+
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options klu itl1=1000 itl2=1000 reltol=1e-7 abstol=1e-15 vntol=1e-9
+.param VB=0.7342 VP=0 VAC=1 VA=0.0001 FTR=1e6 CL=10f
+.op
+.dc VIN 0 1.8 0.0002
+.ac dec 100 1k 100G
+.tran 1n 8u 0 1n
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  CS_TRIODE_LOAD.sym # of pins=5
+** sym_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD.sym
+** sch_path: @PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/diseno/CS_TRIODE_LOAD.sch
+.subckt CS_TRIODE_LOAD VIN VOUT GND VDD VLOAD
+*.ipin VIN
+*.opin VOUT
+*.iopin GND
+*.iopin VDD
+*.ipin VLOAD
+XM1 VOUT VIN GND GND sky130_fd_pr__nfet_01v8 L=1 W=10 nf=1 ad=2.9 as=2.9 pd=20.58 ps=20.58 nrd=0.028999999999999998
++ nrs=0.028999999999999998 sa=0 sb=0 sd=0 mult=1
+XM2 VOUT VLOAD VDD VDD sky130_fd_pr__pfet_01v8 L=1 W=2.350 nf=1 ad=0.6815 as=0.6815 pd=5.28 ps=5.28 nrd=0.123404255319149
++ nrs=0.123404255319149 sa=0 sb=0 sd=0 mult=1
+.ends
+
+.end

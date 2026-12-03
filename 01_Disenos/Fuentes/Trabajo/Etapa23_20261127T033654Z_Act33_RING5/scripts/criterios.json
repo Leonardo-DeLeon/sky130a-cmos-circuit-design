@@ -1,0 +1,37 @@
+{
+  "nominal": {
+    "corner": "tt",
+    "vdd_V": 1.8,
+    "temp_C": 27,
+    "Cext_fF": 10
+  },
+  "ventana_estacionaria_inicio_fraccion": 0.6,
+  "periodos_estacionarios_minimos": 12,
+  "dispersion_y_deriva_max_pct": 0.5,
+  "umbrales_amplitud_VDD": [
+    0.1,
+    0.9
+  ],
+  "arranque_ciclos_consecutivos": 5,
+  "arranque_periodo_error_max_pct": 2,
+  "paso_max_nominal_ps": 2,
+  "convergencia": {
+    "paso_fino_ps": 0.5,
+    "error_frecuencia_max_pct": 1
+  },
+  "reproduccion": {
+    "frecuencia_periodo_pct": 0.5,
+    "amplitud_abs_mV": 10,
+    "retardos_y_flancos_abs_ps": 2,
+    "duty_abs_puntos_pct": 1,
+    "consumo_pct": 2,
+    "arranque_b_c_abs_ns": 0.25
+  },
+  "pulso": {
+    "inicio_ns": 0.1,
+    "inicio_meseta_ns": 0.105,
+    "fin_meseta_ns": 0.135,
+    "fin_ns": 0.14,
+    "magnitud_uA": 1
+  }
+}

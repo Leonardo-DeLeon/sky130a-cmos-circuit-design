@@ -1,0 +1,20 @@
+{
+  "ports": [
+    "d",
+    "clk",
+    "q",
+    "qbar",
+    "vdd",
+    "gnd"
+  ],
+  "mos": 66,
+  "resistors": 532,
+  "capacitors": 409,
+  "resistive_nodes": 487,
+  "dc_nets": 37,
+  "body": {
+    "p": 33,
+    "n": 33
+  },
+  "identical_after_resistance_collapse": true
+}

@@ -1,0 +1,23 @@
+* NGSPICE file created from XNOR2.ext - technology: sky130A
+
+.subckt XNOR2 A B VDD GND Y
+X0 a_6660_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X1 a_13060_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X2 a_22400_0# a_13060_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X3 Y xor_ab GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X4 a_260_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X5 xor_ab a_6660_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X6 xor_ab a_13060_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X7 xor_ab a_6660_0# a_22400_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X8 a_3200_0# B GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X9 a_9600_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X10 a_260_0# A a_3200_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X11 a_260_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X12 a_16000_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X13 a_6660_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X14 a_6660_0# A a_9600_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X15 a_13060_0# B a_16000_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X16 a_13060_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X17 Y xor_ab VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+

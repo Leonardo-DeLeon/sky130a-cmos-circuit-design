@@ -1,0 +1,52 @@
++ date -u +%FT%TZ
+2026-11-24T06:59:18Z
++ env -u DISPLAY /usr/local/bin/xschem -x -v
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
++ /usr/local/bin/ngspice -v
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
++ for cell in LATCH_SR TB_LATCH_SR
++ subckt=0
++ [[ LATCH_SR == LATCH_SR ]]
++ subckt=1
++ code=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/xschemrc --tcl 'set top_is_subckt 1' -o @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/LATCH_SR.sch
++ printf 'Xschem %s exit=%s\n' LATCH_SR 0
++ test 0 -eq 0
++ test -s LATCH_SR.spice
++ for cell in LATCH_SR TB_LATCH_SR
++ subckt=0
++ [[ TB_LATCH_SR == LATCH_SR ]]
++ code=0
++ env -u DISPLAY /usr/local/bin/xschem -x -n -s -q --rcfile @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/xschemrc --tcl 'set top_is_subckt 0' -o @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/TB_LATCH_SR.sch
++ printf 'Xschem %s exit=%s\n' TB_LATCH_SR 0
++ test 0 -eq 0
++ test -s TB_LATCH_SR.spice
++ python3 -B @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/scripts/bancos.py pre
++ mkdir pre
++ cd pre
++ code=0
++ /usr/local/bin/ngspice -n -b ../TB_LATCH_SR.spice
++ printf 'Ngspice pre exit=%s\n' 0
++ test 0 -eq 0
++ test -s ondas.tsv
++ grep -qiE 'simulation\(s\) aborted|timestep too small|^error' ngspice.log
++ code=0
++ /usr/local/bin/ngspice -n -b ../DC_pre.spice
++ printf 'Ngspice DC pre exit=%s\n' 0
++ test 0 -eq 0
++ test -s dc.tsv
++ cd ..
++ python3 -B @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/scripts/evaluar.py pre

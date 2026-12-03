@@ -1,0 +1,27 @@
+* NGSPICE file created from MUX4.ext - technology: sky130A
+
+.subckt NAND2 A B Z VDD GND
+X0 Z B VDD VDD sky130_fd_pr__pfet_01v8 ad=1.7 pd=5.7 as=1.7 ps=5.7 w=2 l=0.3
+X1 GND B a_680_n800# GND sky130_fd_pr__nfet_01v8 ad=1.8 pd=7.2 as=1.8 ps=4.2 w=3 l=0.3
+X2 Z A VDD VDD sky130_fd_pr__pfet_01v8 ad=1.7 pd=5.7 as=1.7 ps=5.7 w=2 l=0.3
+X3 a_680_n800# A Z GND sky130_fd_pr__nfet_01v8 ad=1.8 pd=4.2 as=1.8 ps=7.2 w=3 l=0.3
+.ends
+
+.subckt INV input out VDD GND
+X0 out input VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out input GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt MUX2 D0 S Y VDD D1 GND
+Xx_hi D1 S x_y/B VDD GND NAND2
+Xx_lo D0 x_lo/B x_y/A VDD GND NAND2
+Xx_y x_y/A x_y/B Y VDD GND NAND2
+Xx_inv S x_lo/B VDD GND INV
+.ends
+
+.subckt MUX4 D0 D1 D2 D3 S0 S1 Y VDD GND
+Xx_01 D0 S0 x_y/D0 VDD D1 GND MUX2
+Xx_23 D2 S0 x_y/D1 VDD D3 GND MUX2
+Xx_y x_y/D0 S1 Y VDD x_y/D1 GND MUX2
+.ends
+

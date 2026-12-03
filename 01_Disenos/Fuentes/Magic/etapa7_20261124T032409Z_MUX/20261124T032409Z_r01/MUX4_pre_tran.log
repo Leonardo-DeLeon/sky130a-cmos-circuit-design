@@ -1,0 +1,54 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: mux4_pre | tt, vdd=1.8, 27 c, cl=10 ff
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.x_01.sn                               1.8
+s0                                           0
+xdut.x_01.n0                               1.8
+d0                                           0
+xdut.x_01.x_lo.net1                1.22701e-10
+xdut.x_01.n1                               1.8
+d1                                           0
+xdut.x_01.x_hi.net1                   0.022232
+xdut.y01                           2.90893e-09
+xdut.x_01.x_y.net1                 1.45447e-09
+xdut.x_23.sn                               1.8
+xdut.x_23.n0                               1.8
+d2                                           0
+xdut.x_23.x_lo.net1                1.22701e-10
+xdut.x_23.n1                               1.8
+d3                                           0
+xdut.x_23.x_hi.net1                   0.022232
+xdut.y23                           2.90893e-09
+xdut.x_23.x_y.net1                 1.45447e-09
+xdut.x_y.sn                                1.8
+s1                                           0
+xdut.x_y.n0                                1.8
+xdut.x_y.x_lo.net1                 1.22701e-10
+xdut.x_y.n1                                1.8
+xdut.x_y.x_hi.net1                   0.0222316
+y                                  2.90893e-09
+xdut.x_y.x_y.net1                  1.45447e-09
+vs1#branch                                   0
+vs0#branch                                   0
+vd3#branch                                   0
+vd2#branch                                   0
+vd1#branch                                   0
+vd0#branch                                   0
+vsupply#branch                    -2.87884e-11
+
+ Reference value :  0.00000e+00 Reference value :  9.18560e-09 Reference value :  1.94800e-08 Reference value :  3.12400e-08 Reference value :  3.99000e-08 Reference value :  4.82200e-08 Reference value :  5.83400e-08 Reference value :  6.86400e-08 Reference value :  7.90800e-08 Reference value :  8.83400e-08 Reference value :  9.62400e-08 Reference value :  1.08006e-07 Reference value :  1.16740e-07 Reference value :  1.27220e-07 Reference value :  1.37520e-07 Reference value :  1.46200e-07 Reference value :  1.57020e-07 Reference value :  1.69540e-07 Reference value :  1.80600e-07 Reference value :  1.87120e-07 Reference value :  1.97020e-07 Reference value :  2.07640e-07 Reference value :  2.16920e-07 Reference value :  2.24800e-07 Reference value :  2.34480e-07 Reference value :  2.45860e-07 Reference value :  2.56380e-07 Reference value :  2.67680e-07 Reference value :  2.75540e-07 Reference value :  2.84480e-07 Reference value :  2.93980e-07 Reference value :  3.05540e-07 Reference value :  3.16100e-07 Reference value :  3.22580e-07 Reference value :  3.32600e-07 Reference value :  3.42100e-07 Reference value :  3.53580e-07 Reference value :  3.63560e-07 Reference value :  3.71940e-07 Reference value :  3.82060e-07 Reference value :  3.93120e-07 Reference value :  4.04480e-07 Reference value :  4.15300e-07 Reference value :  4.27200e-07 Reference value :  4.37360e-07 Reference value :  4.46820e-07 Reference value :  4.58140e-07 Reference value :  4.66580e-07 Reference value :  4.76900e-07 Reference value :  4.86100e-07 Reference value :  4.95360e-07 Reference value :  5.06580e-07 Reference value :  5.18420e-07 Reference value :  5.29580e-07 Reference value :  5.40420e-07 Reference value :  5.52620e-07 Reference value :  5.61720e-07 Reference value :  5.69200e-07 Reference value :  5.79920e-07 Reference value :  5.90000e-07 Reference value :  5.99040e-07 Reference value :  6.09520e-07 Reference value :  6.20500e-07 Reference value :  6.30540e-07 Reference value :  6.36460e-07 Reference value :  6.48070e-07 Reference value :  6.60006e-07 Reference value :  6.70320e-07 Reference value :  6.82320e-07 Reference value :  6.93180e-07 Reference value :  7.04600e-07 Reference value :  7.15000e-07 Reference value :  7.24260e-07 Reference value :  7.33920e-07 Reference value :  7.45540e-07 Reference value :  7.57040e-07 Reference value :  7.67480e-07 Reference value :  7.76960e-07 Reference value :  7.84300e-07 Reference value :  7.94320e-07 Reference value :  8.01220e-07 Reference value :  8.12180e-07 Reference value :  8.21260e-07 Reference value :  8.30140e-07 Reference value :  8.39360e-07 Reference value :  8.50040e-07 Reference value :  8.61580e-07 Reference value :  8.71360e-07 Reference value :  8.81760e-07 Reference value :  8.92120e-07 Reference value :  9.01220e-07 Reference value :  9.09300e-07 Reference value :  9.18540e-07 Reference value :  9.29380e-07 Reference value :  9.39040e-07 Reference value :  9.46720e-07 Reference value :  9.56000e-07 Reference value :  9.65300e-07
+No. of Data Rows : 49037
+ngspice-47 done

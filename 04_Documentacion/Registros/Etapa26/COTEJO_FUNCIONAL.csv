@@ -1,0 +1,17 @@
+actividad,fase,medida,resultado,referencia,tolerancia,estado
+6,pre,tabla XOR 00/01/10/11,0110,0110,0,OK
+17,pre,"Q/QB a 15, 1010, 1025, 2020 y 2035 ns",01 01 10 10 01,01 01 10 10 01,0,OK
+27,pre,"ganancia real a 1 kHz, 10 fF, V/V",-17.968104983159698,-17.9681,0.005,OK
+28,pre,"ganancia real a 1 kHz, 10 fF, V/V",-6.809462636006456,-6.809,0.005,OK
+30,pre,"delta máximo IOUT vs recuperado entre 0.4 y 1.4 V, µA",1.000000016332988e-07,0,0.15,OK
+31,pre,"corriente a VOUT=0.9 V, µA",15.032153036997897,15.032,0.015,OK
+31,pre,"Rout a 1 Hz, MΩ",4.478745439497027,4.4787,0.01,OK
+32,pre,"ganancia abierta a 1 Hz, dB",79.95908148050539,79.959,0.025,OK
+6,post,tabla XOR 00/01/10/11,0110,0110,0,OK
+17,post,"Q/QB a 15, 1010, 1025, 2020 y 2035 ns",01 01 10 10 01,01 01 10 10 01,0,OK
+27,post,"ganancia real a 1 kHz, 10 fF, V/V",-18.007043426920475,-18.00704,0.005,OK
+28,post,"ganancia real a 1 kHz, 10 fF, V/V",-7.070989283598093,-7.071,0.005,OK
+30,post,"delta máximo IOUT vs recuperado entre 0.4 y 1.4 V, µA",1.000000016332988e-07,0,0.15,OK
+31,post,"corriente a VOUT=0.9 V, µA",14.96685362549835,14.967,0.015,OK
+31,post,"Rout a 1 Hz, MΩ",4.51303192473619,4.513,0.01,OK
+32,post,"ganancia abierta a 1 Hz, dB",79.87887292078054,79.879,0.025,OK

@@ -1,0 +1,55 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: xnor2 post_5ff
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00Note: vb: dc value used for op instead of transient time=0 value.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Note: vb: dc value used for op instead of transient time=0 value.
+Note: Starting dynamic gmin stepping
+Note: Dynamic gmin stepping completed
+Note: vb: dc value used for op instead of transient time=0 value.
+Note: va: dc value used for op instead of transient time=0 value.
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  7.15000e-01
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+y                                          1.8
+xdut.xor_ab                        2.90884e-09
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -1.16195e-11
+
+ Reference value :  4.27250e-08 Reference value :  1.08175e-07
+No. of Data Rows : 3250
+ngspice-47 done

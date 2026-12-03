@@ -1,0 +1,81 @@
+{
+  "version": "0.30.14",
+  "sha256": "4095dcf4a08fa651b7f363f95b814c202b9b4bb83615bf34ef2e48727c191721",
+  "top": "espejo_corriente",
+  "celdas": 1,
+  "bbox_dbu": "(-1125,-900;10125,5200)",
+  "dbu_um": 0.001,
+  "capas": [
+    {
+      "layer": 65,
+      "datatype": 20,
+      "figuras": 2
+    },
+    {
+      "layer": 65,
+      "datatype": 44,
+      "figuras": 2
+    },
+    {
+      "layer": 66,
+      "datatype": 20,
+      "figuras": 2
+    },
+    {
+      "layer": 66,
+      "datatype": 44,
+      "figuras": 22
+    },
+    {
+      "layer": 67,
+      "datatype": 20,
+      "figuras": 22
+    },
+    {
+      "layer": 67,
+      "datatype": 44,
+      "figuras": 22
+    },
+    {
+      "layer": 68,
+      "datatype": 5,
+      "figuras": 3
+    },
+    {
+      "layer": 68,
+      "datatype": 16,
+      "figuras": 3
+    },
+    {
+      "layer": 68,
+      "datatype": 20,
+      "figuras": 8
+    },
+    {
+      "layer": 93,
+      "datatype": 44,
+      "figuras": 2
+    },
+    {
+      "layer": 94,
+      "datatype": 20,
+      "figuras": 2
+    },
+    {
+      "layer": 95,
+      "datatype": 20,
+      "figuras": 2
+    }
+  ],
+  "dimensiones_canales_LW_um": [
+    [
+      2.0,
+      4.0
+    ],
+    [
+      2.0,
+      4.0
+    ]
+  ],
+  "coincide_inspeccion_historica": true
+}

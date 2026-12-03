@@ -1,0 +1,12 @@
+RING5 post B_rampa
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-05 abstol=1e-13 vntol=1e-7 plotwinsize=0 method=trap
+.include "../../fisico/RING5_RC.spice"
+VVDD VDD 0 PWL(0 0 0.1n 0 2.1n 1.8)
+xosc VDD 0 OUT RING5_FLAT
+CLOAD OUT 0 10f
+
+.save v(vdd) i(vvdd) v(xosc.n1) v(xosc.n2) v(xosc.n3) v(xosc.n4) v(xosc.n5) v(out)
+.tran 2p 55n 0 2p
+.end

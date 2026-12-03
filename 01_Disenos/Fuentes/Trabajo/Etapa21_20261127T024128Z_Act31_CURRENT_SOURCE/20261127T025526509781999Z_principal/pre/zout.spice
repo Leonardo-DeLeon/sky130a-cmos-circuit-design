@@ -1,0 +1,30 @@
+Actividad 31 ac
+.include "../CURRENT_SOURCE.spice"
+xDUT VBIAS VOUT VDD 0 CURRENT_SOURCE
+VDD VDD 0 1.8 AC 0
+VBIAS VBIAS 0 0.444 AC 0
+CLOAD VOUT 0 10f
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options klu reltol=1e-7 abstol=1e-15 vntol=1e-9
+VREF clamp 0 .9
+LFEED clamp VOUT 1e10
+IAC 0 VOUT DC 0 AC 1u
+
+
+
+.save v(vout) i(lfeed) v(vbias) v(vdd)
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=16
+op
+wrdata zout_op.tsv v(vout) v(vbias) v(vdd)
+ac dec 40 1 10G
+wrdata zout.tsv v(vout) i(lfeed)
+set filetype=binary
+write zout.raw
+quit
+.endc
+.end

@@ -1,0 +1,81 @@
+Ngspice DC exhaustivo desde el netlist Xschem
+.control
+set num_threads=1
+source TB_DEC38.spice
+set wr_singlescale
+set numdgt=14
+alter VA 0
+alter VB 0
+alter VC 0
+op
+let indice = 0
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 0
+alter VB 0
+alter VC 1.8
+op
+let indice = 1
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 0
+alter VB 1.8
+alter VC 0
+op
+let indice = 2
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 0
+alter VB 1.8
+alter VC 1.8
+op
+let indice = 3
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 1.8
+alter VB 0
+alter VC 0
+op
+let indice = 4
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 1.8
+alter VB 0
+alter VC 1.8
+op
+let indice = 5
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 1.8
+alter VB 1.8
+alter VC 0
+op
+let indice = 6
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+alter VA 1.8
+alter VB 1.8
+alter VC 1.8
+op
+let indice = 7
+setscale indice
+wrdata estados_dc.tsv v(A) v(B) v(C) v(Y0) v(Y1) v(Y2) v(Y3) v(Y4) v(Y5) v(Y6) v(Y7)
+set appendwrite
+destroy $curplot
+quit
+.endc
+.end

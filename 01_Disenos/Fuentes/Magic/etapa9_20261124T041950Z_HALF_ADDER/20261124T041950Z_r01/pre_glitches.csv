@@ -1,0 +1,3 @@
+caso,origen,destino,modo,salida,tipo,nivel_espurio,inicio_ps,fin_ps,ancho_ps,extremo_V
+13,01,10,A_primera,S,nivel_constante,0,147.26117707777303,268.6517030620307,121.39052598425769,0.6940186847325
+15,11,00,A_primera,S,nivel_constante,1,233.78893944231095,305.85850131855113,72.06956187624019,1.000379913326

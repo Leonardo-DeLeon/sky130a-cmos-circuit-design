@@ -1,0 +1,48 @@
+* NGSPICE file created from DFF_MS.ext - technology: sky130A
+
+.subckt INV input out VDD GND
+X0 out input VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out input GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt NOR2_COMPACT A B Z VDD GND
+X0 a_88_188# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 Z B a_88_188# VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X2 Z A GND GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 GND B Z GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt AND2_COMPACT A B Z VDD GND
+X0 VDD B a_0_0# VDD sky130_fd_pr__pfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+X1 Z a_0_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X2 a_0_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 Z a_0_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X4 a_88_0# A a_0_0# GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt LATCH_SR S R Q Qbar VDD GND
+Xnor_q R Qbar Q VDD GND NOR2_COMPACT
+Xnor_qbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+
+.subckt LATCH_D D EN Q Qbar VDD GND
+XGateR DB EN R VDD GND AND2_COMPACT
+XGateS D EN S VDD GND AND2_COMPACT
+XNotD D DB VDD GND INV
+XSR S R Q Qbar VDD GND LATCH_SR
+.ends
+
+.subckt DFF_MS D CLK Q Qbar VDD GND
+XClock1 CLK DLY1 VDD GND INV
+XClock2 DLY1 DLY2 VDD GND INV
+XClock3 DLY2 DLY3 VDD GND INV
+XClock4 DLY3 DLY4 VDD GND INV
+XClock5 DLY4 DLY5 VDD GND INV
+XClock6 DLY5 DLY6 VDD GND INV
+XEnableM CLK DLY6 EN_M VDD GND NOR2_COMPACT
+XMaster D EN_M QM Master/Qbar VDD GND LATCH_D
+XEnableS CLK DLY6 EN_S VDD GND AND2_COMPACT
+XSlave QM EN_S Q Qbar VDD GND LATCH_D
+.ends
+

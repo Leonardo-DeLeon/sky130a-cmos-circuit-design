@@ -1,0 +1,105 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "/tmp/sky130_25d_20261127T192001Z/Validacion con espacio/DEC38/scripts/extraer_rc.tcl" from command line.
+Cell DEC38 read from current working directory
+Cell PREDEC_AB read from current working directory
+Cell AND2_COMPACT read from current working directory
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  89.810 x 28.285  (-26.180, -0.935), ( 63.630,  27.350)  2540.276  
+lambda:   8981.00 x 2828.50  (-2618.00, -93.50), ( 6363.00,  2735.00)  25402758.00
+internal:  17962 x 5657    ( -5236, -187  ), ( 12726,  5470 )  101611034 
+The current style is "ngspice()".
+Extracting DEC38_RC into DEC38_RC.ext:
+Processing DEC38_RC
+Processing cell DEC38_RC for resistance extraction.
+Extracting x_ab.x_p1.A
+Extracting x_ab.x_p2.B
+Extracting x_ab.P0
+Extracting x_ab.P1
+Extracting x_ab.P2
+Extracting x_ab.P3
+Extracting x_inv_c.out
+Extracting GND
+Extracting VDD
+Extracting A
+Extracting B
+Extracting C
+Extracting Y0
+Extracting Y1
+Extracting Y2
+Extracting Y3
+Extracting Y4
+Extracting Y5
+Extracting Y6
+Extracting Y7
+Total Nets: 44
+Nets extracted: 20 (0.454545)
+Nets output: 1 (0.022727)
+Extracting x_ab.x_p1.A
+Extracting x_ab.x_p2.B
+Extracting a_1500_0#
+Extracting a_2340_0#
+Extracting a_3180_0#
+Extracting a_4020_0#
+Extracting x_ab.P0
+Extracting x_ab.P1
+Extracting x_ab.P2
+Extracting x_ab.P3
+Extracting x_inv_c.out
+Extracting a_6380_0#
+Extracting a_7220_0#
+Extracting a_8060_0#
+Extracting a_8900_0#
+Extracting a_9740_0#
+Extracting a_10580_0#
+Extracting a_11420_0#
+Extracting a_12260_0#
+Extracting a_1588_0#
+Extracting a_2428_0#
+Extracting a_3268_0#
+Extracting a_4108_0#
+Extracting a_6468_0#
+Extracting a_7308_0#
+Extracting a_8148_0#
+Extracting a_8988_0#
+Extracting a_9828_0#
+Extracting a_10668_0#
+Extracting a_11508_0#
+Extracting a_12348_0#
+Extracting GND
+Extracting VDD
+Extracting A
+Extracting B
+Extracting C
+Extracting Y0
+Extracting Y1
+Extracting Y2
+Extracting Y3
+Extracting Y4
+Extracting Y5
+Extracting Y6
+Extracting Y7
+Total Nets: 44
+Nets extracted: 44 (1.000000)
+Nets output: 44 (1.000000)
+off
+exttospice finished.

@@ -1,0 +1,70 @@
+NAND4 post
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "post.inc"
+.temp 27
+VVDD vdd 0 1.8
+VR vprobe 0 0
+VA a 0 DC 0 PWL(0 0 160n 0.0 160.1n 1.8 340n 1.8 340.1n 0.0 360n 0.0 360.1n 1.8 500n 1.8)
+VB b 0 DC 0 PWL(0 0 80n 0.0 80.1n 1.8 240n 1.8 240.1n 0.0 320n 0.0 320.1n 1.8 380n 1.8 380.1n 0.0 400n 0.0 400.1n 1.8 500n 1.8)
+VC c 0 DC 0 PWL(0 0 40n 0.0 40.1n 1.8 120n 1.8 120.1n 0.0 200n 0.0 200.1n 1.8 280n 1.8 280.1n 0.0 320n 0.0 320.1n 1.8 420n 1.8 420.1n 0.0 440n 0.0 440.1n 1.8 500n 1.8)
+VD d 0 DC 0 PWL(0 0 20n 0.0 20.1n 1.8 60n 1.8 60.1n 0.0 100n 0.0 100.1n 1.8 140n 1.8 140.1n 0.0 180n 0.0 180.1n 1.8 220n 1.8 220.1n 0.0 260n 0.0 260.1n 1.8 300n 1.8 300.1n 0.0 320n 0.0 320.1n 1.8 460n 1.8 460.1n 0.0 480n 0.0 480.1n 1.8 500n 1.8)
+Xpost a b c d y_post vdd 0 NAND4
+CL_post y_post 0 10f
+Xpost_r vdd vdd vdd vdd y_post_r vdd 0 NAND4
+VP_post vprobe y_post_r 0
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+dc VA 0 1.8 0.005
+wrdata post_dc_a0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+dc VA 0 1.8 0.005
+wrdata post_dc_a1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+dc VB 0 1.8 0.005
+wrdata post_dc_b0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+dc VB 0 1.8 0.005
+wrdata post_dc_b1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VD DC=0.0
+dc VC 0 1.8 0.005
+wrdata post_dc_c0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VD DC=1.8
+dc VC 0 1.8 0.005
+wrdata post_dc_c1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=0.0
+dc VD 0 1.8 0.005
+wrdata post_dc_d0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=1.8
+dc VD 0 1.8 0.005
+wrdata post_dc_d1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0
+alter VB DC=0
+alter VC DC=0
+alter VD DC=0
+tran 10p 500n
+wrdata post_tran.tsv v(a) v(b) v(c) v(d) v(y_post)
+dc VR 0 0.05 0.001
+wrdata post_resistencia.tsv i(VP_post)
+quit
+.endc
+.end

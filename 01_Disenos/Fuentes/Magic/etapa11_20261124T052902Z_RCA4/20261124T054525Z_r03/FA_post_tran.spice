@@ -1,0 +1,20 @@
+FULL_ADDER_RC post TT 27 C 1.8 V
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include FA_post.inc
+VVDD VDD 0 1.8
+xDUT A B Cin S Cout VDD 0 FULL_ADDER_RC
+CLS S 0 10f
+CLCout Cout 0 10f
+VA A 0 PWL(0p 1.8)
+VB B 0 PWL(0p 1.8 12000p 1.8 12100p 0 36000p 0 36100p 1.8)
+VCin Cin 0 PWL(0p 1.8)
+.control
+set wr_singlescale
+set numdgt=12
+set wr_vecnames
+tran 10p 48000p 0 10p
+wrdata FA_post_tran.tsv v(A) v(B) v(Cin) v(S) v(Cout) v(xdut.s1) v(xdut.c1) v(xdut.c2)
+quit
+.endc
+.end

@@ -1,0 +1,81 @@
+* NGSPICE file created from CONTADOR4.ext - technology: sky130A
+
+.subckt AND2_COMPACT A B Z VDD GND
+X0 VDD B a_0_0# VDD sky130_fd_pr__pfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+X1 Z a_0_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X2 a_0_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 Z a_0_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1722 pd=1.66 as=0.0882 ps=0.84 w=0.42 l=0.15
+X4 a_88_0# A a_0_0# GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.0882 pd=0.84 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt INV input out VDD GND
+X0 out input VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 out input GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt OR2 A B Y VDD GND
+X0 Y a_88_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 a_88_188# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X2 Y a_88_0# GND GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 a_88_0# B a_88_188# VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X4 a_88_0# A GND GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X5 GND B a_88_0# GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt NOR2_COMPACT A B Z VDD GND
+X0 a_88_188# A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 Z B a_88_188# VDD sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X2 Z A GND GND sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 GND B Z GND sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+.ends
+
+.subckt LATCH_SR S R Q Qbar VDD GND
+Xnor_q R Qbar Q VDD GND NOR2_COMPACT
+Xnor_qbar S Q Qbar VDD GND NOR2_COMPACT
+.ends
+
+.subckt LATCH_D D EN Q Qbar VDD GND
+XGateR DB EN R VDD GND AND2_COMPACT
+XGateS D EN S VDD GND AND2_COMPACT
+XNotD D DB VDD GND INV
+XSR S R Q Qbar VDD GND LATCH_SR
+.ends
+
+.subckt DFF_MS D CLK Q Qbar VDD GND
+XClock1 CLK DLY1 VDD GND INV
+XClock2 DLY1 DLY2 VDD GND INV
+XClock3 DLY2 DLY3 VDD GND INV
+XClock4 DLY3 DLY4 VDD GND INV
+XClock5 DLY4 DLY5 VDD GND INV
+XClock6 DLY5 DLY6 VDD GND INV
+XEnableM CLK DLY6 EN_M VDD GND NOR2_COMPACT
+XMaster D EN_M QM Master/Qbar VDD GND LATCH_D
+XEnableS CLK DLY6 EN_S VDD GND AND2_COMPACT
+XSlave QM EN_S Q Qbar VDD GND LATCH_D
+.ends
+
+.subckt JK_FF J K CLK Q Qbar VDD GND
+XHoldTerm KB Q KB_Q VDD GND AND2_COMPACT
+XNext J_Qbar KB_Q D_JK VDD GND OR2
+XSetTerm J Qbar J_Qbar VDD GND AND2_COMPACT
+XState D_JK CLK Q Qbar VDD GND DFF_MS
+XNotK K KB VDD GND INV
+.ends
+
+.subckt CONTADOR4 CLK RST Q0 Q1 Q2 Q3 VDD GND
+XT2 Q0 Q1 T2 VDD GND AND2_COMPACT
+XT3 T2 Q2 T3 VDD GND AND2_COMPACT
+XNotReset RST NRST VDD GND INV
+XSet1 NRST Q0 J1 VDD GND AND2_COMPACT
+XSet2 NRST T2 J2 VDD GND AND2_COMPACT
+XBit0 NRST VDD CLK Q0 Bit0/Qbar VDD GND JK_FF
+XSet3 NRST T3 J3 VDD GND AND2_COMPACT
+XBit1 J1 K1 CLK Q1 Bit1/Qbar VDD GND JK_FF
+XBit2 J2 K2 CLK Q2 Bit2/Qbar VDD GND JK_FF
+XBit3 J3 K3 CLK Q3 Bit3/Qbar VDD GND JK_FF
+XReset2 RST T2 K2 VDD GND OR2
+XReset1 RST Q0 K1 VDD GND OR2
+XReset3 RST T3 K3 VDD GND OR2
+.ends
+

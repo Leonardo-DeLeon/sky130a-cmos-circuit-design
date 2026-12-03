@@ -1,0 +1,20 @@
+RING5 post VDD_1p85
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-05 abstol=1e-13 vntol=1e-7 plotwinsize=0 method=gear
+.include "../../../historico/fisico/RING5_RC.spice"
+VVDD VDD 0 1.85
+xosc VDD 0 OUT RING5_FLAT
+CLOAD OUT 0 10f
+IARR 0 xosc.n5 PWL(0 0 0.100n 0 0.105n 1u 0.135n 1u 0.140n 0)
+.save v(vdd) i(vvdd) v(xosc.n1) v(xosc.n2) v(xosc.n3) v(xosc.n4) v(xosc.n5) v(out)
+.save v(xosc.gnd.t0) v(xosc.gnd.t1) v(xosc.gnd.t10) v(xosc.gnd.t11) v(xosc.gnd.t12) v(xosc.gnd.t13) v(xosc.gnd.t14) v(xosc.gnd.t15)
+.save v(xosc.gnd.t2) v(xosc.gnd.t3) v(xosc.gnd.t4) v(xosc.gnd.t5) v(xosc.gnd.t6) v(xosc.gnd.t7) v(xosc.gnd.t8) v(xosc.gnd.t9)
+.save v(xosc.n1.t0) v(xosc.n1.t1) v(xosc.n1.t2) v(xosc.n1.t3) v(xosc.n2.t0) v(xosc.n2.t1) v(xosc.n2.t2) v(xosc.n2.t3)
+.save v(xosc.n3.t0) v(xosc.n3.t1) v(xosc.n3.t2) v(xosc.n3.t3) v(xosc.n4.t0) v(xosc.n4.t1) v(xosc.n4.t2) v(xosc.n4.t3)
+.save v(xosc.n5.t0) v(xosc.n5.t1) v(xosc.n5.t2) v(xosc.n5.t3) v(xosc.n5.t4) v(xosc.n5.t5) v(xosc.n5.t6) v(xosc.n5.t7)
+.save v(xosc.n5.t8) v(xosc.n5.t9) v(xosc.out.t0) v(xosc.out.t1) v(xosc.out.t2) v(xosc.out.t3) v(xosc.out.t4) v(xosc.out.t5)
+.save v(xosc.vdd.t0) v(xosc.vdd.t1) v(xosc.vdd.t10) v(xosc.vdd.t11) v(xosc.vdd.t12) v(xosc.vdd.t13) v(xosc.vdd.t14) v(xosc.vdd.t15)
+.save v(xosc.vdd.t2) v(xosc.vdd.t3) v(xosc.vdd.t4) v(xosc.vdd.t5) v(xosc.vdd.t6) v(xosc.vdd.t7) v(xosc.vdd.t8) v(xosc.vdd.t9)
+.tran 1p 55n 0 1p
+.end

@@ -1,0 +1,6 @@
+set USER_CONF_DIR [file join $env(SKY130_SCRATCH) preferencias]
+file mkdir $USER_CONF_DIR
+source [file join $env(PDK_ROOT) $env(PDK) libs.tech xschem xschemrc]
+set XSCHEM_LIBRARY_PATH "$env(SKY130_DESIGN):$XSCHEM_LIBRARY_PATH"
+set netlist_dir $env(SKY130_SCRATCH)
+set undo_type memory

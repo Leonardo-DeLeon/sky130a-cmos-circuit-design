@@ -1,0 +1,250 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/extraer_rc.tcl" from command line.
+Cell CMP4 read from current working directory
+Processing timestamp mismatches.
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Timestamp mismatches found in these cells: OR2.
+Cell AND2_COMPACT read from current working directory
+Cell CMP2 read from current working directory
+Cell CMP1 read from current working directory
+Cell INV read from current working directory
+Cell XNOR2 read from current working directory
+"XNOR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: OR2, XNOR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1034.010 x 93.880  (-25.480, -13.200), ( 1008.530,  80.680)  97072.859 
+lambda:   103401.00 x 9388.00  (-2548.00, -1320.00), ( 100853.00,  8068.00)  970728576.00
+internal: 206802 x 18776   ( -5096, -2640 ), ( 201706,  16136)  3882914352
+The current style is "ngspice()".
+Extracting CMP4_RC into CMP4_RC.ext:
+Processing CMP4_RC
+Processing cell CMP4_RC for resistance extraction.
+Extracting a_260_0#
+Extracting a_6660_0#
+Extracting a_13060_0#
+Extracting a_40860_0#
+Extracting a_47260_0#
+Extracting a_53660_0#
+Extracting a_110760_0#
+Extracting a_117160_0#
+Extracting a_123560_0#
+Extracting a_151360_0#
+Extracting a_157760_0#
+Extracting a_164160_0#
+Extracting a_3200_0#
+Extracting a_9600_0#
+Extracting a_16000_0#
+Extracting xCMP2_H.xMSB.xEQ.xor_ab
+Extracting a_22400_0#
+Extracting xCMP2_H.xMSB.xIB.out
+Extracting xCMP2_H.xMSB.xLT.A
+Extracting xCMP2_H.xMSB.GT
+Extracting xCMP2_H.xMSB.LT
+Extracting a_43800_0#
+Extracting a_50200_0#
+Extracting a_56600_0#
+Extracting xCMP2_H.xLSB.xEQ.xor_ab
+Extracting a_63000_0#
+Extracting xCMP2_H.xLSB.xIB.out
+Extracting xCMP2_H.xLSB.xLT.A
+Extracting xCMP2_H.E1
+Extracting xCMP2_H.xPG.B
+Extracting xCMP2_H.E0
+Extracting xCMP2_H.xPL.B
+Extracting xCMP2_H.xPG.Z
+Extracting EQ_H
+Extracting xCMP2_H.xPL.Z
+Extracting GT_L
+Extracting EQ_L
+Extracting LT_L
+Extracting GT_H
+Extracting LT_H
+Extracting PG
+Extracting PL
+Extracting a_113700_0#
+Extracting a_120100_0#
+Extracting a_126500_0#
+Extracting xCMP2_L.xMSB.xEQ.xor_ab
+Extracting a_132900_0#
+Extracting xCMP2_L.xMSB.xIB.out
+Extracting xCMP2_L.xMSB.xLT.A
+Extracting xCMP2_L.xMSB.GT
+Extracting xCMP2_L.xMSB.LT
+Extracting a_154300_0#
+Extracting a_160700_0#
+Extracting a_167100_0#
+Extracting xCMP2_L.xLSB.xEQ.xor_ab
+Extracting a_173500_0#
+Extracting xCMP2_L.xLSB.xIB.out
+Extracting xCMP2_L.xLSB.xLT.A
+Extracting xCMP2_L.E1
+Extracting xCMP2_L.xPG.B
+Extracting xCMP2_L.E0
+Extracting xCMP2_L.xPL.B
+Extracting xCMP2_L.xPG.Z
+Extracting xCMP2_L.xPL.Z
+Extracting GND
+Extracting VDD
+Extracting A3
+Extracting B3
+Extracting A2
+Extracting B2
+Extracting A1
+Extracting B1
+Extracting A0
+Extracting B0
+Extracting EQ
+Total Nets: 123
+Nets extracted: 75 (0.609756)
+Nets output: 34 (0.276423)
+Extracting a_260_0#
+Extracting a_6660_0#
+Extracting a_13060_0#
+Extracting a_40860_0#
+Extracting a_47260_0#
+Extracting a_53660_0#
+Extracting a_110760_0#
+Extracting a_117160_0#
+Extracting a_123560_0#
+Extracting a_151360_0#
+Extracting a_157760_0#
+Extracting a_164160_0#
+Extracting a_3200_0#
+Extracting a_9600_0#
+Extracting a_16000_0#
+Extracting xCMP2_H.xMSB.xEQ.xor_ab
+Extracting a_22400_0#
+Extracting xCMP2_H.xMSB.xIB.out
+Extracting a_33000_0#
+Extracting xCMP2_H.xMSB.xLT.A
+Extracting a_35500_0#
+Extracting xCMP2_H.xMSB.GT
+Extracting xCMP2_H.xMSB.LT
+Extracting a_33088_0#
+Extracting a_35588_0#
+Extracting a_43800_0#
+Extracting a_50200_0#
+Extracting a_56600_0#
+Extracting xCMP2_H.xLSB.xEQ.xor_ab
+Extracting a_63000_0#
+Extracting xCMP2_H.xLSB.xIB.out
+Extracting a_73600_0#
+Extracting xCMP2_H.xLSB.xLT.A
+Extracting a_76100_0#
+Extracting xCMP2_H.E1
+Extracting xCMP2_H.xPG.B
+Extracting a_80400_0#
+Extracting xCMP2_H.E0
+Extracting a_82800_0#
+Extracting xCMP2_H.xPL.B
+Extracting a_85200_0#
+Extracting xCMP2_H.xPG.Z
+Extracting EQ_H
+Extracting xCMP2_H.xPL.Z
+Extracting a_87688_0#
+Extracting a_90288_0#
+Extracting GT_L
+Extracting a_92500_0#
+Extracting EQ_L
+Extracting a_94900_0#
+Extracting LT_L
+Extracting a_97300_0#
+Extracting a_87688_188#
+Extracting GT_H
+Extracting a_90288_188#
+Extracting LT_H
+Extracting PG
+Extracting PL
+Extracting a_99688_0#
+Extracting a_102188_0#
+Extracting a_99688_188#
+Extracting a_102188_188#
+Extracting a_73688_0#
+Extracting a_76188_0#
+Extracting a_80488_0#
+Extracting a_82888_0#
+Extracting a_85288_0#
+Extracting a_92588_0#
+Extracting a_94988_0#
+Extracting a_97388_0#
+Extracting a_113700_0#
+Extracting a_120100_0#
+Extracting a_126500_0#
+Extracting xCMP2_L.xMSB.xEQ.xor_ab
+Extracting a_132900_0#
+Extracting xCMP2_L.xMSB.xIB.out
+Extracting a_143500_0#
+Extracting xCMP2_L.xMSB.xLT.A
+Extracting a_146000_0#
+Extracting xCMP2_L.xMSB.GT
+Extracting xCMP2_L.xMSB.LT
+Extracting a_143588_0#
+Extracting a_146088_0#
+Extracting a_154300_0#
+Extracting a_160700_0#
+Extracting a_167100_0#
+Extracting xCMP2_L.xLSB.xEQ.xor_ab
+Extracting a_173500_0#
+Extracting xCMP2_L.xLSB.xIB.out
+Extracting a_184100_0#
+Extracting xCMP2_L.xLSB.xLT.A
+Extracting a_186600_0#
+Extracting xCMP2_L.E1
+Extracting xCMP2_L.xPG.B
+Extracting a_190900_0#
+Extracting xCMP2_L.E0
+Extracting a_193300_0#
+Extracting xCMP2_L.xPL.B
+Extracting a_195700_0#
+Extracting xCMP2_L.xPG.Z
+Extracting xCMP2_L.xPL.Z
+Extracting a_198188_0#
+Extracting a_200788_0#
+Extracting a_198188_188#
+Extracting a_200788_188#
+Extracting a_184188_0#
+Extracting a_186688_0#
+Extracting a_190988_0#
+Extracting a_193388_0#
+Extracting a_195788_0#
+Extracting GND
+Extracting VDD
+Extracting A3
+Extracting B3
+Extracting A2
+Extracting B2
+Extracting A1
+Extracting B1
+Extracting A0
+Extracting B0
+Extracting EQ
+Extracting GT
+Extracting LT
+Total Nets: 123
+Nets extracted: 123 (1.000000)
+Nets output: 123 (1.000000)
+off
+exttospice finished.

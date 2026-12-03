@@ -1,0 +1,8 @@
+high_ns,low_ns,period_ns,ok,successful,checked,first_failure,path
+7,7,14,True,18,18,,pulso_7_7
+5,8,13,True,18,18,,pulso_5_8
+4.5,4.5,9.0,False,17,18,10,pulso_4.5_4.5
+3,13,16,False,1,18,3,pulso_3_13
+13,3,16,True,18,18,,pulso_13_3
+1,13,14,False,1,18,3,pulso_1_13
+13,1,14,False,2,18,4,pulso_13_1

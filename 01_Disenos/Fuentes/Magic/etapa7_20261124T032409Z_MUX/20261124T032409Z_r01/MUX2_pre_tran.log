@@ -1,0 +1,34 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: mux2_pre | tt, vdd=1.8, 27 c, cl=10 ff
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xdut.sn                                    1.8
+s                                            0
+xdut.n0                                    1.8
+d0                                           0
+xdut.x_lo.net1                     1.22701e-10
+xdut.n1                                    1.8
+d1                                           0
+xdut.x_hi.net1                       0.0222302
+y                                  2.90893e-09
+xdut.x_y.net1                      1.45447e-09
+vs#branch                                    0
+vd1#branch                                   0
+vd0#branch                                   0
+vsupply#branch                      -9.464e-12
+
+ Reference value :  0.00000e+00 Reference value :  2.14200e-08 Reference value :  4.97200e-08 Reference value :  8.12800e-08 Reference value :  1.09380e-07 Reference value :  1.32300e-07 Reference value :  1.64020e-07 Reference value :  1.94000e-07
+No. of Data Rows : 10310
+ngspice-47 done

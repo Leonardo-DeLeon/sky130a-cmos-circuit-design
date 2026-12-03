@@ -1,0 +1,35 @@
+{
+  "top": "CS_AMP",
+  "orden_esquematico": [
+    "vin",
+    "vout",
+    "gnd"
+  ],
+  "orden_rc": [
+    "vin",
+    "vout",
+    "gnd"
+  ],
+  "dispositivos_DGSB": [
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "W_um": 10.0,
+      "L_um": 1.0,
+      "nf": 1.0,
+      "mult": 1.0,
+      "m": 1.0,
+      "D": "vout",
+      "G": "vin",
+      "S": "gnd",
+      "B": "gnd"
+    }
+  ],
+  "resistores": 141,
+  "capacitores": 5,
+  "nodos_por_red_al_reducir": {
+    "vin": 2,
+    "vout": 2,
+    "gnd": 82
+  },
+  "rc_sha256": "35c00127c2d6d83c8e839cd52b45bd713644b5b5fe2489cdd997c17d0df646a6"
+}

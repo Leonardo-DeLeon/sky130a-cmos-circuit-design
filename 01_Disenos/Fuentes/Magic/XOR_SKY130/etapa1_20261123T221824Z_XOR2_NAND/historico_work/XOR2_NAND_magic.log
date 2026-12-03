@@ -1,0 +1,38 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@WINDOWS_HISTORICO@/XOR_SKY130/XOR2_NAND_verify.tcl" from command line.
+Cell XOR2_NAND read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  124.750 x 16.500  (-0.850, -13.200), ( 123.900,  3.300)  2058.375  
+lambda:   12475.00 x 1650.00  (-85.00, -1320.00), ( 12390.00,  330.00)  20583750.00
+internal:  24950 x 3300    (  -170, -2640 ), ( 24780,  660  )  82335000  
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT=0
+No errors found.
+DRC_DETAILS=
+BBOX=-170 -2640 24780 660
+Extracting XOR2_NAND into XOR2_NAND.ext:
+Processing XOR2_NAND
+exttospice finished.
+exttospice finished.
+   Generating output for cell XOR2_NAND
+"XOR2_NAND" has a zero timestamp; it should be written out
+    to establish a correct timestamp.

@@ -1,0 +1,243 @@
+{
+  "puertos": [
+    "a1",
+    "a0",
+    "b1",
+    "b0",
+    "gt",
+    "eq",
+    "lt",
+    "vdd",
+    "gnd"
+  ],
+  "instancias": {
+    "eq": [
+      "and2_compact",
+      {
+        "a": "e1",
+        "b": "e0",
+        "z": "eq",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "gt": [
+      "or2",
+      {
+        "a": "g1",
+        "b": "pg",
+        "y": "gt",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "msb": [
+      "cmp1",
+      {
+        "a": "a1",
+        "b": "b1",
+        "gt": "g1",
+        "eq": "e1",
+        "lt": "l1",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "pg": [
+      "and2_compact",
+      {
+        "a": "e1",
+        "b": "g0",
+        "z": "pg",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "pl": [
+      "and2_compact",
+      {
+        "a": "e1",
+        "b": "l0",
+        "z": "pl",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "lsb": [
+      "cmp1",
+      {
+        "a": "a0",
+        "b": "b0",
+        "gt": "g0",
+        "eq": "e0",
+        "lt": "l0",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "lt": [
+      "or2",
+      {
+        "a": "l1",
+        "b": "pl",
+        "y": "lt",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ]
+  },
+  "cmp1": {
+    "gt": [
+      "and2_compact",
+      {
+        "a": "a",
+        "b": "nb",
+        "z": "gt",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "eq": [
+      "xnor2",
+      {
+        "a": "a",
+        "b": "b",
+        "vdd": "vdd",
+        "gnd": "gnd",
+        "y": "eq"
+      }
+    ],
+    "ia": [
+      "inver",
+      {
+        "input": "a",
+        "out": "na",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "ib": [
+      "inver",
+      {
+        "input": "b",
+        "out": "nb",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ],
+    "lt": [
+      "and2_compact",
+      {
+        "a": "na",
+        "b": "b",
+        "z": "lt",
+        "vdd": "vdd",
+        "gnd": "gnd"
+      }
+    ]
+  },
+  "mos": 98,
+  "inventario": [
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cuerpo": "gnd",
+      "W_um": 0.42,
+      "L_um": 0.15,
+      "nf": 1.0,
+      "mult": 1.0,
+      "cantidad": 33
+    },
+    {
+      "modelo": "sky130_fd_pr__nfet_01v8",
+      "cuerpo": "gnd",
+      "W_um": 3.0,
+      "L_um": 0.3,
+      "nf": 1.0,
+      "mult": 1.0,
+      "cantidad": 16
+    },
+    {
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cuerpo": "vdd",
+      "W_um": 0.42,
+      "L_um": 0.15,
+      "nf": 1.0,
+      "mult": 1.0,
+      "cantidad": 33
+    },
+    {
+      "modelo": "sky130_fd_pr__pfet_01v8",
+      "cuerpo": "vdd",
+      "W_um": 2.0,
+      "L_um": 0.3,
+      "nf": 1.0,
+      "mult": 1.0,
+      "cantidad": 16
+    }
+  ],
+  "copias_geometricas_identicas": true,
+  "resistencias_RC": 770,
+  "capacitancias_RC": 573,
+  "igualdades_RC": {
+    "e1": {
+      "nodos_R": 12,
+      "terminales_MOS": [
+        [
+          "x2",
+          1
+        ],
+        [
+          "x12",
+          0
+        ],
+        [
+          "x23",
+          1
+        ],
+        [
+          "x29",
+          1
+        ],
+        [
+          "x43",
+          1
+        ],
+        [
+          "x66",
+          1
+        ],
+        [
+          "x73",
+          1
+        ],
+        [
+          "x90",
+          0
+        ]
+      ],
+      "capacitores": 22
+    },
+    "e0": {
+      "nodos_R": 7,
+      "terminales_MOS": [
+        [
+          "x5",
+          0
+        ],
+        [
+          "x25",
+          0
+        ],
+        [
+          "x65",
+          1
+        ],
+        [
+          "x69",
+          1
+        ]
+      ],
+      "capacitores": 18
+    }
+  }
+}

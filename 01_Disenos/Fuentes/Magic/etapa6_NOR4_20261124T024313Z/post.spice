@@ -1,0 +1,88 @@
+NOR4 post
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "post.inc"
+.temp 27
+VVDD vdd 0 1.8
+VR vprobe 0 1.8
+VA a 0 DC 0 PWL(0 0 160n 0.0 160.1n 1.8 320n 1.8 320.1n 0.0 340n 0.0 340.1n 1.8 360n 1.8 360.1n 0.0 500n 0.0)
+VB b 0 DC 0 PWL(0 0 80n 0.0 80.1n 1.8 240n 1.8 240.1n 0.0 380n 0.0 380.1n 1.8 400n 1.8 400.1n 0.0 500n 0.0)
+VC c 0 DC 0 PWL(0 0 40n 0.0 40.1n 1.8 120n 1.8 120.1n 0.0 200n 0.0 200.1n 1.8 280n 1.8 280.1n 0.0 420n 0.0 420.1n 1.8 440n 1.8 440.1n 0.0 500n 0.0)
+VD d 0 DC 0 PWL(0 0 20n 0.0 20.1n 1.8 60n 1.8 60.1n 0.0 100n 0.0 100.1n 1.8 140n 1.8 140.1n 0.0 180n 0.0 180.1n 1.8 220n 1.8 220.1n 0.0 260n 0.0 260.1n 1.8 300n 1.8 300.1n 0.0 460n 0.0 460.1n 1.8 480n 1.8 480.1n 0.0 500n 0.0)
+Xpost a b c d y_post vdd 0 NOR4
+CL_post y_post 0 10f
+Xpost_r 0 0 0 0 y_post_r vdd 0 NOR4
+VP_post vprobe y_post_r 0
+Xpost_a a_ac_post_a 0 0 0 y_post_a vdd 0 NOR4
+CLcap_post_a y_post_a 0 10f
+VAC_post_a a_ac_post_a 0 DC 0 AC 1
+Xpost_b 0 b_ac_post_b 0 0 y_post_b vdd 0 NOR4
+CLcap_post_b y_post_b 0 10f
+VAC_post_b b_ac_post_b 0 DC 0 AC 1
+Xpost_c 0 0 c_ac_post_c 0 y_post_c vdd 0 NOR4
+CLcap_post_c y_post_c 0 10f
+VAC_post_c c_ac_post_c 0 DC 0 AC 1
+Xpost_d 0 0 0 d_ac_post_d y_post_d vdd 0 NOR4
+CLcap_post_d y_post_d 0 10f
+VAC_post_d d_ac_post_d 0 DC 0 AC 1
+.control
+set noaskquit
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+alter VB DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+dc VA 0 1.8 0.005
+wrdata post_dc_a0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VB DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+dc VA 0 1.8 0.005
+wrdata post_dc_a1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VC DC=0.0
+alter VD DC=0.0
+dc VB 0 1.8 0.005
+wrdata post_dc_b0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VC DC=1.8
+alter VD DC=1.8
+dc VB 0 1.8 0.005
+wrdata post_dc_b1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VD DC=0.0
+dc VC 0 1.8 0.005
+wrdata post_dc_c0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VD DC=1.8
+dc VC 0 1.8 0.005
+wrdata post_dc_c1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0.0
+alter VB DC=0.0
+alter VC DC=0.0
+dc VD 0 1.8 0.005
+wrdata post_dc_d0.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=1.8
+alter VB DC=1.8
+alter VC DC=1.8
+dc VD 0 1.8 0.005
+wrdata post_dc_d1.tsv v(a) v(b) v(c) v(d) v(y_post)
+alter VA DC=0
+alter VB DC=0
+alter VC DC=0
+alter VD DC=0
+tran 10p 500n
+wrdata post_tran.tsv v(a) v(b) v(c) v(d) v(y_post)
+dc VR 1.75 1.8 0.001
+wrdata post_resistencia.tsv i(VP_post)
+ac lin 2 1Meg 2Meg
+let cin_post_a=-imag(i(VAC_post_a))/(6.283185307179586*frequency)
+let cin_post_b=-imag(i(VAC_post_b))/(6.283185307179586*frequency)
+let cin_post_c=-imag(i(VAC_post_c))/(6.283185307179586*frequency)
+let cin_post_d=-imag(i(VAC_post_d))/(6.283185307179586*frequency)
+wrdata post_capacitancia.tsv cin_post_a cin_post_b cin_post_c cin_post_d
+quit
+.endc
+.end

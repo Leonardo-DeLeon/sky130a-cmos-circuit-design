@@ -1,0 +1,51 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa18_20261126T220725Z_Act27_INV_AMP/scripts/fisico.tcl" from command line.
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   1.610 x 2.980   (-0.700, -0.730), ( 0.910,  2.250)  4.798     
+lambda:   161.00 x 298.00  (-70.00, -73.00), ( 91.00,  225.00)  47978.00  
+internal:    322 x 596     (  -140, -146  ), (   182,  450  )  191912    
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT INV 0
+No errors found.
+DRC_DETAILS INV 
+The current style is "ngspice()".
+Extracting INV into INV.ext:
+Processing INV
+exttospice finished.
+Extracting INV into INV.ext:
+Processing INV
+Processing cell INV for resistance extraction.
+Extracting GND
+Total Nets: 4
+Nets extracted: 1 (0.250000)
+Nets output: 1 (0.250000)
+Extracting GND
+Extracting VDD
+Extracting input
+Extracting out
+Total Nets: 4
+Nets extracted: 4 (1.000000)
+Nets output: 4 (1.000000)
+off
+exttospice finished.

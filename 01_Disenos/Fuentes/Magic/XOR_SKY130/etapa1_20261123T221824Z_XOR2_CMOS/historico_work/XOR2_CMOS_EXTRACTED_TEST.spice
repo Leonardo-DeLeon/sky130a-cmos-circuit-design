@@ -1,0 +1,104 @@
+** sch_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_CMOS_TEST.sch
+**.subckt XOR2_CMOS_TEST
+xDUT A VDD 0 B Y XOR2_CMOS
+VA A 0 PWL(0 0.0 20n 0.0 20.1n 0.0 40n 0.0 40.1n 1.8 60n 1.8 60.1n 1.8 80n 1.8 80.1n 0.0 100n 0.0 100.1n 0.0 120n 0.0 120.1n 0.0
++ 140n 0.0 140.1n 1.8 160n 1.8 160.1n 0.0 180n 0.0 180.1n 0.0 200n 0.0 200.1n 0.0 220n 0.0 220.1n 1.8 240n 1.8 240.1n 1.8 260n 1.8
++ 260.1n 1.8 280n 1.8 280.1n 1.8 300n 1.8 300.1n 0.0 320n 0.0 320.1n 1.8 340n 1.8 340.1n 1.8 360n 1.8 360.1n 1.8 380n 1.8 380.1n 0.0)
+VB B 0 PWL(0 0.0 20n 0.0 20.1n 1.8 40n 1.8 40.1n 0.0 60n 0.0 60.1n 1.8 80n 1.8 80.1n 0.0 100n 0.0 100.1n 1.8 120n 1.8 120.1n 0.0
++ 140n 0.0 140.1n 0.0 160n 0.0 160.1n 1.8 180n 1.8 180.1n 0.0 200n 0.0 200.1n 1.8 220n 1.8 220.1n 1.8 240n 1.8 240.1n 0.0 260n 0.0
++ 260.1n 1.8 280n 1.8 280.1n 0.0 300n 0.0 300.1n 0.0 320n 0.0 320.1n 1.8 340n 1.8 340.1n 0.0 360n 0.0 360.1n 1.8 380n 1.8 380.1n 1.8)
+VVDD VDD 0 1.8
+Cload Y 0 10f
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.control
+tran 0.01n 400n
+set wr_singlescale
+set wr_vecnames
+wrdata XOR2_CMOS_EXTRACTED_waves.txt v(A) v(B) v(Y)
+meas tran a0 FIND v(A) AT=10n
+meas tran b0 FIND v(B) AT=10n
+meas tran y0 FIND v(Y) AT=10n
+meas tran a1 FIND v(A) AT=30n
+meas tran b1 FIND v(B) AT=30n
+meas tran y1 FIND v(Y) AT=30n
+meas tran a2 FIND v(A) AT=50n
+meas tran b2 FIND v(B) AT=50n
+meas tran y2 FIND v(Y) AT=50n
+meas tran a3 FIND v(A) AT=70n
+meas tran b3 FIND v(B) AT=70n
+meas tran y3 FIND v(Y) AT=70n
+if $?batchmode
+else
+plot v(A) v(B) v(Y)
+end
+.endc
+.save all
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  XOR2_CMOS.sym # of pins=5
+** sym_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_CMOS.sym
+** sch_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_CMOS.sch
+
+* NGSPICE file created from XOR2_CMOS.ext - technology: sky130A
+
+.subckt XOR2_CMOS A VDD GND B Y
+X0 a_6660_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X1 a_12800_0# B GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X2 a_260_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X3 Y A a_12800_0# GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X4 Y a_3460_0# a_6660_0# VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X5 a_3460_0# B GND GND sky130_fd_pr__nfet_01v8 ad=1 pd=4 as=1 ps=4 w=1 l=0.3
+X6 a_3460_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X7 Y a_260_0# a_6660_0# VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X8 a_16000_0# a_3460_0# GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X9 a_6660_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=4 pd=10 as=4 ps=10 w=4 l=0.3
+X10 Y a_260_0# a_16000_0# GND sky130_fd_pr__nfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X11 a_260_0# A GND GND sky130_fd_pr__nfet_01v8 ad=1 pd=4 as=1 ps=4 w=1 l=0.3
+C0 a_260_0# VDD 3.27396f
+C1 a_6660_0# A 0.6953f
+C2 a_3460_0# A 0.38017f
+C3 Y VDD 0.53838f
+C4 a_6660_0# a_260_0# 0.6979f
+C5 B a_12800_0# 0.44784f
+C6 a_3460_0# a_260_0# 0.3258f
+C7 a_16000_0# a_12800_0# 0.01636f
+C8 Y a_6660_0# 0.61835f
+C9 B a_16000_0# 0
+C10 Y a_3460_0# 1.32068f
+C11 a_6660_0# VDD 1.06935f
+C12 a_3460_0# VDD 0.73444f
+C13 a_12800_0# A 0.29746f
+C14 B A 0.36136f
+C15 a_6660_0# a_3460_0# 1.8097f
+C16 a_260_0# a_12800_0# 0.26853f
+C17 B a_260_0# 0.44831f
+C18 a_16000_0# a_260_0# 0.36017f
+C19 Y a_12800_0# 0.89992f
+C20 Y B 0.36737f
+C21 Y a_16000_0# 0.31996f
+C22 VDD a_12800_0# 0.03273f
+C23 B VDD 1.08679f
+C24 a_260_0# A 0.77227f
+C25 a_6660_0# a_12800_0# 0
+C26 B a_6660_0# 0.79713f
+C27 Y A 0.43729f
+C28 a_3460_0# a_12800_0# 0.29647f
+C29 B a_3460_0# 3.28741f
+C30 a_16000_0# a_3460_0# 0.56852f
+C31 Y a_260_0# 0.83953f
+C32 VDD A 4.77467f
+C33 Y GND 10.01377f
+C34 VDD GND 26.25266f
+C35 a_16000_0# GND 2.65287f
+C36 a_12800_0# GND 5.27858f
+C37 a_6660_0# GND 11.44948f
+.ends
+
+
+.end

@@ -1,0 +1,59 @@
+Warning: m=xx on .subckt line will override multiplier m hierarchy!
+
+Note: iref: dc value used for op instead of transient time=0 value.
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: hs a
+
+
+Circuit: * pre_80u: sky130a real, tt, 27 c
+
+option SCALE: Scale is set to 1e-06 for instance and model parameters
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+Note: iref: dc value used for op instead of transient time=0 value.
+Note: iref: dc value used for op instead of transient time=0 value.
+
+No. of Data Rows : 1
+vg = 1.150695e+00
+vo = 9.000000e-01
+io = 7.927228e-05
+m1_vgs = 1.150689e+00
+m1_vds = 1.150683e+00
+m1_vth = 5.504300e-01
+m1_vdsat = 4.691917e-01
+m1_id = 8.000000e-05
+m1_gm = 2.455118e-04
+m1_gds = 2.499929e-06
+m2_vgs = 1.150689e+00
+m2_vds = 8.999885e-01
+m2_vth = 5.504300e-01
+m2_vdsat = 4.691917e-01
+m2_id = 7.927228e-05
+m2_gm = 2.429610e-04
+m2_gds = 3.475232e-06
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 361
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+iref                                  0.965409
+id2                                        0.9
+vout#branch                       -3.98966e-05
+vdd#branch                              -4e-05
+
+ Reference value :  2.21100e-08
+No. of Data Rows : 2514
+ngspice-47 done

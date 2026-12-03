@@ -1,0 +1,777 @@
+Ngspice DC exhaustivo desde el netlist Xschem
+.control
+set num_threads=1
+source TB_MUX4.spice
+set wr_singlescale
+set numdgt=14
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 0
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 1
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 2
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 3
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 4
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 5
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 6
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 7
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 8
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 9
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 10
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 11
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 12
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 13
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 14
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 15
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 16
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 17
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 18
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 19
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 20
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 21
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 22
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 23
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 24
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 25
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 26
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 27
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 28
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 29
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 30
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 0
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 31
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 32
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 33
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 34
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 35
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 36
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 37
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 38
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 39
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 40
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 41
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 42
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 43
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 44
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 45
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 46
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 0
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 47
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 48
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 49
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 50
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 51
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 52
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 53
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 54
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 0
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 55
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 0
+op
+let indice = 56
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 57
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 58
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 0
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 59
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 0
+op
+let indice = 60
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 0
+alter VS1 1.8
+op
+let indice = 61
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 0
+op
+let indice = 62
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+alter VD0 1.8
+alter VD1 1.8
+alter VD2 1.8
+alter VD3 1.8
+alter VS0 1.8
+alter VS1 1.8
+op
+let indice = 63
+setscale indice
+wrdata estados_dc.tsv v(D0) v(D1) v(D2) v(D3) v(S0) v(S1) v(Y)
+set appendwrite
+destroy $curplot
+quit
+.endc
+.end

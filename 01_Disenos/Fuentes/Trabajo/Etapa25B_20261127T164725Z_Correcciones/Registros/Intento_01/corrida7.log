@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Herramientas/ejecutar.py", line 74, in <module>
+    main()
+  File "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Herramientas/ejecutar.py", line 45, in main
+    top = banco.stem.removeprefix('TB_')
+AttributeError: 'str' object has no attribute 'removeprefix'

@@ -1,0 +1,65 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa9_20261124T041950Z_HALF_ADDER/scripts/extraer_rc.tcl" from command line.
+Cell HALF_ADDER read from current working directory
+Cell XOR2_CMOS read from current working directory
+Scaled magic input cell XOR2_CMOS geometry by factor of 2
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  107.610 x 24.530  (-9.280, -11.400), ( 98.330,  13.130)  2639.673  
+lambda:   10761.00 x 2453.00  (-928.00, -1140.00), ( 9833.00,  1313.00)  26396732.00
+internal:  21522 x 4906    ( -1856, -2280 ), ( 19666,  2626 )  105586932 
+The current style is "ngspice()".
+Extracting HALF_ADDER_RC into HALF_ADDER_RC.ext:
+Processing HALF_ADDER_RC
+Processing cell HALF_ADDER_RC for resistance extraction.
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting GND
+Extracting VDD
+Extracting A
+Extracting B
+Extracting S
+Extracting C
+Total Nets: 13
+Nets extracted: 11 (0.846154)
+Nets output: 5 (0.384615)
+Extracting a_260_0#
+Extracting a_3460_0#
+Extracting a_6660_0#
+Extracting a_12800_0#
+Extracting a_16000_0#
+Extracting a_19200_0#
+Extracting a_19288_0#
+Extracting GND
+Extracting VDD
+Extracting A
+Extracting B
+Extracting S
+Extracting C
+Total Nets: 13
+Nets extracted: 13 (1.000000)
+Nets output: 13 (1.000000)
+off
+exttospice finished.

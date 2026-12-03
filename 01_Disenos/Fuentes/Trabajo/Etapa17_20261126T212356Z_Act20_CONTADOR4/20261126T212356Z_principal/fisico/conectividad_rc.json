@@ -1,0 +1,33 @@
+{
+  "ports": [
+    "clk",
+    "rst",
+    "q0",
+    "q1",
+    "q2",
+    "q3",
+    "vdd",
+    "gnd"
+  ],
+  "mos": 394,
+  "resistors": 3100,
+  "capacitors": 2336,
+  "resistive_nodes": 2830,
+  "dc_nets": 201,
+  "body": {
+    "PMOS": 197,
+    "NMOS": 197
+  },
+  "incident_capacitance_ff": {
+    "clk": 161.79412999999997,
+    "rst": 57.119,
+    "q0": 97.99314000000001,
+    "q1": 80.87980999999999,
+    "q2": 81.09342000000001,
+    "q3": 54.502390000000005,
+    "nrst": 65.26666,
+    "t2": 34.21307999999999,
+    "t3": 12.746810000000002
+  },
+  "identical_after_resistance_collapse": true
+}

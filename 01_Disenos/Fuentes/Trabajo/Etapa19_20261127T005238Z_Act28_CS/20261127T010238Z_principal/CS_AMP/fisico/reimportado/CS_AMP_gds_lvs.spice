@@ -1,0 +1,6 @@
+* NGSPICE file created from CS_AMP.ext - technology: sky130A
+
+.subckt CS_AMP VIN VOUT GND
+X0 VOUT VIN GND GND sky130_fd_pr__nfet_01v8 ad=5 pd=21 as=5 ps=21 w=10 l=1
+.ends
+

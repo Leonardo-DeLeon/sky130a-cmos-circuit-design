@@ -1,0 +1,48 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * nor2 referencia esquemática definitiva, 10 ff, tt, 27 c
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+z                                          1.8
+a                                            0
+b                                            0
+xu1.net1                                   1.8
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                        -3.6746e-12
+
+ Reference value :  0.00000e+00 Reference value :  3.42900e-08 Reference value :  4.01900e-08 Reference value :  4.26300e-08 Reference value :  5.74300e-08 Reference value :  7.38500e-08 Reference value :  9.29500e-08 Reference value :  1.32830e-07 Reference value :  1.85230e-07 Reference value :  2.32770e-07 Reference value :  2.80690e-07 Reference value :  3.26990e-07
+No. of Data Rows : 17104
+
+  Measurements for Transient Analysis
+
+z00                 =  1.80000e+00
+z01                 =  1.80000e+00
+z02                 =  3.62046e-08
+z03                 =  1.80000e+00
+z04                 =  3.58270e-06
+z05                 =  1.80000e+00
+z06                 =  1.85241e-06
+z07                 =  3.05592e-08
+z08                 =  3.05608e-08
+z09                 =  3.56938e-06
+z10                 =  3.05602e-08
+z11                 =  9.92022e-07
+z12                 =  3.56897e-06
+z13                 =  1.43492e-06
+z14                 =  2.83040e-09
+z15                 =  2.76424e-09
+z16                 =  1.80000e+00
+
+ngspice-47 done

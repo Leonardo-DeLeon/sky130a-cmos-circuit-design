@@ -1,0 +1,39 @@
+MUX2_pre | TT, VDD=1.8, 27 C, CL=10 fF
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "MUX2_pre.inc"
+Vsupply VDD 0 1.8
+Xdut D0 D1 S Y VDD 0 MUX2
+Cload Y 0 10f
+VD0 D0 0 PWL(0 0
++ 12n 0 12.15n 1.8
++ 36n 1.8 36.15n 0
++ 60n 0 60.15n 1.8
++ 84n 1.8 84.15n 0
++ 108n 0 108.15n 1.8
++ 120n 1.8 120.15n 0
++)
+VD1 D1 0 PWL(0 0
++ 24n 0 24.15n 1.8
++ 72n 1.8 72.15n 0
++ 144n 0 144.15n 1.8
++ 156n 1.8 156.15n 0
++ 168n 0 168.15n 1.8
++)
+VS S 0 PWL(0 0
++ 48n 0 48.15n 1.8
++ 96n 1.8 96.15n 0
++ 132n 0 132.15n 1.8
++ 168n 1.8 168.15n 0
++ 180n 0 180.15n 1.8
++ 192n 1.8 192.15n 0
++)
+.control
+set wr_singlescale
+set numdgt=12
+set wr_vecnames
+tran 20p 204n 0 20p
+wrdata MUX2_pre_tran.tsv v(D0) v(D1) v(S) v(Y) i(Vsupply)
+quit
+.endc
+.end

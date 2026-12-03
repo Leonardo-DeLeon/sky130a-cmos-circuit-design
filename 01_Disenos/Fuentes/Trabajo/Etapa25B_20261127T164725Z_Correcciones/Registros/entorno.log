@@ -1,0 +1,24 @@
+PDK_ROOT=/usr/local/share/pdk PDK=sky130A
+XSCHEM V3.4.8RC
+Copyright (C) 1998-2026 Stefan Schippers
+
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+******
+** ngspice-47 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2026, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Wed Sep  2 01:16:30 UTC 2026
+******
+Python 3.8.10
+76865030c2d1b4142084d3a42d6ee5f9d35848dae673187553170657784fa48d  /usr/local/share/pdk/sky130A/.config/nodeinfo.json
+70edf440f9bcf26d758db58a8736b51e883740a290590bc0a6907fc303ab0ef8  /usr/local/share/pdk/sky130A/libs.tech/xschem/xschemrc
+17c208a699228f5acb87bf59c09c22a4c4d3937b6766b4957737d34e8e075f64  /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
+29:        "sky130_fd_pr": "403964dc7f9cca5ec1a8cc7b4f2a6f532b781676",
+43:        "open_pdks": "1.0.607",
+47:        "open_pdks": "1fa8856ba7699464219b3c76b5345153ae191149",
+53:        "sky130_fd_pr": "403964dc7f9cca5ec1a8cc7b4f2a6f532b781676",

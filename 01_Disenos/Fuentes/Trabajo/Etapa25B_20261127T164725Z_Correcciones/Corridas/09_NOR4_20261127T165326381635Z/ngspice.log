@@ -1,0 +1,40 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: ngspice transitorio desde xschem
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: @PERFIL_HISTORICO@/proyectos/sky130a/01_disenos/trabajo/etapa25b_20261127t164725z_correcciones/corridas/09_nor4_20261127t165326381635z/tb_nor4.sch
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+y                                          1.8
+a                                            0
+b                                            0
+xdut.net2                                  1.8
+xdut.net1                                  1.8
+vdd                                        1.8
+xdut.net3                                  1.8
+c                                            0
+d                                            0
+vd#branch                                    0
+vc#branch                                    0
+vb#branch                                    0
+va#branch                                    0
+vvdd#branch                       -8.14881e-12
+
+ Reference value :  0.00000e+00 Reference value :  7.27850e-08 Reference value :  1.45915e-07 Reference value :  2.18285e-07 Reference value :  2.90355e-07 Reference value :  3.71595e-07 Reference value :  4.38585e-07
+No. of Data Rows : 50152
+binary raw file "ondas.raw"
+ngspice-47 done

@@ -1,0 +1,19 @@
+DC AND2 pre_b_a1
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.include "pre_dut.inc"
+.temp 27
+VVDD vdd 0 1.8
+VA a 0 1.8
+VB b 0 0
+XDUT a b y vdd 0 AND2_COMPACT
+CL y 0 10f
+.control
+set noaskquit
+set wr_vecnames
+set wr_singlescale
+set numdgt=12
+dc VB 0 1.8 0.01
+wrdata pre_b_a1.tsv v(a) v(b) v(y) i(vvdd)
+quit
+.endc
+.end

@@ -1,0 +1,31 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa4B_XNOR2_20261124T015229Z/MANIFIESTO_SHA256.json",
+  "comparacion_fisica": "compatibilidad.csv",
+  "puertos_xor_fisico": [
+    "A",
+    "VDD",
+    "B",
+    "GND",
+    "Y"
+  ],
+  "puertos_inv_fisico": [
+    "input",
+    "out",
+    "VDD",
+    "GND"
+  ],
+  "puertos_xnor": [
+    "A",
+    "B",
+    "VDD",
+    "GND",
+    "Y"
+  ],
+  "gds_sha256": "f90963b58b723df68639982af70b0e49c985645c0cf31a5c757058475dc9c054",
+  "referencia_sha256": "37fc9b1b25a359a0f729f28c1b01fef7103aaa609b84ea015b6158a3b2bc43b8",
+  "layout_sha256": "75501bbb63eef743a73d31c776ec811c3700ece91ccf3609df4603c116829145",
+  "extraido_sha256": "422d8c4faffb4c9198e11b3e4f9f7455ee17954110ac7db476ac8b681f16b5ab",
+  "post_sha256": "a771e1118c5294f9479063a2dbccdb07a55773d0a4c2df7d79fe821e8df7dc12"
+}

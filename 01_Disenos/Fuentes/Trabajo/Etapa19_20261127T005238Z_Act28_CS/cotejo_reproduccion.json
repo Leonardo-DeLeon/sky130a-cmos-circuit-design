@@ -1,0 +1,1882 @@
+{
+  "principal": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/20261127T010238Z_principal",
+  "reproduccion": "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/20261127T010238Z_reproduccion",
+  "variantes": {
+    "CS_AMP": {
+      "tablas": {
+        "comparacion_analogica.csv": {
+          "filas": 31,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "Vout en Q": {
+              "delta_abs": 3.422766067240346e-07,
+              "limite": 1e-05
+            },
+            "Corriente estática": {
+              "delta_abs": 1.7113830331538793e-05,
+              "limite": 0.01
+            },
+            "Potencia estática": {
+              "delta_abs": 3.0804894606717426e-05,
+              "limite": 0.01
+            },
+            "Corriente NMOS": {
+              "delta_abs": 1.7113824846148873e-05,
+              "limite": 0.01
+            },
+            "gm NMOS": {
+              "delta_abs": 9.961043423345473e-05,
+              "limite": 0.005
+            },
+            "gds NMOS": {
+              "delta_abs": 1.143221410870865e-06,
+              "limite": 0.005
+            },
+            "Margen de saturación NMOS en Q": {
+              "delta_abs": 3.427265085065301e-07,
+              "limite": 1e-05
+            },
+            "Ganancia diferencial en Q": {
+              "delta_abs": 5.216143350139646e-06,
+              "limite": 0.001
+            },
+            "Ganancia aproximada por gm y gds": {
+              "delta_abs": 1.7189676473350346e-06,
+              "limite": 0.001
+            },
+            "Ganancia AC en baja frecuencia": {
+              "delta_abs": 5.216855671008602e-06,
+              "limite": 0.001
+            },
+            "Magnitud en baja frecuencia": {
+              "delta_abs": 5.372825281568794e-06,
+              "limite": 0.001
+            },
+            "Fase AC a 1 MHz con 10 fF": {
+              "delta_abs": 6.010000674905314e-08,
+              "limite": 0.01
+            },
+            "Ancho de banda con 10 fF": {
+              "delta_abs": 0.00017786337195957458,
+              "limite": 0.05
+            },
+            "Resistencia de salida calculada": {
+              "delta_abs": 4.179154515782102e-07,
+              "limite": 0.01
+            },
+            "Resistencia de salida AC": {
+              "delta_abs": 7.791153251446303e-07,
+              "limite": 0.01
+            },
+            "Pico global de ganancia": {
+              "delta_abs": 4.854035505985621e-06,
+              "limite": 0.001
+            },
+            "Máxima ganancia dentro de región útil": {
+              "delta_abs": 4.854035505985621e-06,
+              "limite": 0.001
+            },
+            "Mínimo Vout útil": {
+              "delta_abs": 4.311497912579121e-07,
+              "limite": 1e-05
+            },
+            "Máximo Vout útil": {
+              "delta_abs": 9.771276232584114e-09,
+              "limite": 1e-05
+            },
+            "Excursión útil medida": {
+              "delta_abs": 8.33737969774262e-08,
+              "limite": 1e-05
+            },
+            "THD a mayor amplitud conforme": {
+              "delta_abs": 3.3157608014811046e-07,
+              "limite": 0.001
+            },
+            "THD a 1 mV pico": {
+              "delta_abs": 4.1772278872032054e-08,
+              "limite": 0.001
+            },
+            "THD a 50 mV pico": {
+              "delta_abs": 1.0760372592955036e-06,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "comparacion_cargas.csv": {
+          "filas": 3,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ancho_post_MHz": {
+              "delta_abs": 0.00017786337195957458,
+              "limite": 0.001
+            },
+            "delta_pct": {
+              "delta_abs": 3.54622214828737e-05,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "comparacion_transitorio.csv": {
+          "filas": 19,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ganancia_fundamental_V_V_post": {
+              "delta_abs": 5.216840628818886e-06,
+              "limite": 0.001
+            },
+            "fase_deg_post": {
+              "delta_abs": 6.064877311473538e-08,
+              "limite": 0.01
+            },
+            "thd_2_a_10_pct_post": {
+              "delta_abs": 1.084074991108963e-06,
+              "limite": 0.001
+            },
+            "vout_pp_V_post": {
+              "delta_abs": 4.856801155694868e-07,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_100f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 5.21685567811403e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 2.639196869935745e-06,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 5.21685633536606e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 8.387432721690402e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 0.0002114865461138038,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_10f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 5.216856964196381e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 3.0760113460814864e-06,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 5.2168571169630695e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 9.887420187482121e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 0.00023959643271354025,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_50f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 5.216855957002053e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 2.690351678324987e-06,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 5.2168571720301316e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 7.974637881602575e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 0.00021610810583894136,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_medidas.csv": {
+          "filas": 3,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "av_bf_V_V": {
+              "delta_abs": 5.216855676337673e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 5.216855676337673e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 5.3728252851215075e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 6.008349373587407e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 177.86337196826935,
+              "limite": 37531.56301234307
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 177.86337196826935,
+              "limite": 37531.56301234307
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 5.216810807340266e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 6.010000674905314e-08,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/dc.csv": {
+          "filas": 9001,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_V": {
+              "delta_abs": 6.532684156401736e-07,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 3.266342076912836e-11,
+              "limite": 1e-08
+            },
+            "n_gm": {
+              "delta_abs": 3.215493618981616e-10,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 5.184320602479552e-10,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 6.318019158790388e-11,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 6.053644482917342e-07,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 7.059008866328043e-08,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 7.0590169219285e-08,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 3.2663425688695714e-11,
+              "limite": 1e-08
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 8.902602388616287e-08,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 6.531759030592443e-07,
+              "limite": 1e-05
+            },
+            "av_diferencial_V_V": {
+              "delta_abs": 2.0138780921108435e-05,
+              "limite": 0.001
+            },
+            "n_vdsat": {
+              "delta_abs": 5.425749244336586e-08,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 1.8435935444927054e-08,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "post/repol_ac.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 5.232767550822359e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 3.084580141532456e-06,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 5.2327678687902335e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 9.902548598006433e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 0.0002396860540443413,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/transitorio_medidas.csv": {
+          "filas": 19,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ganancia_fundamental_V_V": {
+              "delta_abs": 5.216840628818886e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 6.064877311473538e-08,
+              "limite": 0.01
+            },
+            "error_ganancia_pct": {
+              "delta_abs": 2.1344092604458353e-06,
+              "limite": 0.001
+            },
+            "error_fase_deg": {
+              "delta_abs": 1.8707169147091918e-09,
+              "limite": 0.01
+            },
+            "thd_2_a_10_pct": {
+              "delta_abs": 1.084074991108963e-06,
+              "limite": 0.001
+            },
+            "h2_pct": {
+              "delta_abs": 1.0766942195594709e-06,
+              "limite": 0.001
+            },
+            "h3_pct": {
+              "delta_abs": 9.093317042685456e-07,
+              "limite": 0.001
+            },
+            "vout_pp_V": {
+              "delta_abs": 4.856801155694868e-07,
+              "limite": 1e-05
+            },
+            "vout_min_V": {
+              "delta_abs": 6.226592622615712e-07,
+              "limite": 1e-05
+            },
+            "vout_max_V": {
+              "delta_abs": 3.4175437191308333e-07,
+              "limite": 1e-05
+            },
+            "margen_riel_V": {
+              "delta_abs": 3.4175437191308333e-07,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "pre/ac_100f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_10f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_50f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_medidas.csv": {
+          "filas": 3,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/dc.csv": {
+          "filas": 9001,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/transitorio_medidas.csv": {
+          "filas": 19,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        }
+      },
+      "resumenes": {
+        "pre/resumen.json": {
+          "filas": 1,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "post/resumen.json": {
+          "filas": 1,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_util_min_V": {
+              "delta_abs": 4.311497912579121e-07,
+              "limite": 1e-05
+            },
+            "vout_util_max_V": {
+              "delta_abs": 9.771276232584114e-09,
+              "limite": 1e-05
+            },
+            "excursion_dc_pp_V": {
+              "delta_abs": 4.213785149698168e-07,
+              "limite": 1e-05
+            },
+            "vout_centro_V": {
+              "delta_abs": 3.4436644780200254e-07,
+              "limite": 1e-05
+            },
+            "ganancia_max_V_V": {
+              "delta_abs": 4.854035505985621e-06,
+              "limite": 0.001
+            },
+            "ganancia_max_util_V_V": {
+              "delta_abs": 4.854035505985621e-06,
+              "limite": 0.001
+            },
+            "n_margen_sat_min_V": {
+              "delta_abs": 4.301201029510704e-07,
+              "limite": 1e-05
+            },
+            "n_sobreumbral_min_V": {
+              "delta_abs": 5.050251328242439e-09,
+              "limite": 1e-05
+            },
+            "vout_Q_V": {
+              "delta_abs": 3.422766067240346e-07,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 1.7113830331713133e-11,
+              "limite": 1e-08
+            },
+            "potencia_W": {
+              "delta_abs": 3.0804894605215155e-11,
+              "limite": 1e-08
+            },
+            "rout_gds_ohm": {
+              "delta_abs": 0.00041791545299929567,
+              "limite": 10
+            },
+            "av_gm_gds_V_V": {
+              "delta_abs": 1.7189676473350346e-06,
+              "limite": 0.001
+            },
+            "n_gm": {
+              "delta_abs": 9.961043421309254e-11,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 1.1432214106177037e-12,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 2.482084064106202e-11,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 3.139825838216481e-07,
+              "limite": 1e-05
+            },
+            "n_vdsat": {
+              "delta_abs": 2.8743924657126385e-08,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 3.2588594933713466e-08,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 8.51459769357632e-09,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 3.258903437245494e-08,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 1.7113824842939634e-11,
+              "limite": 1e-08
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 4.1103192627289786e-08,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 3.427265085065301e-07,
+              "limite": 1e-05
+            },
+            "av_bf_V_V": {
+              "delta_abs": 5.216855671008602e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 5.216855671008602e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 5.372825281568794e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 6.008349373587407e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 177.86337196826935,
+              "limite": 37531.56301234307
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 177.86337196826935,
+              "limite": 37531.56301234307
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 5.216810807340266e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 6.010000674905314e-08,
+              "limite": 0.01
+            },
+            "av_dc_V_V": {
+              "delta_abs": 5.216143350139646e-06,
+              "limite": 0.001
+            },
+            "rout_ac_ohm": {
+              "delta_abs": 0.0007791153257130645,
+              "limite": 10
+            },
+            "excursion_lineal_pp_V": {
+              "delta_abs": 8.33737969774262e-08,
+              "limite": 1e-05
+            },
+            "thd_max_lineal_pct": {
+              "delta_abs": 3.3157608014811046e-07,
+              "limite": 0.001
+            },
+            "thd_1mV_pct": {
+              "delta_abs": 4.1772278872032054e-08,
+              "limite": 0.001
+            },
+            "thd_50mV_pct": {
+              "delta_abs": 1.0760372592955036e-06,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "post/repolarizacion.json": {
+          "filas": 1,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_Q_V": {
+              "delta_abs": 3.443665630431525e-07,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 1.721832814944712e-11,
+              "limite": 1e-08
+            },
+            "potencia_W": {
+              "delta_abs": 3.099299067171532e-11,
+              "limite": 1e-08
+            },
+            "rout_gds_ohm": {
+              "delta_abs": 0.0004229229671182111,
+              "limite": 10
+            },
+            "av_gm_gds_V_V": {
+              "delta_abs": 1.72102233619853e-06,
+              "limite": 0.001
+            },
+            "n_gm": {
+              "delta_abs": 9.987826462155153e-11,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 1.1574380319332106e-12,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 2.4894705546139873e-11,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 3.1595683003260433e-07,
+              "limite": 1e-05
+            },
+            "n_vdsat": {
+              "delta_abs": 2.8864170192877125e-08,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 3.272237725227001e-08,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 8.54954029794186e-09,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 3.27228195644725e-08,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 1.7218321305420906e-11,
+              "limite": 1e-08
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 4.127191755021187e-08,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 3.448210001977259e-07,
+              "limite": 1e-05
+            },
+            "av_bf_V_V": {
+              "delta_abs": 5.232766572049741e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 5.232766572049741e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 5.378595439253786e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 6.005507202644367e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 177.67928558588028,
+              "limite": 37522.83915951213
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 177.67928558588028,
+              "limite": 37522.83915951213
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 5.232720015513337e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 6.00936118644313e-08,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        }
+      },
+      "netlists_identicos": {
+        "CS_AMP.spice": true,
+        "CS_AMP_TEST.spice": true,
+        "fisico/CS_AMP_lvs.spice": true,
+        "fisico/reimportado/CS_AMP_gds_lvs.spice": true
+      },
+      "layout_coincide": true,
+      "gds": [
+        {
+          "sha256_archivo": "8a3251dc9d0ed3489184bea2ad2ca63f78de9b265173f82f249aa3a50817a79a",
+          "sha256_sin_fechas": "f4458957953ad1f165bae7e226fded244a5910c5f5b6fb79b5f2bb469447b8b6"
+        },
+        {
+          "sha256_archivo": "611cfd071db5aa4ae2c7824e40874902187278c069295b41ececd3f348b469a4",
+          "sha256_sin_fechas": "f4458957953ad1f165bae7e226fded244a5910c5f5b6fb79b5f2bb469447b8b6"
+        }
+      ],
+      "rc": [
+        {
+          "top": "CS_AMP",
+          "orden_esquematico": [
+            "vin",
+            "vout",
+            "gnd"
+          ],
+          "orden_rc": [
+            "vin",
+            "vout",
+            "gnd"
+          ],
+          "dispositivos_DGSB": [
+            {
+              "modelo": "sky130_fd_pr__nfet_01v8",
+              "W_um": 10.0,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vin",
+              "S": "gnd",
+              "B": "gnd"
+            }
+          ],
+          "resistores": 141,
+          "capacitores": 5,
+          "nodos_por_red_al_reducir": {
+            "vin": 2,
+            "vout": 2,
+            "gnd": 82
+          },
+          "rc_sha256": "35c00127c2d6d83c8e839cd52b45bd713644b5b5fe2489cdd997c17d0df646a6"
+        },
+        {
+          "top": "CS_AMP",
+          "orden_esquematico": [
+            "vin",
+            "vout",
+            "gnd"
+          ],
+          "orden_rc": [
+            "vin",
+            "vout",
+            "gnd"
+          ],
+          "dispositivos_DGSB": [
+            {
+              "modelo": "sky130_fd_pr__nfet_01v8",
+              "W_um": 10.0,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vin",
+              "S": "gnd",
+              "B": "gnd"
+            }
+          ],
+          "resistores": 142,
+          "capacitores": 5,
+          "nodos_por_red_al_reducir": {
+            "vin": 2,
+            "vout": 2,
+            "gnd": 84
+          },
+          "rc_sha256": "2ad7fec02fe67b292bb7e423e6d6a423ceb698abfedf84312f1687f40bc1b96a"
+        }
+      ],
+      "conectividad_rc_coincide": true,
+      "cierre_fisico": {
+        "20261127T010238Z_principal": true,
+        "20261127T010238Z_reproduccion": true
+      },
+      "conforme": true
+    },
+    "CS_TRIODE_LOAD": {
+      "tablas": {
+        "comparacion_analogica.csv": {
+          "filas": 37,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "Vout en Q": {
+              "delta_abs": 3.202109200017844e-08,
+              "limite": 1e-05
+            },
+            "Corriente estática": {
+              "delta_abs": 1.8304770819099758e-06,
+              "limite": 0.01
+            },
+            "Potencia estática": {
+              "delta_abs": 3.2948587431747e-06,
+              "limite": 0.01
+            },
+            "Corriente NMOS": {
+              "delta_abs": 1.8271125554747414e-06,
+              "limite": 0.01
+            },
+            "Corriente PMOS": {
+              "delta_abs": 1.8368701546478405e-06,
+              "limite": 0.01
+            },
+            "gm NMOS": {
+              "delta_abs": 1.1764707323891344e-05,
+              "limite": 0.005
+            },
+            "gm PMOS": {
+              "delta_abs": 4.7749230702720524e-06,
+              "limite": 0.005
+            },
+            "gds NMOS": {
+              "delta_abs": 7.905416521403197e-08,
+              "limite": 0.005
+            },
+            "gds PMOS": {
+              "delta_abs": 5.686208062627429e-06,
+              "limite": 0.005
+            },
+            "Margen de saturación NMOS en Q": {
+              "delta_abs": 3.466209586022728e-08,
+              "limite": 1e-05
+            },
+            "Margen Vsd−Vdsat PMOS en Q": {
+              "delta_abs": 3.19207492660567e-08,
+              "limite": 1e-05
+            },
+            "Ganancia diferencial en Q": {
+              "delta_abs": 1.1937284494223377e-06,
+              "limite": 0.001
+            },
+            "Ganancia aproximada por gm y gds": {
+              "delta_abs": 8.381254890110768e-07,
+              "limite": 0.001
+            },
+            "Ganancia AC en baja frecuencia": {
+              "delta_abs": 1.19731971182091e-06,
+              "limite": 0.001
+            },
+            "Magnitud en baja frecuencia": {
+              "delta_abs": 1.4707684243830954e-06,
+              "limite": 0.001
+            },
+            "Fase AC a 1 MHz con 10 fF": {
+              "delta_abs": 1.1564878832359682e-08,
+              "limite": 0.01
+            },
+            "Ancho de banda con 10 fF": {
+              "delta_abs": 2.3576976388994808e-05,
+              "limite": 0.05
+            },
+            "Resistencia de salida calculada": {
+              "delta_abs": 1.5356902203222944e-06,
+              "limite": 0.01
+            },
+            "Resistencia de salida AC": {
+              "delta_abs": 1.5345176578307473e-06,
+              "limite": 0.01
+            },
+            "Pico global de ganancia": {
+              "delta_abs": 4.481832689862131e-06,
+              "limite": 0.001
+            },
+            "Máxima ganancia dentro de región útil": {
+              "delta_abs": 3.4145853366140955e-05,
+              "limite": 0.001
+            },
+            "Mínimo Vout útil": {
+              "delta_abs": 1.6609736452899426e-07,
+              "limite": 1e-05
+            },
+            "Máximo Vout útil": {
+              "delta_abs": 2.6697124511088077e-09,
+              "limite": 1e-05
+            },
+            "Mínimo margen de triodo en intervalo útil": {
+              "delta_abs": 1.6595699614541104e-07,
+              "limite": 1e-05
+            },
+            "Excursión útil medida": {
+              "delta_abs": 2.394362041968634e-09,
+              "limite": 1e-05
+            },
+            "THD a mayor amplitud conforme": {
+              "delta_abs": 1.3864441261723925e-07,
+              "limite": 0.001
+            },
+            "THD a 1 mV pico": {
+              "delta_abs": 1.3864441261723925e-07,
+              "limite": 0.001
+            },
+            "THD a 50 mV pico": {
+              "delta_abs": 7.044222087415619e-06,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "comparacion_cargas.csv": {
+          "filas": 3,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ancho_post_MHz": {
+              "delta_abs": 2.3576976388994808e-05,
+              "limite": 0.001
+            },
+            "delta_pct": {
+              "delta_abs": 7.759328113365882e-06,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "comparacion_transitorio.csv": {
+          "filas": 19,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ganancia_fundamental_V_V_post": {
+              "delta_abs": 6.444646647452146e-06,
+              "limite": 0.001
+            },
+            "fase_deg_post": {
+              "delta_abs": 4.879510129285336e-07,
+              "limite": 0.01
+            },
+            "thd_2_a_10_pct_post": {
+              "delta_abs": 1.9111686128781002e-05,
+              "limite": 0.001
+            },
+            "vout_pp_V_post": {
+              "delta_abs": 5.167610508394205e-07,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_100f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 1.1987622920983654e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 6.699139385446529e-07,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 1.1988028898457515e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 1.6184956876941214e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 3.637246552301576e-05,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_10f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 1.1987728187889957e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 6.785516721841134e-07,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 1.1989394499423156e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 1.4728511423811597e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 3.5092366552191834e-05,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_50f.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 1.1987314385564218e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 6.716854636934499e-07,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 1.1987864159124229e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 1.553510838192551e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 3.616899288516606e-05,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/ac_medidas.csv": {
+          "filas": 3,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "av_bf_V_V": {
+              "delta_abs": 1.19731971182091e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 1.19731971182091e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 1.4707684243830954e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 6.130562724138144e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 23.576976418495178,
+              "limite": 32365.371485500575
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 23.576976418495178,
+              "limite": 32365.371485500575
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 1.1973879994187087e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 6.127967822067149e-08,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/dc.csv": {
+          "filas": 9001,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_V": {
+              "delta_abs": 5.313488714575598e-07,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 2.363292016509949e-12,
+              "limite": 1e-08
+            },
+            "av_diferencial_V_V": {
+              "delta_abs": 8.361339925500033e-05,
+              "limite": 0.001
+            },
+            "p_gm": {
+              "delta_abs": 1.7902564467767862e-11,
+              "limite": 1e-08
+            },
+            "p_gds": {
+              "delta_abs": 1.8584890747121337e-11,
+              "limite": 1e-08
+            },
+            "p_gmbs": {
+              "delta_abs": 3.714989192736117e-12,
+              "limite": 1e-08
+            },
+            "p_vds": {
+              "delta_abs": 5.312511435207057e-07,
+              "limite": 1e-05
+            },
+            "p_vdsat": {
+              "delta_abs": 3.209786880731258e-10,
+              "limite": 1e-05
+            },
+            "p_vgs": {
+              "delta_abs": 3.309348350910568e-10,
+              "limite": 1e-05
+            },
+            "p_vth": {
+              "delta_abs": 7.400013934955041e-11,
+              "limite": 1e-05
+            },
+            "p_vbs": {
+              "delta_abs": 3.3087377282470243e-10,
+              "limite": 1e-05
+            },
+            "p_id": {
+              "delta_abs": 2.359368065231026e-12,
+              "limite": 1e-08
+            },
+            "n_gm": {
+              "delta_abs": 4.225290809508481e-11,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 5.3757729455536536e-11,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 8.8814893753255e-12,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 5.305776147324082e-07,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 4.925265084665398e-09,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 1.286763029462179e-09,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 4.925265123805096e-09,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 2.351005119207404e-12,
+              "limite": 1e-08
+            },
+            "p_sobreumbral_V": {
+              "delta_abs": 4.026425859393612e-10,
+              "limite": 1e-05
+            },
+            "p_margen_sat_V": {
+              "delta_abs": 5.313449352728483e-07,
+              "limite": 1e-05
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 6.212028003105274e-09,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 5.348286581385864e-07,
+              "limite": 1e-05
+            },
+            "n_vdsat": {
+              "delta_abs": 4.316431628792472e-09,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "post/repol_ac.csv": {
+          "filas": 801,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "real_V_V": {
+              "delta_abs": 1.0941092423166765e-06,
+              "limite": 0.001
+            },
+            "imag_V_V": {
+              "delta_abs": 6.1741895507339e-07,
+              "limite": 0.001
+            },
+            "magnitud_V_V": {
+              "delta_abs": 1.0942521804224725e-06,
+              "limite": 0.001
+            },
+            "magnitud_dB": {
+              "delta_abs": 1.400731481027151e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 3.500535505196467e-05,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        },
+        "post/transitorio_medidas.csv": {
+          "filas": 19,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "ganancia_fundamental_V_V": {
+              "delta_abs": 6.444646647452146e-06,
+              "limite": 0.001
+            },
+            "fase_deg": {
+              "delta_abs": 4.879510129285336e-07,
+              "limite": 0.01
+            },
+            "error_ganancia_pct": {
+              "delta_abs": 6.31713767944575e-05,
+              "limite": 0.001
+            },
+            "error_fase_deg": {
+              "delta_abs": 4.763861340961739e-07,
+              "limite": 0.01
+            },
+            "thd_2_a_10_pct": {
+              "delta_abs": 1.9111686128781002e-05,
+              "limite": 0.001
+            },
+            "h2_pct": {
+              "delta_abs": 1.5914250127480045e-05,
+              "limite": 0.001
+            },
+            "h3_pct": {
+              "delta_abs": 1.1454951002853875e-05,
+              "limite": 0.001
+            },
+            "vout_pp_V": {
+              "delta_abs": 5.167610508394205e-07,
+              "limite": 1e-05
+            },
+            "vout_min_V": {
+              "delta_abs": 5.292152573943554e-07,
+              "limite": 1e-05
+            },
+            "vout_max_V": {
+              "delta_abs": 3.1866848493322664e-08,
+              "limite": 1e-05
+            },
+            "margen_riel_V": {
+              "delta_abs": 3.1866848493322664e-08,
+              "limite": 1e-05
+            }
+          },
+          "divergencias": []
+        },
+        "pre/ac_100f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_10f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_50f.csv": {
+          "filas": 801,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/ac_medidas.csv": {
+          "filas": 3,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/barrido_vload.csv": {
+          "filas": 5,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/dc.csv": {
+          "filas": 9001,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/transitorio_medidas.csv": {
+          "filas": 19,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/vp_0.15.csv": {
+          "filas": 901,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/vp_0.30.csv": {
+          "filas": 901,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/vp_0.45.csv": {
+          "filas": 901,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "pre/vp_0.60.csv": {
+          "filas": 901,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        }
+      },
+      "resumenes": {
+        "pre/resumen.json": {
+          "filas": 1,
+          "identicas": true,
+          "conformes": true,
+          "deltas_maximos": {},
+          "divergencias": []
+        },
+        "post/resumen.json": {
+          "filas": 1,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_util_min_V": {
+              "delta_abs": 1.6609736452899426e-07,
+              "limite": 1e-05
+            },
+            "vout_util_max_V": {
+              "delta_abs": 2.6697124511088077e-09,
+              "limite": 1e-05
+            },
+            "excursion_dc_pp_V": {
+              "delta_abs": 1.6342765207788545e-07,
+              "limite": 1e-05
+            },
+            "vout_centro_V": {
+              "delta_abs": 3.019023275818711e-08,
+              "limite": 1e-05
+            },
+            "ganancia_max_V_V": {
+              "delta_abs": 4.481832689862131e-06,
+              "limite": 0.001
+            },
+            "ganancia_max_util_V_V": {
+              "delta_abs": 3.4145853366140955e-05,
+              "limite": 0.001
+            },
+            "n_margen_sat_min_V": {
+              "delta_abs": 1.694462559154175e-07,
+              "limite": 1e-05
+            },
+            "n_sobreumbral_min_V": {
+              "delta_abs": 1.481857525575947e-09,
+              "limite": 1e-05
+            },
+            "p_margen_triodo_min_V": {
+              "delta_abs": 1.6595699614541104e-07,
+              "limite": 1e-05
+            },
+            "p_sobreumbral_min_V": {
+              "delta_abs": 3.8470115981681374e-10,
+              "limite": 1e-05
+            },
+            "vout_Q_V": {
+              "delta_abs": 3.202109200017844e-08,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 1.8304770812169538e-12,
+              "limite": 1e-08
+            },
+            "potencia_W": {
+              "delta_abs": 3.2948587434800114e-12,
+              "limite": 1e-08
+            },
+            "rout_gds_ohm": {
+              "delta_abs": 0.001535690222226549,
+              "limite": 10
+            },
+            "av_gm_gds_V_V": {
+              "delta_abs": 8.381254890110768e-07,
+              "limite": 0.001
+            },
+            "p_gm": {
+              "delta_abs": 4.774923071683684e-12,
+              "limite": 1e-08
+            },
+            "p_gds": {
+              "delta_abs": 5.6862080622939286e-12,
+              "limite": 1e-08
+            },
+            "p_gmbs": {
+              "delta_abs": 1.2122617532473335e-12,
+              "limite": 1e-08
+            },
+            "p_vds": {
+              "delta_abs": 3.166490847306136e-08,
+              "limite": 1e-05
+            },
+            "p_vdsat": {
+              "delta_abs": 2.5584079299534324e-10,
+              "limite": 1e-05
+            },
+            "p_vgs": {
+              "delta_abs": 2.5764634870029113e-10,
+              "limite": 1e-05
+            },
+            "p_vth": {
+              "delta_abs": 6.298583876684916e-11,
+              "limite": 1e-05
+            },
+            "p_vbs": {
+              "delta_abs": 2.5759860911023225e-10,
+              "limite": 1e-05
+            },
+            "p_id": {
+              "delta_abs": 1.836870153865914e-12,
+              "limite": 1e-08
+            },
+            "n_gm": {
+              "delta_abs": 1.1764707318149409e-11,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 7.905416518481272e-14,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 2.9057678843386753e-12,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 3.1458544214046924e-08,
+              "limite": 1e-05
+            },
+            "n_vdsat": {
+              "delta_abs": 3.20355150740248e-09,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 3.647187218902559e-09,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 9.529317335221776e-10,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 3.6471438198074774e-09,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 1.8271125579302425e-12,
+              "limite": 1e-08
+            },
+            "p_sobreumbral_V": {
+              "delta_abs": 3.206321874671403e-10,
+              "limite": 1e-05
+            },
+            "p_margen_sat_V": {
+              "delta_abs": 3.19207492660567e-08,
+              "limite": 1e-05
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 4.6001189524247366e-09,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 3.466209586022728e-08,
+              "limite": 1e-05
+            },
+            "av_bf_V_V": {
+              "delta_abs": 1.19731971182091e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 1.19731971182091e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 1.4707684243830954e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 1.1567635738174431e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 23.576976418495178,
+              "limite": 32365.371485500575
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 23.576976418495178,
+              "limite": 32365.371485500575
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 1.1972998619214081e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 1.1564878832359682e-08,
+              "limite": 0.01
+            },
+            "av_dc_V_V": {
+              "delta_abs": 1.1937284494223377e-06,
+              "limite": 0.001
+            },
+            "rout_ac_ohm": {
+              "delta_abs": 0.0015345176580012776,
+              "limite": 10
+            },
+            "excursion_lineal_pp_V": {
+              "delta_abs": 2.394362041968634e-09,
+              "limite": 1e-05
+            },
+            "thd_max_lineal_pct": {
+              "delta_abs": 1.3864441261723925e-07,
+              "limite": 0.001
+            },
+            "thd_1mV_pct": {
+              "delta_abs": 1.3864441261723925e-07,
+              "limite": 0.001
+            },
+            "thd_50mV_pct": {
+              "delta_abs": 7.044222087415619e-06,
+              "limite": 0.001
+            }
+          },
+          "divergencias": []
+        },
+        "post/repolarizacion.json": {
+          "filas": 1,
+          "identicas": false,
+          "conformes": true,
+          "deltas_maximos": {
+            "vout_Q_V": {
+              "delta_abs": 3.0190210109637405e-08,
+              "limite": 1e-05
+            },
+            "idd_A": {
+              "delta_abs": 1.7961019295660054e-12,
+              "limite": 1e-08
+            },
+            "potencia_W": {
+              "delta_abs": 3.2329834745740624e-12,
+              "limite": 1e-08
+            },
+            "rout_gds_ohm": {
+              "delta_abs": 0.0013623501145048067,
+              "limite": 10
+            },
+            "av_gm_gds_V_V": {
+              "delta_abs": 7.513932525071709e-07,
+              "limite": 0.001
+            },
+            "p_gm": {
+              "delta_abs": 4.4982182719312605e-12,
+              "limite": 1e-08
+            },
+            "p_gds": {
+              "delta_abs": 5.373480225232333e-12,
+              "limite": 1e-08
+            },
+            "p_gmbs": {
+              "delta_abs": 1.152310001296909e-12,
+              "limite": 1e-08
+            },
+            "p_vds": {
+              "delta_abs": 2.984450508947134e-08,
+              "limite": 1e-05
+            },
+            "p_vdsat": {
+              "delta_abs": 2.4939961207337547e-10,
+              "limite": 1e-05
+            },
+            "p_vgs": {
+              "delta_abs": 2.5102653289366117e-10,
+              "limite": 1e-05
+            },
+            "p_vth": {
+              "delta_abs": 6.15287820693311e-11,
+              "limite": 1e-05
+            },
+            "p_vbs": {
+              "delta_abs": 2.509799035266269e-10,
+              "limite": 1e-05
+            },
+            "p_id": {
+              "delta_abs": 1.7896716552300018e-12,
+              "limite": 1e-08
+            },
+            "n_gm": {
+              "delta_abs": 1.1616273698153434e-11,
+              "limite": 1e-08
+            },
+            "n_gds": {
+              "delta_abs": 7.602944187038666e-14,
+              "limite": 1e-08
+            },
+            "n_gmbs": {
+              "delta_abs": 2.8661247772907364e-12,
+              "limite": 1e-08
+            },
+            "n_vds": {
+              "delta_abs": 2.9637169163265753e-08,
+              "limite": 1e-05
+            },
+            "n_vdsat": {
+              "delta_abs": 3.144939364485566e-09,
+              "limite": 1e-05
+            },
+            "n_vgs": {
+              "delta_abs": 3.5834663014711055e-09,
+              "limite": 1e-05
+            },
+            "n_vth": {
+              "delta_abs": 9.362891573161392e-10,
+              "limite": 1e-05
+            },
+            "n_vbs": {
+              "delta_abs": 3.583418867571849e-09,
+              "limite": 1e-05
+            },
+            "n_id": {
+              "delta_abs": 1.7798990769755593e-12,
+              "limite": 1e-08
+            },
+            "p_sobreumbral_V": {
+              "delta_abs": 3.1255531496299227e-10,
+              "limite": 1e-05
+            },
+            "p_margen_sat_V": {
+              "delta_abs": 3.0093904701544716e-08,
+              "limite": 1e-05
+            },
+            "n_sobreumbral_V": {
+              "delta_abs": 4.519755458787245e-09,
+              "limite": 1e-05
+            },
+            "n_margen_sat_V": {
+              "delta_abs": 3.278210858326247e-08,
+              "limite": 1e-05
+            },
+            "av_bf_V_V": {
+              "delta_abs": 1.0927349221034888e-06,
+              "limite": 0.001
+            },
+            "magnitud_bf_V_V": {
+              "delta_abs": 1.0927349221034888e-06,
+              "limite": 0.001
+            },
+            "av_bf_dB": {
+              "delta_abs": 1.3987051517005966e-06,
+              "limite": 0.001
+            },
+            "fase_bf_deg": {
+              "delta_abs": 1.0203393685515039e-11,
+              "limite": 0.01
+            },
+            "f3dB_Hz": {
+              "delta_abs": 22.302679121494293,
+              "limite": 33185.682063849126
+            },
+            "ancho_banda_Hz": {
+              "delta_abs": 22.302679121494293,
+              "limite": 33185.682063849126
+            },
+            "magnitud_ac_ftr_V_V": {
+              "delta_abs": 1.092729941198911e-06,
+              "limite": 0.001
+            },
+            "fase_ac_ftr_deg": {
+              "delta_abs": 1.0219395107924356e-08,
+              "limite": 0.01
+            }
+          },
+          "divergencias": []
+        }
+      },
+      "netlists_identicos": {
+        "CS_TRIODE_LOAD.spice": true,
+        "CS_TRIODE_LOAD_TEST.spice": true,
+        "fisico/CS_TRIODE_LOAD_lvs.spice": true,
+        "fisico/reimportado/CS_TRIODE_LOAD_gds_lvs.spice": true
+      },
+      "layout_coincide": true,
+      "gds": [
+        {
+          "sha256_archivo": "7c1cbb2e976ecd96d0a8ac930108ad28c17ef1d51f1f8dda5cbef819b00a0f4d",
+          "sha256_sin_fechas": "01e0602c0647ba2a091957f68a4af1e61939e4e5b36937dabd0ee90824164ab4"
+        },
+        {
+          "sha256_archivo": "7c1cbb2e976ecd96d0a8ac930108ad28c17ef1d51f1f8dda5cbef819b00a0f4d",
+          "sha256_sin_fechas": "01e0602c0647ba2a091957f68a4af1e61939e4e5b36937dabd0ee90824164ab4"
+        }
+      ],
+      "rc": [
+        {
+          "top": "CS_TRIODE_LOAD",
+          "orden_esquematico": [
+            "vin",
+            "vout",
+            "gnd",
+            "vdd",
+            "vload"
+          ],
+          "orden_rc": [
+            "vin",
+            "vout",
+            "gnd",
+            "vdd",
+            "vload"
+          ],
+          "dispositivos_DGSB": [
+            {
+              "modelo": "sky130_fd_pr__nfet_01v8",
+              "W_um": 10.0,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vin",
+              "S": "gnd",
+              "B": "gnd"
+            },
+            {
+              "modelo": "sky130_fd_pr__pfet_01v8",
+              "W_um": 2.35,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vload",
+              "S": "vdd",
+              "B": "vdd"
+            }
+          ],
+          "resistores": 219,
+          "capacitores": 54,
+          "nodos_por_red_al_reducir": {
+            "vin": 2,
+            "vout": 33,
+            "gnd": 83,
+            "vdd": 18,
+            "vload": 2
+          },
+          "rc_sha256": "d8421d7c0ee5e8f1a49d2dec66b22d6e4d127caeba50f275c2f32efa270a649d"
+        },
+        {
+          "top": "CS_TRIODE_LOAD",
+          "orden_esquematico": [
+            "vin",
+            "vout",
+            "gnd",
+            "vdd",
+            "vload"
+          ],
+          "orden_rc": [
+            "vin",
+            "vout",
+            "gnd",
+            "vdd",
+            "vload"
+          ],
+          "dispositivos_DGSB": [
+            {
+              "modelo": "sky130_fd_pr__nfet_01v8",
+              "W_um": 10.0,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vin",
+              "S": "gnd",
+              "B": "gnd"
+            },
+            {
+              "modelo": "sky130_fd_pr__pfet_01v8",
+              "W_um": 2.35,
+              "L_um": 1.0,
+              "nf": 1.0,
+              "mult": 1.0,
+              "m": 1.0,
+              "D": "vout",
+              "G": "vload",
+              "S": "vdd",
+              "B": "vdd"
+            }
+          ],
+          "resistores": 217,
+          "capacitores": 54,
+          "nodos_por_red_al_reducir": {
+            "vin": 2,
+            "vout": 33,
+            "gnd": 82,
+            "vdd": 18,
+            "vload": 2
+          },
+          "rc_sha256": "1d09d399497d39c2a33dd9bc61539efd89d5c29466da6cfcad3cbaf910cf587a"
+        }
+      ],
+      "conectividad_rc_coincide": true,
+      "cierre_fisico": {
+        "20261127T010238Z_principal": true,
+        "20261127T010238Z_reproduccion": true
+      },
+      "conforme": true
+    }
+  },
+  "conforme": true
+}

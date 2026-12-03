@@ -1,0 +1,12 @@
+Ngspice DEC38_pre_dc exit=0
+Ngspice DEC38_pre_tran exit=0
+Magic generar.log exit=0
+Magic drc.log exit=0
+Magic PREDEC_AB_extract_lvs.log exit=0
+Magic DEC38_extract_lvs.log exit=0
+Magic extraer_rc.log exit=0
+Ngspice DEC38_post_dc exit=0
+Ngspice DEC38_post_tran exit=0
+Netgen PREDEC_AB exit=0
+Netgen DEC38 exit=0
+Magic GDSII exit=0

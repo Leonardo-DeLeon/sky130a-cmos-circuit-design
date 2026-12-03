@@ -1,0 +1,7195 @@
+RCA4_RC post TT 27 C 1.8 V
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "RCA4_post.inc"
+VVDD VDD 0 1.8
+xDUT A0 A1 A2 A3 B0 B1 B2 B3 Cin S0 S1 S2 S3 Cout VDD 0 RCA4_RC
+CLS0 S0 0 10f
+CLS1 S1 0 10f
+CLS2 S2 0 10f
+CLS3 S3 0 10f
+CLCout Cout 0 10f
+VA0 A0 0 0
+VA1 A1 0 0
+VA2 A2 0 0
+VA3 A3 0 0
+VB0 B0 0 0
+VB1 B1 0 0
+VB2 B2 0 0
+VB3 B3 0 0
+VCin Cin 0 0
+.control
+set wr_singlescale
+set numdgt=12
+save v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 0
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 1
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 2
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 3
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 4
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 5
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 6
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 7
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 8
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 9
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 10
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 11
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 12
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 13
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 14
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 15
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 16
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 17
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 18
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 19
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 20
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 21
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 22
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 23
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 24
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 25
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 26
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 27
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 28
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 29
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 30
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 31
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 32
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 33
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 34
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 35
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 36
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 37
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 38
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 39
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 40
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 41
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 42
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 43
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 44
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 45
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 46
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 47
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 48
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 49
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 50
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 51
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 52
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 53
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 54
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 55
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 56
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 57
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 58
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 59
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 60
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 61
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 62
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 63
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 64
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 65
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 66
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 67
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 68
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 69
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 70
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 71
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 72
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 73
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 74
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 75
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 76
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 77
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 78
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 79
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 80
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 81
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 82
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 83
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 84
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 85
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 86
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 87
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 88
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 89
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 90
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 91
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 92
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 93
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 94
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 95
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 96
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 97
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 98
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 99
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 100
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 101
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 102
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 103
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 104
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 105
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 106
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 107
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 108
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 109
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 110
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 111
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 112
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 113
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 114
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 115
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 116
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 117
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 118
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 119
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 120
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 121
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 122
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 123
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 124
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 125
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 126
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 127
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 128
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 129
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 130
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 131
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 132
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 133
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 134
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 135
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 136
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 137
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 138
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 139
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 140
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 141
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 142
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 143
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 144
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 145
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 146
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 147
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 148
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 149
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 150
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 151
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 152
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 153
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 154
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 155
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 156
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 157
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 158
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 159
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 160
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 161
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 162
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 163
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 164
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 165
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 166
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 167
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 168
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 169
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 170
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 171
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 172
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 173
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 174
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 175
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 176
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 177
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 178
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 179
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 180
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 181
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 182
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 183
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 184
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 185
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 186
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 187
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 188
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 189
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 190
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 191
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 192
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 193
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 194
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 195
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 196
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 197
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 198
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 199
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 200
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 201
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 202
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 203
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 204
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 205
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 206
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 207
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 208
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 209
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 210
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 211
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 212
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 213
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 214
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 215
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 216
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 217
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 218
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 219
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 220
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 221
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 222
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 223
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 224
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 225
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 226
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 227
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 228
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 229
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 230
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 231
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 232
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 233
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 234
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 235
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 236
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 237
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 238
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 239
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 240
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 241
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 242
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 243
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 244
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 245
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 246
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 247
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 248
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 249
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 250
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 251
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 252
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 253
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 254
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 0
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 255
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 256
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 257
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 258
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 259
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 260
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 261
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 262
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 263
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 264
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 265
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 266
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 267
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 268
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 269
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 270
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 271
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 272
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 273
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 274
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 275
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 276
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 277
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 278
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 279
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 280
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 281
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 282
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 283
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 284
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 285
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 286
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 287
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 288
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 289
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 290
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 291
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 292
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 293
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 294
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 295
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 296
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 297
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 298
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 299
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 300
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 301
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 302
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 303
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 304
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 305
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 306
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 307
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 308
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 309
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 310
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 311
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 312
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 313
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 314
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 315
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 316
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 317
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 318
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 319
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 320
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 321
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 322
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 323
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 324
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 325
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 326
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 327
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 328
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 329
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 330
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 331
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 332
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 333
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 334
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 335
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 336
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 337
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 338
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 339
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 340
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 341
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 342
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 343
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 344
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 345
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 346
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 347
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 348
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 349
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 350
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 351
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 352
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 353
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 354
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 355
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 356
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 357
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 358
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 359
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 360
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 361
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 362
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 363
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 364
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 365
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 366
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 367
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 368
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 369
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 370
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 371
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 372
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 373
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 374
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 375
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 376
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 377
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 378
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 379
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 380
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 381
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 382
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 0
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 383
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 384
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 385
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 386
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 387
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 388
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 389
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 390
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 391
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 392
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 393
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 394
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 395
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 396
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 397
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 398
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 399
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 400
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 401
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 402
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 403
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 404
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 405
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 406
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 407
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 408
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 409
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 410
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 411
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 412
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 413
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 414
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 415
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 416
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 417
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 418
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 419
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 420
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 421
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 422
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 423
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 424
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 425
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 426
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 427
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 428
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 429
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 430
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 431
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 432
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 433
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 434
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 435
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 436
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 437
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 438
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 439
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 440
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 441
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 442
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 443
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 444
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 445
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 446
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 0
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 447
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 448
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 449
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 450
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 451
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 452
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 453
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 454
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 455
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 456
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 457
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 458
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 459
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 460
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 461
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 462
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 463
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 464
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 465
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 466
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 467
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 468
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 469
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 470
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 471
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 472
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 473
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 474
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 475
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 476
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 477
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 478
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 0
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 479
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 480
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 481
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 482
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 483
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 484
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 485
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 0
+op
+let idx = 486
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 487
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 488
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 489
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 490
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 491
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 492
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 493
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 0
+op
+let idx = 494
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 0
+alter VCin 1.8
+op
+let idx = 495
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 496
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 497
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 498
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 499
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 500
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 501
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 502
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 0
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 503
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 504
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 505
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 506
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 0
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 507
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 508
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 0
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 509
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 0
+op
+let idx = 510
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+alter VA0 1.8
+alter VA1 1.8
+alter VA2 1.8
+alter VA3 1.8
+alter VB0 1.8
+alter VB1 1.8
+alter VB2 1.8
+alter VB3 1.8
+alter VCin 1.8
+op
+let idx = 511
+setscale idx
+wrdata RCA4_post_dc.tsv v(A0) v(A1) v(A2) v(A3) v(B0) v(B1) v(B2) v(B3) v(Cin) v(S0) v(S1) v(S2) v(S3) v(Cout) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+set appendwrite
+quit
+.endc
+.end

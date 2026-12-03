@@ -1,0 +1,114 @@
+** sch_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_NAND_TEST.sch
+**.subckt XOR2_NAND_TEST
+xDUT A VDD B 0 Y XOR2_NAND
+VA A 0 PWL(0 0.0 20n 0.0 20.1n 0.0 40n 0.0 40.1n 1.8 60n 1.8 60.1n 1.8 80n 1.8 80.1n 0.0 100n 0.0 100.1n 0.0 120n 0.0 120.1n 0.0
++ 140n 0.0 140.1n 1.8 160n 1.8 160.1n 0.0 180n 0.0 180.1n 0.0 200n 0.0 200.1n 0.0 220n 0.0 220.1n 1.8 240n 1.8 240.1n 1.8 260n 1.8
++ 260.1n 1.8 280n 1.8 280.1n 1.8 300n 1.8 300.1n 0.0 320n 0.0 320.1n 1.8 340n 1.8 340.1n 1.8 360n 1.8 360.1n 1.8 380n 1.8 380.1n 0.0)
+VB B 0 PWL(0 0.0 20n 0.0 20.1n 1.8 40n 1.8 40.1n 0.0 60n 0.0 60.1n 1.8 80n 1.8 80.1n 0.0 100n 0.0 100.1n 1.8 120n 1.8 120.1n 0.0
++ 140n 0.0 140.1n 0.0 160n 0.0 160.1n 1.8 180n 1.8 180.1n 0.0 200n 0.0 200.1n 1.8 220n 1.8 220.1n 1.8 240n 1.8 240.1n 0.0 260n 0.0
++ 260.1n 1.8 280n 1.8 280.1n 0.0 300n 0.0 300.1n 0.0 320n 0.0 320.1n 1.8 340n 1.8 340.1n 0.0 360n 0.0 360.1n 1.8 380n 1.8 380.1n 1.8)
+VVDD VDD 0 1.8
+Cload Y 0 10f
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.control
+tran 0.01n 400n
+set wr_singlescale
+set wr_vecnames
+wrdata XOR2_NAND_EXTRACTED_waves.txt v(A) v(B) v(Y)
+meas tran a0 FIND v(A) AT=10n
+meas tran b0 FIND v(B) AT=10n
+meas tran y0 FIND v(Y) AT=10n
+meas tran a1 FIND v(A) AT=30n
+meas tran b1 FIND v(B) AT=30n
+meas tran y1 FIND v(Y) AT=30n
+meas tran a2 FIND v(A) AT=50n
+meas tran b2 FIND v(B) AT=50n
+meas tran y2 FIND v(Y) AT=50n
+meas tran a3 FIND v(A) AT=70n
+meas tran b3 FIND v(B) AT=70n
+meas tran y3 FIND v(Y) AT=70n
+if $?batchmode
+else
+plot v(A) v(B) v(Y)
+end
+.endc
+.save all
+
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  XOR2_NAND.sym # of pins=5
+** sym_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_NAND.sym
+** sch_path: @WINDOWS_HISTORICO@/XOR_SKY130/XOR2_NAND.sch
+
+* NGSPICE file created from XOR2_NAND.ext - technology: sky130A
+
+.subckt XOR2_NAND A VDD B GND Y
+X0 a_6660_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X1 a_13060_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X2 a_22400_0# a_13060_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X3 a_260_0# A VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X4 Y a_6660_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X5 Y a_13060_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X6 Y a_6660_0# a_22400_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X7 a_3200_0# B GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X8 a_9600_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X9 a_260_0# A a_3200_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X10 a_260_0# B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X11 a_16000_0# a_260_0# GND GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X12 a_6660_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+X13 a_6660_0# A a_9600_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X14 a_13060_0# B a_16000_0# GND sky130_fd_pr__nfet_01v8 ad=3 pd=8 as=3 ps=8 w=3 l=0.3
+X15 a_13060_0# a_260_0# VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=6 as=2 ps=6 w=2 l=0.3
+C0 a_260_0# a_9600_0# 0.45957f
+C1 VDD A 3.94111f
+C2 a_22400_0# a_6660_0# 0.50862f
+C3 a_260_0# a_13060_0# 0.58091f
+C4 Y a_13060_0# 1.22134f
+C5 A B 0.24684f
+C6 a_260_0# VDD 5.77987f
+C7 Y VDD 0.71956f
+C8 a_9600_0# a_13060_0# 0.00523f
+C9 a_260_0# B 3.73185f
+C10 a_9600_0# VDD 0.28861f
+C11 a_260_0# a_16000_0# 0.35919f
+C12 Y a_16000_0# 0.0078f
+C13 a_13060_0# VDD 1.3447f
+C14 a_9600_0# B 0.27215f
+C15 Y a_22400_0# 0.38455f
+C16 a_6660_0# a_3200_0# 0
+C17 a_13060_0# B 0.82027f
+C18 a_16000_0# a_13060_0# 0.87318f
+C19 VDD B 1.23356f
+C20 a_16000_0# VDD 0.31833f
+C21 a_13060_0# a_22400_0# 0.70646f
+C22 A a_3200_0# 0.41973f
+C23 a_22400_0# VDD 0.03273f
+C24 a_16000_0# B 0.39208f
+C25 a_260_0# a_3200_0# 0.31521f
+C26 a_6660_0# A 0.57967f
+C27 a_260_0# a_6660_0# 0.59658f
+C28 Y a_6660_0# 1.03643f
+C29 VDD a_3200_0# 0.26516f
+C30 a_9600_0# a_6660_0# 0.84937f
+C31 a_13060_0# a_6660_0# 1.36383f
+C32 B a_3200_0# 0.94249f
+C33 a_260_0# A 0.82206f
+C34 a_6660_0# VDD 1.34019f
+C35 a_9600_0# A 0.28622f
+C36 a_6660_0# B 0.42279f
+C37 a_16000_0# a_6660_0# 0.28582f
+C38 Y GND 8.59166f
+C39 VDD GND 37.7971f
+C40 a_22400_0# GND 7.16229f
+C41 a_16000_0# GND 2.43651f
+C42 a_9600_0# GND 4.85702f
+C43 a_3200_0# GND 1.83098f
+.ends
+
+
+.end

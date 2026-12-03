@@ -1,0 +1,135 @@
+** sch_path: @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/TB_LATCH_SR.sch
+**.subckt TB_LATCH_SR
+VS S 0 PWL(0 0 1020n 0 1020.1n 1.8 1030n 1.8 1030.1n 0 2140n 0 2140.1n 1.8 2150n 1.8 2150.1n 0 2360n 0 2360.1n 1.8 2370n 1.8
++ 2370.1n 0 2470n 0 2470.1n 1.8 2480n 1.8 2480.1n 0)
+VR R 0 PWL(0 0 10n 0 10.1n 1.8 20n 1.8 20.1n 0 2030n 0 2030.1n 1.8 2040n 1.8 2040.1n 0 2250n 0 2250.1n 1.8 2260n 1.8 2260.1n 0
++ 2360n 0 2360.1n 1.8 2370n 1.8 2370.1n 0 2500n 0 2500.1n 1.8 2510n 1.8 2510.1n 0)
+VP VDD 0 1.8
+xDUT S R Q Qbar VDD 0 LATCH_SR_RC
+CQ Q 0 10f
+CQB Qbar 0 10f
+**** begin user architecture code
+
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-5 abstol=1e-13 vntol=1e-7
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=15
+save v(s) v(r) v(q) v(qbar)
+tran 20p 2550n 0 20p
+wrdata ondas.tsv v(s) v(r) v(q) v(qbar)
+.endc
+
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  LATCH_SR.sym # of pins=6
+** sym_path: @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/LATCH_SR.sym
+** sch_path: @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/LATCH_SR.sch
+
+
+* expanding   symbol:  NOR2_COMPACT.sym # of pins=5
+** sym_path: @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/NOR2_COMPACT.sym
+** sch_path: @MAGIC_HISTORICO@/etapa14_20261124T065355Z_LATCH_SR/diseno/NOR2_COMPACT.sch
+
+.GLOBAL VDD
+* NGSPICE file created from LATCH_SR_RC.ext - technology: sky130A
+
+.subckt LATCH_SR_RC S R Q Qbar VDD GND
+X0 a_88_188.t1 R.t1 VDD.t3 VDD.t2 sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 GND.t3 Q.t3 Qbar.t0 GND.t2 sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X2 a_888_188.t1 S.t1 VDD.t5 VDD.t4 sky130_fd_pr__pfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X3 Qbar.t1 Q.t4 a_888_188.t0 VDD.t1 sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X4 Q.t0 Qbar.t4 a_88_188.t0 VDD.t0 sky130_fd_pr__pfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X5 Q.t1 R.t0 GND.t5 GND.t4 sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+X6 GND.t1 Qbar.t3 Q.t2 GND.t0 sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0693 ps=0.75 w=0.42 l=0.15
+X7 Qbar.t2 S.t0 GND.t7 GND.t6 sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.1218 ps=1.42 w=0.42 l=0.15
+R0 Q.n1 Q.t0 704.966
+R1 Q Q.t3 307.236
+R2 Q.t3 Q.t4 302.053
+R3 Q.n1 Q.n0 227.166
+R4 Q.n0 Q.t2 52.8576
+R5 Q.n0 Q.t1 41.4291
+R6 Q Q.n1 17.6518
+R7 S.t0 S.t1 302.053
+R8 S S.t0 298.661
+R9 Qbar.n1 Qbar.t1 704.966
+R10 Qbar Qbar.t3 306.803
+R11 Qbar.t3 Qbar.t4 302.053
+R12 Qbar.n1 Qbar.n0 227.166
+R13 Qbar.n0 Qbar.t0 52.8576
+R14 Qbar.n0 Qbar.t2 41.4291
+R15 Qbar Qbar.n1 17.6818
+R16 R.t0 R.t1 302.053
+R17 R R.t0 298.661
+R18 VDD.n1 VDD.t2 1267.2
+R19 VDD.n0 VDD.t4 1267.2
+R20 VDD.n1 VDD.t3 680.119
+R21 VDD.n0 VDD.t5 680.119
+R22 VDD.t2 VDD.t0 542.857
+R23 VDD.t4 VDD.t1 542.857
+R24 VDD VDD.n0 14.7009
+R25 VDD VDD.n1 14.5954
+R26 GND.n3 GND.t2 28519.9
+R27 GND.t0 GND.n3 2973.52
+R28 GND.n4 GND.t4 2779.29
+R29 GND.n3 GND.n2 2531.51
+R30 GND.n2 GND.t6 1567.12
+R31 GND.n2 GND.n1 1212.16
+R32 GND.t4 GND.t0 964.385
+R33 GND.t6 GND.t2 964.385
+R34 GND.n0 GND.t3 236.076
+R35 GND.n5 GND.t1 236.076
+R36 GND.n1 GND.t7 226.429
+R37 GND.n4 GND.t5 226.429
+R38 GND.n1 GND.n0 9.3005
+R39 GND.n5 GND.n4 9.3005
+R40 GND GND.n0 5.47511
+R41 GND GND.n5 5.08839
+R42 a_888_188.t0 a_888_188.t1 154.786
+R43 a_88_188.t0 a_88_188.t1 154.786
+C0 VDD S 0.03275f
+C1 Qbar R 0.08472f
+C2 Q VDD 0.25421f
+C3 Q S 0.07354f
+C4 Qbar VDD 0.06842f
+C5 Qbar S 0.03601f
+C6 Qbar Q 0.25757f
+C7 R VDD 0.03487f
+C8 R S 0.00235f
+C9 Q R 0.01458f
+C10 Q GND 1.57808f
+C11 S GND 0.27941f
+C12 Qbar GND 1.28279f
+C13 R GND 0.29745f
+C14 VDD GND 1.03845f
+C15 a_88_188.t1 GND 0.02295f
+C16 a_88_188.t0 GND 0.01586f
+C17 a_888_188.t1 GND 0.02396f
+C18 a_888_188.t0 GND 0.01666f
+C19 GND.t3 GND 0.01098f
+C20 GND.t1 GND 0.00989f
+C21 GND.t7 GND 0.02002f
+C22 GND.t5 GND 0.01889f
+C23 VDD.t5 GND 0.02231f
+C24 VDD.t1 GND 0.04268f
+C25 VDD.t4 GND 0.04733f
+C26 VDD.n0 GND 0.05006f
+C27 VDD.t3 GND 0.02148f
+C28 VDD.t0 GND 0.04268f
+C29 VDD.t2 GND 0.04733f
+C30 VDD.n1 GND 0.04967f
+C31 Qbar.t1 GND 0.02117f
+C32 Qbar.t0 GND 0.0154f
+C33 Qbar.t2 GND 0.02348f
+C34 Qbar.n0 GND 0.00956f
+C35 Qbar.n1 GND 0.04448f
+C36 Q.t0 GND 0.02177f
+C37 Q.t2 GND 0.01471f
+C38 Q.t1 GND 0.02267f
+C39 Q.n0 GND 0.01041f
+C40 Q.n1 GND 0.04818f
+.ends
+.end

@@ -1,0 +1,20 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: latch sr - puntos de operacion con entradas fijas
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+v(q_off) = 8.140763e-01
+v(qb_off) = 8.140747e-01
+v(q_set) = 1.800000e+00
+v(qb_set) = 6.362150e-09
+v(q_reset) = 6.353378e-09
+v(qb_reset) = 1.800000e+00
+v(q_forbid) = 3.575851e-08
+v(qb_forbid) = 3.576430e-08
+Note: Simulation executed from .control section 

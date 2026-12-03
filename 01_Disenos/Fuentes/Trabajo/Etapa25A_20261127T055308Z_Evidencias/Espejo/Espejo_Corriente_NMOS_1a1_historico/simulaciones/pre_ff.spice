@@ -1,0 +1,50 @@
+* pre_ff: SKY130A real, ff, 27 C
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" ff
+** sch_path: @WINDOWS_HISTORICO@/Espejo_Corriente_NMOS/espejo_corriente.sch
+.subckt espejo_corriente IREF ID2 GND
+*.iopin IREF
+*.iopin ID2
+*.iopin GND
+XM1 IREF IREF GND GND sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+XM2 ID2 IREF GND GND sky130_fd_pr__nfet_01v8 L=2 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
+.temp 27
+VDD vdd 0 1.8
+IREF vdd iref DC 20u PWL(0 10.0u 10n 10.0u 10.1n 20u 50n 20u)
+VOUT id2 0 0.9
+XDUT iref id2 0 espejo_corriente
+.control
+op
+let vg=v(iref)
+let vo=v(id2)
+let io=-i(VOUT)
+let m1_vgs=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[vgs]
+let m1_vds=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[vds]
+let m1_vth=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[vth]
+let m1_vdsat=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[vdsat]
+let m1_id=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[id]
+let m1_gm=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[gm]
+let m1_gds=@m.xdut.xm1.msky130_fd_pr__nfet_01v8[gds]
+let m2_vgs=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[vgs]
+let m2_vds=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[vds]
+let m2_vth=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[vth]
+let m2_vdsat=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[vdsat]
+let m2_id=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[id]
+let m2_gm=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[gm]
+let m2_gds=@m.xdut.xm2.msky130_fd_pr__nfet_01v8[gds]
+print vg vo io m1_vgs m1_vds m1_vth m1_vdsat m1_id m1_gm m1_gds m2_vgs m2_vds m2_vth m2_vdsat m2_id m2_gm m2_gds
+set wr_singlescale
+set wr_vecnames
+dc VOUT 0 1.8 0.005
+let iout=-i(VOUT)
+wrdata resultados/pre_ff_dc.txt v(iref) iout
+alter VOUT 0.9
+tran 0.02n 50n
+let iout=-i(VOUT)
+wrdata resultados/pre_ff_tran.txt v(iref) iout
+quit
+.endc
+.end

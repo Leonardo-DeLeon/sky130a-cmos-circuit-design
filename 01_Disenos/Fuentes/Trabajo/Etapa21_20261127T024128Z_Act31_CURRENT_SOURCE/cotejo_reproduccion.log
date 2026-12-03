@@ -1,0 +1,7 @@
+rc_sha256: a7c80471c9eb9857198897ae526fe51523e30546ec7a8be78849e7d720efcc38 / 9d5386db37b26ed6d23bd6cf9fdb85fed5ec2aad9ea5f862a28ae096d22a4ed3
+rc_sim_sha256: eab822629f26bc99c7daaef7d798a00afe8db9e642049f44a001622daf485279 / 0ba94e08bfc7244489eda0847c6fc55a3da0defe5e44a2b245e46d61c276ae9b
+Campos cotejados: 714500
+Máxima diferencia numérica absoluta de las tablas: 0.845515092
+Métricas escalares, RC, geometría KLayout, DRC y LVS conformes.
+GDSII: 932 registros; diferencias de fechas: [].
+SHA-256 de GDSII a cotejo: 41a2f98dfeff04dc2da3c294c0e3ba204e563c69615d32b1ec6b81d8f3a7e60a / 41a2f98dfeff04dc2da3c294c0e3ba204e563c69615d32b1ec6b81d8f3a7e60a

@@ -1,0 +1,46 @@
+{
+  "pdf": "@DOCUMENTACION_HISTORICA@/requisitos/Actividades_diseno_electronico.pdf",
+  "pdf_sha256": "bbdde7a0815a6c6e3df0b8aeac725788554c836102cd0115417d5423d5420fa7",
+  "work_zip_sha256": "7a0b8cac44e1a55f0a7eee54791405a2abe0d7f64260dd822fc3936414f87ad7",
+  "respaldo": "@RESPALDO_HISTORICO@/etapa6_NOR4_20261124T024313Z/MANIFIESTO_SHA256.json",
+  "historia_work": {
+    "rc": 0,
+    "pins": [
+      "VDD",
+      "A",
+      "Z",
+      "GND",
+      "B",
+      "C",
+      "D"
+    ],
+    "inputs": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "output": "Z",
+    "states": 16,
+    "intervals": 512,
+    "passed": 512,
+    "failed": 0,
+    "ymin": -0.123347687,
+    "ymax": 1.90704569,
+    "glitches": []
+  },
+  "entrada_original_sha256": "c745d8148a440cbcfa2eda1e11fcac15c55b378116080ff2d360c929b9a701aa",
+  "correccion_work_sha256": "a5e4f2d99893b195dd86acb64a119328a23b4c4cd6896abe76e8e737a8f81ea7",
+  "ambiente": {
+    "PDK_ROOT": "/usr/local/share/pdk",
+    "PDK": "sky130A",
+    "corner": "tt",
+    "VDD_V": 1.8,
+    "temperatura_C": 27
+  },
+  "gds_sha256": "456d31c950ff6063169e4bba197164aa88111d783b7ac2eeb145097d19748a2e",
+  "layout_sha256": "cc59321ed857e75371e29ad238897fbf853b3dbca756fe9c21e29eb77ee011f0",
+  "referencia_sha256": "52ccb692cca5f99a7cf5eb6a06f185228e88fedff92cc41c52f66ae1aaca8ace",
+  "lvs_sha256": "03f051dd30e37976f084c3dba2d12cbd6ce024a49e4e8521d088f2a453b11e2d",
+  "pex_sha256": "c57aa7ef7715722c66561db71603c73bf8cada5ba3cf5cd4111167f895ac0525"
+}

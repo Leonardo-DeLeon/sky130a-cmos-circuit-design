@@ -1,0 +1,44 @@
+Half Adder pre, 10 fF por salida
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "HA_pre.inc"
+VVDD VDD 0 1.8
+xDUT A B S C VDD 0 HALF_ADDER
+CLS S 0 10f
+CLC C 0 10f
+VA A 0 0
+VB B 0 0
+.control
+set wr_singlescale
+set numdgt=12
+alter VA 0
+alter VB 0
+op
+let idx = 0
+setscale idx
+wrdata HA_pre_dc.tsv v(A) v(B) v(S) v(C) i(VVDD)
+set appendwrite
+alter VA 0
+alter VB 1.8
+op
+let idx = 1
+setscale idx
+wrdata HA_pre_dc.tsv v(A) v(B) v(S) v(C) i(VVDD)
+set appendwrite
+alter VA 1.8
+alter VB 0
+op
+let idx = 2
+setscale idx
+wrdata HA_pre_dc.tsv v(A) v(B) v(S) v(C) i(VVDD)
+set appendwrite
+alter VA 1.8
+alter VB 1.8
+op
+let idx = 3
+setscale idx
+wrdata HA_pre_dc.tsv v(A) v(B) v(S) v(C) i(VVDD)
+set appendwrite
+quit
+.endc
+.end

@@ -1,0 +1,164 @@
+CMP2 pre TT 27 C 1.8 V
+.lib "@SKY130_PDK@/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.include "CMP2_pre.inc"
+VVDD VDD 0 1.8
+xDUT A1 A0 B1 B0 GT EQ LT VDD 0 CMP2
+CLGT GT 0 10f
+CLEQ EQ 0 10f
+CLLT LT 0 10f
+VA1 A1 0 0
+VA0 A0 0 0
+VB1 B1 0 0
+VB0 B0 0 0
+.control
+set wr_singlescale
+set numdgt=12
+save v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+alter VA1 0
+alter VA0 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 0
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 1
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 2
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 3
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 4
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 5
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 6
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 0
+alter VA0 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 7
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 0
+alter VB1 0
+alter VB0 0
+op
+let idx = 8
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 0
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 9
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 0
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 10
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 0
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 11
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 1.8
+alter VB1 0
+alter VB0 0
+op
+let idx = 12
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 1.8
+alter VB1 0
+alter VB0 1.8
+op
+let idx = 13
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 1.8
+alter VB1 1.8
+alter VB0 0
+op
+let idx = 14
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+alter VA1 1.8
+alter VA0 1.8
+alter VB1 1.8
+alter VB0 1.8
+op
+let idx = 15
+setscale idx
+wrdata CMP2_pre_dc.tsv v(A1) v(A0) v(B1) v(B0) v(GT) v(EQ) v(LT) v(xdut.e1) v(xdut.e0)
+set appendwrite
+quit
+.endc
+.end

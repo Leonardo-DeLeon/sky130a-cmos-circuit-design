@@ -1,0 +1,13 @@
+* NGSPICE file created from NAND4.ext - technology: sky130A
+
+.subckt NAND4 A B C D Y VDD GND
+X0 a_15_0# A Y GND sky130_fd_pr__nfet_01v8 ad=0.375 pd=1.75 as=0.475 ps=2.95 w=1 l=0.15
+X1 GND D a_375_0# GND sky130_fd_pr__nfet_01v8 ad=0.475 pd=2.95 as=0.375 ps=1.75 w=1 l=0.15
+X2 VDD D Y VDD sky130_fd_pr__pfet_01v8 ad=0.475 pd=2.95 as=0.375 ps=1.75 w=1 l=0.15
+X3 a_195_0# B a_15_0# GND sky130_fd_pr__nfet_01v8 ad=0.375 pd=1.75 as=0.375 ps=1.75 w=1 l=0.15
+X4 Y C VDD VDD sky130_fd_pr__pfet_01v8 ad=0.375 pd=1.75 as=0.375 ps=1.75 w=1 l=0.15
+X5 VDD B Y VDD sky130_fd_pr__pfet_01v8 ad=0.375 pd=1.75 as=0.375 ps=1.75 w=1 l=0.15
+X6 a_375_0# C a_195_0# GND sky130_fd_pr__nfet_01v8 ad=0.375 pd=1.75 as=0.375 ps=1.75 w=1 l=0.15
+X7 Y A VDD VDD sky130_fd_pr__pfet_01v8 ad=0.375 pd=1.75 as=0.475 ps=2.95 w=1 l=0.15
+.ends
+

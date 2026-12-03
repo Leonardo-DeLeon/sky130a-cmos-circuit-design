@@ -1,0 +1,22 @@
+actividad,herramienta,archivo,ventana,resultado,log
+3,Xschem,01_Disenos/Fuentes/Magic/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.sch,xschem - NOR2_COMPACT.sch,VERIFICADA,03_esquema/apertura.log
+3,Xschem,01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/03_NOR2_COMPACT/TB_NOR2_COMPACT.sch,xschem - TB_NOR2_COMPACT.sch,VERIFICADA,03_banco/apertura.log
+3,Magic,01_Disenos/Fuentes/Magic/NOR2_COMPACT/etapa1_20261123T221824Z/historico_work/NOR2_COMPACT.mag,NOR2_COMPACT,VERIFICADA,03_layout/apertura.log
+4,Xschem,01_Disenos/Fuentes/Magic/AND2_COMPACT_2026-10-19/etapa1_20261123T221824Z/historico_work/AND2_COMPACT.sch,xschem - AND2_COMPACT.sch,VERIFICADA,04_esquema/apertura.log
+4,Xschem,01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/04_AND2_COMPACT/TB_AND2_COMPACT.sch,xschem - TB_AND2_COMPACT.sch,VERIFICADA,04_banco/apertura.log
+4,Magic,01_Disenos/Fuentes/Magic/AND2_COMPACT_2026-10-19/etapa1_20261123T221824Z/historico_work/AND2_COMPACT.mag,AND2_COMPACT,VERIFICADA,04_layout/apertura.log
+11,Xschem,01_Disenos/Fuentes/Magic/etapa8_20261124T035624Z_DEC38/diseno/DEC38.sch,xschem - DEC38.sch,VERIFICADA,11_esquema/apertura.log
+11,Xschem,01_Disenos/Fuentes/Trabajo/Etapa25B_20261127T164725Z_Correcciones/Bancos/11_DEC38/TB_DEC38.sch,xschem - TB_DEC38.sch,VERIFICADA,11_banco/apertura.log
+11,Magic,01_Disenos/Fuentes/Magic/etapa8_20261124T035624Z_DEC38/20261124T035624Z_r03/fisico_rev02/DEC38.mag,DEC38,VERIFICADA,11_layout/apertura.log
+20,Xschem,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/CONTADOR4.sch,xschem - CONTADOR4.sch,VERIFICADA,20_esquema/apertura.log
+20,Xschem,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/diseno/TB_CONTADOR4.sch,xschem - TB_CONTADOR4.sch,VERIFICADA,20_banco/apertura.log
+20,Magic,01_Disenos/Fuentes/Trabajo/Etapa17_20261126T212356Z_Act20_CONTADOR4/20261126T212356Z_principal/fisico/CONTADOR4.mag,CONTADOR4,VERIFICADA,20_layout/apertura.log
+30,Xschem,01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/espejo_corriente.sch,xschem - espejo_corriente.sch,VERIFICADA,30_esquema/apertura.log
+30,Xschem,01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/tb_espejo_corriente.sch,xschem - tb_espejo_corriente.sch,VERIFICADA,30_banco/apertura.log
+30,Magic,01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/espejo_corriente.mag,espejo_corriente,VERIFICADA,30_layout/apertura.log
+32,Xschem,01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE.sch,xschem - OPAMP_2STAGE.sch,VERIFICADA,32_esquema/apertura.log
+32,Xschem,01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/diseno/OPAMP_2STAGE_DC.sch,xschem - OPAMP_2STAGE_DC.sch,VERIFICADA,32_banco/apertura.log
+32,Magic,01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/20261127T032118198076986Z_principal/fisico/OPAMP_2STAGE.mag,OPAMP_2STAGE,VERIFICADA,32_layout/apertura.log
+33,Xschem,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/RING5.sch,xschem - RING5.sch,VERIFICADA,33_esquema/apertura.log
+33,Xschem,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/diseno/TB_ARRANQUE.sch,xschem - TB_ARRANQUE.sch,VERIFICADA,33_banco/apertura.log
+33,Magic,01_Disenos/Fuentes/Trabajo/Etapa23_20261127T033654Z_Act33_RING5/20261127T035756447924365Z_principal/fisico/RING5.mag,RING5,VERIFICADA,33_layout/apertura.log
