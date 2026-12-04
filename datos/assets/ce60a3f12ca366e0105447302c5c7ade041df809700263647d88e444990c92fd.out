@@ -1,0 +1,63 @@
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+Flattening unmatched subcell NAND2 in circuit MUX2 (0)(3 instances)
+Flattening unmatched subcell INV in circuit MUX2 (0)(1 instance)
+Flattening unmatched subcell inver in circuit MUX2 (1)(1 instance)
+Flattening unmatched subcell NAND in circuit MUX2 (1)(3 instances)
+
+Subcircuit summary:
+Circuit 1: MUX2                            |Circuit 2: MUX2                            
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (7)                |sky130_fd_pr__pfet_01v8 (7)                
+sky130_fd_pr__nfet_01v8 (7)                |sky130_fd_pr__nfet_01v8 (7)                
+Number of devices: 14                      |Number of devices: 14                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MUX2                            |Circuit 2: MUX2                            
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+GND                                        |GND                                        
+VDD                                        |VDD                                        
+S                                          |S                                          
+D0                                         |D0                                         
+D1                                         |D1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MUX2 and MUX2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: MUX4                            |Circuit 2: MUX4                            
+-------------------------------------------|-------------------------------------------
+MUX2 (3)                                   |MUX2 (3)                                   
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: MUX4                            |Circuit 2: MUX4                            
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+GND                                        |GND                                        
+S0                                         |S0                                         
+D2                                         |D2                                         
+D0                                         |D0                                         
+D3                                         |D3                                         
+D1                                         |D1                                         
+S1                                         |S1                                         
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes MUX4 and MUX4 are equivalent.
+
+Final result: Circuits match uniquely.
+.

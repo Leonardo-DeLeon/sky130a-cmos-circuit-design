@@ -1,0 +1,65 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/scripts/fisico.tcl" from command line.
+Cell OPAMP_2STAGE read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  96.400 x 47.700  (-0.550, -10.950), ( 95.850,  36.750)  4598.280  
+lambda:   9640.00 x 4770.00  (-55.00, -1095.00), ( 9585.00,  3675.00)  45982800.00
+internal:  19280 x 9540    (  -110, -2190 ), ( 19170,  7350 )  183931200 
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT OPAMP_2STAGE 0
+No errors found.
+DRC_DETAILS OPAMP_2STAGE 
+The current style is "ngspice()".
+Extracting OPAMP_2STAGE into OPAMP_2STAGE.ext:
+Processing OPAMP_2STAGE
+exttospice finished.
+Extracting OPAMP_2STAGE into OPAMP_2STAGE.ext:
+Processing OPAMP_2STAGE
+Processing cell OPAMP_2STAGE for resistance extraction.
+Extracting N1
+Extracting TAIL
+Extracting NX
+Extracting GND
+Extracting VDD
+Warning:  Orphaned node "VDD" arbitrarily attached to "VDD.n0"
+Extracting VOUT
+Extracting IREF
+Extracting VINN
+Extracting VINP
+Total Nets: 9
+Nets extracted: 9 (1.000000)
+Nets output: 2 (0.222222)
+Extracting N1
+Extracting TAIL
+Extracting NX
+Extracting GND
+Extracting VDD
+Extracting VOUT
+Extracting IREF
+Extracting VINN
+Extracting VINP
+Total Nets: 9
+Nets extracted: 9 (1.000000)
+Nets output: 9 (1.000000)
+off
+exttospice finished.

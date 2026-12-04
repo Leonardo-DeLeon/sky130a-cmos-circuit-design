@@ -1,0 +1,37 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/scripts/reimportar.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: OPAMP_2STAGE
+Reading "OPAMP_2STAGE".
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  96.480 x 47.700  (-0.630, -10.950), ( 95.850,  36.750)  4602.096  
+lambda:   9648.00 x 4770.00  (-63.00, -1095.00), ( 9585.00,  3675.00)  46020960.00
+internal:  19296 x 9540    (  -126, -2190 ), ( 19170,  7350 )  184083840 
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT GDS_OPAMP_2STAGE 0
+No errors found.
+DRC_DETAILS GDS_OPAMP_2STAGE 
+Extracting OPAMP_2STAGE into OPAMP_2STAGE.ext:
+Processing OPAMP_2STAGE
+exttospice finished.

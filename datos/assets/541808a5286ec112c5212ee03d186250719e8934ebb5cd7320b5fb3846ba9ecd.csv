@@ -1,0 +1,13 @@
+medida,pin,bit,fallo_ns_pre,fallo_ns_post,pasa_ns_pre,pasa_ns_post,monotono_pre,monotono_post,diferencia_primer_pasa_ns
+high,pulse,0,0.25,2,0.35,2.5,True,True,2.15
+high,pulse,1,0.25,2,0.35,2.5,True,True,2.15
+hold,j,0,-0.2,-1.25,-0.15,-1,True,True,-0.85
+hold,j,1,-0.3,-1,-0.2,-0.75,True,True,-0.55
+hold,k,0,-0.3,-1.5,-0.2,-1.25,True,True,-1.05
+hold,k,1,-0.3,-1,-0.2,-0.75,True,True,-0.55
+low,pulse,0,0.25,2,0.35,2.5,True,True,2.15
+low,pulse,1,0.25,2,0.35,2.5,True,True,2.15
+setup,j,0,0.2,0.75,0.3,1,True,True,0.7
+setup,j,1,0.15,1,0.2,1.25,True,True,1.05
+setup,k,0,0.2,0.75,0.3,1,True,True,0.7
+setup,k,1,0.2,1.25,0.3,1.5,True,True,1.2

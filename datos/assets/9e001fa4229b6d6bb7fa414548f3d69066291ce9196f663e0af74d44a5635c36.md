@@ -1,0 +1,23 @@
+# Matriz de cumplimiento · Actividad 19
+
+**Actividad 19 COMPLETA.** La ruta y huella del PDF, el respaldo y las condiciones nominales constan en el informe. [Fuente oficial](referencias/PDF_actividad19.md) · [Informe](INFORME.md)
+
+| Fuente y apartado | Requisito y criterio | Estado | Evidencia |
+|---|---|---|---|
+| PDF p. 1 §2.III, actividad 19 | Ocho filas de estado y excitación verificadas a partir de J, K y el estado previo. | CUMPLIDO | [Capturas pre](20261124T184815Z_principal/pre/captura.csv) · [Capturas post](20261124T184815Z_principal/post/captura.csv) |
+| PDF p. 1 §2.III y encargo §3 | HOLD, RESET, SET y TOGGLE. Q/Qbar cruzan una vez por inversión y no cruzan al retener. Retención durante cambios de J/K en HIGH y LOW y en bajadas. | CUMPLIDO | [Secuencia](20261124T184815Z_principal/secuencia_pre_post.svg) · [Toggle](20261124T184815Z_principal/toggle_pre_post.svg) |
+| Encargo §§2 y 3 | Estado tomado del esclavo y recuperación sin imponer estado inicial. | CUMPLIDO | [Jerarquía SPICE](20261124T184815Z_principal/JK_FF.spice) · [Arranque pre](20261124T184815Z_principal/pre/arranque.csv) · [Arranque post](20261124T184815Z_principal/post/arranque.csv) · SET sostenido (referencia histórica) |
+| PDF p. 1 §1 paso 1 | Captura Xschem, símbolo, banco, puertos J K CLK Q Qbar VDD GND. | CUMPLIDO | [Esquema](diseno/JK_FF.sch) · [Símbolo](diseno/JK_FF.sym) · [Banco](diseno/TB_JK_FF.sch) |
+| PDF p. 1 §1 paso 2 y encargo §4 | Ngspice pre-layout en TT, 1.8 V, 27 °C, 10 fF por salida, función y medidas temporales del JK. | CUMPLIDO | [Banco funcional pre](20261124T184815Z_principal/pre/functional/TB.spice) · Polarización pre (referencia histórica) · [268 puntos pre](20261124T184815Z_principal/pre/barridos.csv) |
+| Encargo §4 | Medir retardo, asentamiento, realimentación, glitches y separación efectiva de fases. | CUMPLIDO | [Fases](20261124T184815Z_principal/post/fases.csv) · [Glitches](20261124T184815Z_principal/post/pulsos_internos.csv) · [Capturas](20261124T184815Z_principal/post/captura.csv) · [Retardos J/K](20261124T184815Z_principal/post/retardos_jk.csv) · [Toggle de 65 ns](20261124T184815Z_principal/post/toggle_65ns.csv) |
+| Encargo §4 | Barrer setup/hold de J y K, y pulsos HIGH/LOW para ambas direcciones de captura. | CUMPLIDO | [Comparación de límites](20261124T184815Z_principal/comparacion_barridos.csv) · [Barridos pre](20261124T184815Z_principal/pre/barridos.csv) · [Barridos post](20261124T184815Z_principal/post/barridos.csv) |
+| PDF p. 1 §1 paso 3 y encargo §5 | Layout jerárquico con DFF_MS, reloj sin solape, realimentación y siete puertos. | CUMPLIDO | [Layout](20261124T184815Z_principal/fisico/JK_FF.mag) · [Sondas](20261124T184815Z_principal/fisico/sondas_rc.json) |
+| PDF p. 1 §1 paso 4 | DRC completo con cero violaciones en la jerarquía. | CUMPLIDO | [DRC](20261124T184815Z_principal/fisico/drc.log) |
+| PDF p. 1 §1 paso 5 | Netlists separados para dispositivos, RC y Xschem. Cuerpos y conectividad comprobados. | CUMPLIDO | [Xschem](20261124T184815Z_principal/JK_FF.spice) · [Extracción LVS](20261124T184815Z_principal/fisico/JK_FF_lvs.spice) · [Extracción RC](20261124T184815Z_principal/fisico/JK_FF_RC.spice) · [Cotejo RC](20261124T184815Z_principal/fisico/conectividad_rc.json) |
+| PDF p. 1 §1 paso 6 | Simulación post-layout RC con función y temporización comparables. | CUMPLIDO | Resultados post RC (referencia histórica) · [Comparación de ondas](20261124T184815Z_principal/secuencia_pre_post.svg) |
+| PDF p. 1 §1 paso 7 y encargo §6 | LVS de JK_FF con setup SKY130A y coincidencia única de siete puertos. | CUMPLIDO | [LVS integrado](20261124T184815Z_principal/JK_FF_lvs.out) |
+| PDF p. 1 §1 paso 8 | GDSII de la misma revisión, hash, celda superior, jerarquía y capas comprobadas en KLayout. | CUMPLIDO | [GDSII](20261124T184815Z_principal/fisico/JK_FF.gds) · [Inventario KLayout](20261124T184815Z_principal/fisico/JK_FF_klayout_principal.json) |
+| Encargo §7 | Respaldo fechado legible, comprobación de manifiestos y conservación de celdas verificadas. | CUMPLIDO | [Huella original](referencias/SHA256_ORIGINALES.txt) · [Manifiestos](referencias/manifiestos_dependencias.log) · [Reutilización](referencias/reutilizacion.log) |
+| Encargo §§7 y 8 | Reproducción independiente, informe final, medidas/gráficas y manifiesto de entrega verificado. | CUMPLIDO | [Cotejo](cotejo_reproduccion.json) · Validación (referencia histórica) · [Manifiesto](SHA256SUMS.txt) · Incidencias (referencia histórica) |
+| PDF p. 1 §1 paso 2 | Análisis AC cuando corresponda. | NO APLICABLE | Las métricas de captura, retención y carrera del JK se evalúan con estímulos de gran señal en el tiempo. |
+| PDF p. 2 | Actividades analógicas 27–33. | NO APLICABLE | El JK corresponde a la actividad 19 en p. 1. |

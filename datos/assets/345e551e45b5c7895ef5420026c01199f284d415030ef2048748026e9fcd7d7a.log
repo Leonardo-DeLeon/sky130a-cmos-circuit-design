@@ -1,0 +1,63 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa10_20261124T043549Z_FULL_ADDER/scripts/drc.tcl" from command line.
+DRC style is now "drc(full)"
+The current style is "drc(full)".
+Cell XOR2_CMOS read from current working directory
+Scaled magic input cell XOR2_CMOS geometry by factor of 2
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  92.750 x 16.250  (-0.850, -11.400), ( 91.900,  4.850)  1507.188  
+lambda:   9275.00 x 1625.00  (-85.00, -1140.00), ( 9190.00,  485.00)  15071875.00
+internal:  18550 x 3250    (  -170, -2280 ), ( 18380,  970  )  60287500  
+Loading DRC CIF style.
+DRC_COUNT XOR2_CMOS 0
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   3.610 x 3.115   (-1.280, -0.660), ( 2.330,  2.455)  11.245    
+lambda:   361.00 x 311.50  (-128.00, -66.00), ( 233.00,  245.50)  112451.50 
+internal:    722 x 623     (  -256, -132  ), (   466,  491  )  449806    
+DRC_COUNT AND2_COMPACT 0
+Cell HALF_ADDER read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  107.610 x 24.530  (-9.280, -11.400), ( 98.330,  13.130)  2639.673  
+lambda:   10761.00 x 2453.00  (-928.00, -1140.00), ( 9833.00,  1313.00)  26396732.00
+internal:  21522 x 4906    ( -1856, -2280 ), ( 19666,  2626 )  105586932 
+DRC_COUNT HALF_ADDER 0
+Cell OR2 read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.600 x 3.160   (-1.430, -0.745), ( 5.170,  2.415)  20.856    
+lambda:   660.00 x 316.00  (-143.00, -74.50), ( 517.00,  241.50)  208560.00 
+internal:   1320 x 632     (  -286, -149  ), (  1034,  483  )  834240    
+DRC_COUNT OR2 0
+Cell FULL_ADDER read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  223.010 x 38.280  (-14.180, -11.400), ( 208.830,  26.880)  8536.822  
+lambda:   22301.00 x 3828.00  (-1418.00, -1140.00), ( 20883.00,  2688.00)  85368224.00
+internal:  44602 x 7656    ( -2836, -2280 ), ( 41766,  5376 )  341472912 
+DRC_COUNT FULL_ADDER 0

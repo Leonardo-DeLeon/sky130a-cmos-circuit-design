@@ -1,0 +1,22 @@
+{
+  "estado": "COMPLETO",
+  "capacitancias_positivas": 14,
+  "barridos_dc": 8,
+  "extremos_dc": 16,
+  "muestras_transitorias": 10,
+  "metricas": {
+    "pre": {
+      "VOL_max_V": 3.056088780972e-08,
+      "VOH_min_V": 1.799999986166,
+      "tPLH_B_ps": 169.43799316670103,
+      "tPHL_A_ps": 181.70977413775285
+    },
+    "post": {
+      "VOL_max_V": 3.053835892536e-08,
+      "VOH_min_V": 1.799999986175,
+      "tPLH_B_ps": 178.4916529596642,
+      "tPHL_A_ps": 191.04945307469146
+    }
+  },
+  "gds_sha256": "35dfdba1119b15c99079877f24c337462744f3db318f6dc3b1698c67cb2cc12c"
+}

@@ -1,0 +1,24 @@
+{
+  "pre": {
+    "ganancia_40db": true,
+    "solo_un_cruce_descendente_0db": true,
+    "margen_fase_60deg": true,
+    "margen_ganancia_6db": true,
+    "reposo_todos_en_saturacion": true,
+    "consumo_150uw": true,
+    "ventana_seguidor_200mv": true,
+    "asentamiento_y_sobreimpulso": true,
+    "recuperacion_ambos_extremos": true
+  },
+  "post": {
+    "ganancia_40db": true,
+    "solo_un_cruce_descendente_0db": true,
+    "margen_fase_60deg": true,
+    "margen_ganancia_6db": true,
+    "reposo_todos_en_saturacion": true,
+    "consumo_150uw": true,
+    "ventana_seguidor_200mv": true,
+    "asentamiento_y_sobreimpulso": true,
+    "recuperacion_ambos_extremos": true
+  }
+}

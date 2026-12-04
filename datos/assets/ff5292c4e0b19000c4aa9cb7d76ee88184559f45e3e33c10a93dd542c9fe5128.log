@@ -1,0 +1,89 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa16_20261124T184643Z_JK_FF/scripts/drc.tcl" from command line.
+DRC style is now "drc(full)"
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   1.610 x 2.980   (-0.700, -0.730), ( 0.910,  2.250)  4.798     
+lambda:   161.00 x 298.00  (-70.00, -73.00), ( 91.00,  225.00)  47978.00  
+internal:    322 x 596     (  -140, -146  ), (   182,  450  )  191912    
+Loading DRC CIF style.
+DRC_COUNT INV 0
+Cell NOR2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.130 x 2.055   (-0.740, -0.455), ( 1.390,  1.600)  4.377     
+lambda:   213.00 x 205.50  (-74.00, -45.50), ( 139.00,  160.00)  43771.50  
+internal:    426 x 411     (  -148, -91   ), (   278,  320  )  175086    
+DRC_COUNT NOR2_COMPACT 0
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.820 x 2.130   (-0.740, -0.455), ( 2.080,  1.675)  6.007     
+lambda:   282.00 x 213.00  (-74.00, -45.50), ( 208.00,  167.50)  60066.00  
+internal:    564 x 426     (  -148, -91   ), (   416,  335  )  240264    
+DRC_COUNT AND2_COMPACT 0
+Cell LATCH_SR read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   6.530 x 3.710   (-0.740, -1.430), ( 5.790,  2.280)  24.226    
+lambda:   653.00 x 371.00  (-74.00, -143.00), ( 579.00,  228.00)  242263.00 
+internal:   1306 x 742     (  -148, -286  ), (  1158,  456  )  969052    
+DRC_COUNT LATCH_SR 0
+Cell LATCH_D read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  40.880 x 21.005  (-11.990, -2.575), ( 28.890,  18.430)  858.684   
+lambda:   4088.00 x 2100.50  (-1199.00, -257.50), ( 2889.00,  1843.00)  8586844.00
+internal:   8176 x 4201    ( -2398, -515  ), (  5778,  3686 )  34347376  
+DRC_COUNT LATCH_D 0
+Cell DFF_MS read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  139.880 x 38.475  (-12.240, -2.575), ( 127.640,  35.900)  5381.883  
+lambda:   13988.00 x 3847.50  (-1224.00, -257.50), ( 12764.00,  3590.00)  53818832.00
+internal:  27976 x 7695    ( -2448, -515  ), ( 25528,  7180 )  215275320 
+DRC_COUNT DFF_MS 0
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.650 x 2.995   (-0.740, -0.745), ( 3.910,  2.250)  13.927    
+lambda:   465.00 x 299.50  (-74.00, -74.50), ( 391.00,  225.00)  139267.50 
+internal:    930 x 599     (  -148, -149  ), (   782,  450  )  557070    
+DRC_COUNT OR2 0
+Cell JK_FF read from current working directory
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: OR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  167.880 x 54.475  (-40.240, -2.575), ( 127.640,  51.900)  9145.263  
+lambda:   16788.00 x 5447.50  (-4024.00, -257.50), ( 12764.00,  5190.00)  91452632.00
+internal:  33576 x 10895   ( -8048, -515  ), ( 25528,  10380)  365810520 
+DRC_COUNT JK_FF 0

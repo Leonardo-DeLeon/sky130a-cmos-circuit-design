@@ -1,0 +1,88 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@MAGIC_HISTORICO@/etapa13_20261124T062204Z_CMP4/scripts/drc.tcl" from command line.
+DRC style is now "drc(full)"
+The current style is "drc(full)".
+Cell INV read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   1.610 x 2.980   (-0.700, -0.730), ( 0.910,  2.250)  4.798     
+lambda:   161.00 x 298.00  (-70.00, -73.00), ( 91.00,  225.00)  47978.00  
+internal:    322 x 596     (  -140, -146  ), (   182,  450  )  191912    
+Loading DRC CIF style.
+DRC_COUNT INV 0
+Cell AND2_COMPACT read from current working directory
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.820 x 2.130   (-0.740, -0.455), ( 2.080,  1.675)  6.007     
+lambda:   282.00 x 213.00  (-74.00, -45.50), ( 208.00,  167.50)  60066.00  
+internal:    564 x 426     (  -148, -91   ), (   416,  335  )  240264    
+DRC_COUNT AND2_COMPACT 0
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.650 x 2.995   (-0.740, -0.745), ( 3.910,  2.250)  13.927    
+lambda:   465.00 x 299.50  (-74.00, -74.50), ( 391.00,  225.00)  139267.50 
+internal:    930 x 599     (  -148, -149  ), (   782,  450  )  557070    
+DRC_COUNT OR2 0
+Cell XNOR2 read from current working directory
+"XNOR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  132.200 x 16.500  (-0.850, -13.200), ( 131.350,  3.300)  2181.300  
+lambda:   13220.00 x 1650.00  (-85.00, -1320.00), ( 13135.00,  330.00)  21813000.00
+internal:  26440 x 3300    (  -170, -2640 ), ( 26270,  660  )  87252000  
+DRC_COUNT XNOR2 0
+Cell CMP1 read from current working directory
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: XNOR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  194.310 x 34.380  (-13.530, -13.200), ( 180.780,  21.180)  6680.377  
+lambda:   19431.00 x 3438.00  (-1353.00, -1320.00), ( 18078.00,  2118.00)  66803776.00
+internal:  38862 x 6876    ( -2706, -2640 ), ( 36156,  4236 )  267215112 
+DRC_COUNT CMP1 0
+Cell CMP2 read from current working directory
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: OR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  481.510 x 60.180  (-25.480, -13.200), ( 456.030,  46.980)  28977.270 
+lambda:   48151.00 x 6018.00  (-2548.00, -1320.00), ( 45603.00,  4698.00)  289772704.00
+internal:  96302 x 12036   ( -5096, -2640 ), ( 91206,  9396 )  1159090872
+DRC_COUNT CMP2 0
+Cell CMP4 read from current working directory
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: OR2.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:  1034.010 x 93.880  (-25.480, -13.200), ( 1008.530,  80.680)  97072.859 
+lambda:   103401.00 x 9388.00  (-2548.00, -1320.00), ( 100853.00,  8068.00)  970728576.00
+internal: 206802 x 18776   ( -5096, -2640 ), ( 201706,  16136)  3882914352
+DRC_COUNT CMP4 0

@@ -1,0 +1,74 @@
+{
+  "pre": {
+    "dc_correctos": 4,
+    "niveles_correctos": 8,
+    "tran_correctos": 20,
+    "retardos": 12,
+    "filas_onda": 64266,
+    "glitch_por_salida": {
+      "S": 2
+    },
+    "pulso_mas_ancho": {
+      "caso": 13,
+      "origen": "01",
+      "destino": "10",
+      "modo": "A_primera",
+      "salida": "S",
+      "tipo": "nivel_constante",
+      "nivel_espurio": 0,
+      "inicio_ps": 147.26117707777303,
+      "fin_ps": 268.6517030620307,
+      "ancho_ps": 121.39052598425769,
+      "extremo_V": 0.6940186847325
+    },
+    "salidas": {
+      "S": {
+        "VOL_max_V": 1.035880545103e-08,
+        "VOH_min_V": 1.79999998065,
+        "tPLH_max_ps": 269.66812414205015,
+        "tPHL_max_ps": 226.620422846594,
+        "asentamiento_max_ps": 416.57222931072647
+      },
+      "C": {
+        "VOL_max_V": 3.056087526615e-08,
+        "VOH_min_V": 1.799999986168,
+        "tPLH_max_ps": 184.45602964839782,
+        "tPHL_max_ps": 137.17993313880288,
+        "asentamiento_max_ps": 459.0206067757681
+      }
+    }
+  },
+  "post": {
+    "dc_correctos": 4,
+    "niveles_correctos": 8,
+    "tran_correctos": 20,
+    "retardos": 12,
+    "filas_onda": 64266,
+    "glitch_por_salida": {},
+    "pulso_mas_ancho": null,
+    "salidas": {
+      "S": {
+        "VOL_max_V": 1.901959172068e-08,
+        "VOH_min_V": 1.799999956109,
+        "tPLH_max_ps": 984.6071033068583,
+        "tPHL_max_ps": 498.5281627583172,
+        "asentamiento_max_ps": 1493.1071998929838
+      },
+      "C": {
+        "VOL_max_V": 3.974947266478e-08,
+        "VOH_min_V": 1.799999974671,
+        "tPLH_max_ps": 511.57743886997923,
+        "tPHL_max_ps": 246.4611647965503,
+        "asentamiento_max_ps": 959.3076872305246
+      }
+    }
+  },
+  "banco_xschem": {
+    "filas": 64266,
+    "delta_t_s": 0.0,
+    "delta_A_V": 0.0,
+    "delta_B_V": 0.0,
+    "delta_S_V": 6.080000947150666e-10,
+    "delta_C_V": 1.186291900329999e-09
+  }
+}

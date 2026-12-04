@@ -1,0 +1,16 @@
+{
+  "estado": "COMPLETO",
+  "metricas": {
+    "pre": {
+      "VOH_V": 1.799999986037,
+      "VOL_V": 2.908933503363e-09
+    },
+    "post": {
+      "VOH_V": 1.799999986026,
+      "VOL_V": 2.908563338694e-09
+    }
+  },
+  "extremos_dc": 16,
+  "muestras_transitorias": 8,
+  "parasiticos_capacitivos_positivos": 12
+}
