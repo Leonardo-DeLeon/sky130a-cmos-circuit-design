@@ -10,7 +10,8 @@ from urllib.parse import quote, urlsplit
 from urllib.request import urlopen
 
 VIEWER = Path(__file__).resolve().parents[1]
-FRONTEND = ('index.html', 'estilos.css', 'app.js', 'layout.js', 'icon.svg', 'creditos.html',
+FRONTEND = ('index.html', 'estilos.css', 'app.js', 'layout.js', 'layout3d.js', 'geometria3d.js',
+            'webgl3d.js', 'datos/pila-sky130a.json', 'icon.svg', 'creditos.html',
             'licencias/Apache-2.0.txt')
 DIRECTORIES = {'assets', 'layouts', 'actividades'}
 

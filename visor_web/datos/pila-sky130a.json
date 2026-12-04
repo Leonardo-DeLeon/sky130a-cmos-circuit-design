@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "pdk": "sky130A",
+  "units": "µm",
+  "origin": "Z=0 en la superficie del silicio según XSection.",
+  "uncertainty": "Modelo nominal y didáctico. Extrusión vertical de huellas GDSII. El PDK no proporciona tolerancias para todo el perfil.",
+  "sources": {
+    "xs": {
+      "path": "libs.tech/klayout/tech/xsect/sky130.xs",
+      "sha256": "1f7c273005ff4b9c4ac7e8961b0005888156c7d8f5b73a337c222ca9b7de2b33",
+      "relation": "Modelo XSection instalado. Base de las cotas del visor."
+    },
+    "d25": {
+      "path": "libs.tech/klayout/d25/sky130.lyd25",
+      "sha256": "707c3f17717caa7813d063949b01f989bbcfaba1549e74d247a087144f057a0b",
+      "relation": "Macro 2.5D instalada. Establece la distinción geométrica de LICON sobre poly."
+    },
+    "magic": {
+      "path": "libs.tech/magic/sky130A.tech",
+      "sha256": "f960a2a69c481535b8e093d4ff709c5ffbebe8bb1162f1c21ea5629dde10e630",
+      "relation": "Contraste del modelo de extracción. Tiene otro origen Z y diferentes cotas."
+    },
+    "skywater": {
+      "url": "https://skywater-pdk.readthedocs.io/en/main/rules/assumptions.html",
+      "relation": "Criterios del proceso. Las cifras varían según la opción de fabricación."
+    },
+    "gds": {
+      "url": "https://skywater-pdk.readthedocs.io/en/main/rules/layers.html",
+      "relation": "Identificadores de GDSII y funciones de capas."
+    },
+    "mim": {
+      "url": "https://skywater-pdk.readthedocs.io/en/main/rules/device-details.html",
+      "relation": "Topología de las placas MIM sobre Metal 3 y Metal 4."
+    }
+  },
+  "layers": [
+    {
+      "id": "substrate",
+      "name": "Sustrato",
+      "gds": [],
+      "kind": "reference",
+      "function": "Silicio de tipo P. Plano de referencia XY en la superficie.",
+      "zMin": null,
+      "zMax": null,
+      "thickness": null,
+      "color": "#627187",
+      "order": 0,
+      "sources": [
+        "xs",
+        "d25"
+      ],
+      "assumption": "Espesor de oblea indeterminado. Se dibuja solo la rejilla de referencia en Z=0."
+    },
+    {
+      "id": "deepwell",
+      "name": "Pozo N profundo",
+      "gds": [
+        "64/18"
+      ],
+      "kind": "semiconductor",
+      "function": "Región de silicio tipo N profundo.",
+      "zMin": -1.2,
+      "zMax": 0,
+      "thickness": 1.2,
+      "color": "#3b6d83",
+      "order": 1,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Profundidad dnwell_depth del modelo XSection. Extrusión didáctica de la máscara sin difusión lateral."
+    },
+    {
+      "id": "nwell",
+      "name": "Pozo N",
+      "gds": [
+        "64/20"
+      ],
+      "kind": "semiconductor",
+      "function": "Región de silicio tipo N.",
+      "zMin": -0.8,
+      "zMax": 0,
+      "thickness": 0.8,
+      "color": "#527e91",
+      "order": 2,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Profundidad nwell_depth del modelo XSection. Extrusión didáctica sin difusión lateral.",
+      "opacity": 0.32
+    },
+    {
+      "id": "active",
+      "name": "Difusión",
+      "gds": [
+        "65/20"
+      ],
+      "kind": "semiconductor",
+      "function": "Huella de región activa en silicio.",
+      "zMin": -0.12,
+      "zMax": 0,
+      "thickness": 0.12,
+      "color": "#79c477",
+      "order": 3,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "sd_impl_depth sirve de referencia didáctica. El activo abarca canal y regiones fuente/drenador."
+    },
+    {
+      "id": "tap",
+      "name": "Tap",
+      "gds": [
+        "65/44"
+      ],
+      "kind": "semiconductor",
+      "function": "Región activa para polarización de sustrato o pozo.",
+      "zMin": -0.12,
+      "zMax": 0,
+      "thickness": 0.12,
+      "color": "#44beb2",
+      "order": 3,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "sd_impl_depth sirve de referencia didáctica para la huella activa."
+    },
+    {
+      "id": "nsdm",
+      "name": "Implante N+",
+      "gds": [
+        "93/44"
+      ],
+      "kind": "mask",
+      "function": "Máscara para implante N+ de fuente y drenador.",
+      "zMin": null,
+      "zMax": null,
+      "thickness": null,
+      "color": "#77b0f7",
+      "order": 4,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Contorno XY didáctico apoyado en la superficie de referencia. Sin espesor asignado.",
+      "visible": false,
+      "plane": 0
+    },
+    {
+      "id": "psdm",
+      "name": "Implante P+",
+      "gds": [
+        "94/20"
+      ],
+      "kind": "mask",
+      "function": "Máscara para implante P+ de fuente y drenador.",
+      "zMin": null,
+      "zMax": null,
+      "thickness": null,
+      "color": "#e98eaa",
+      "order": 4,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Contorno XY didáctico apoyado en la superficie de referencia. Sin espesor asignado.",
+      "visible": false,
+      "plane": 0
+    },
+    {
+      "id": "npc",
+      "name": "Corte NPC",
+      "gds": [
+        "95/20"
+      ],
+      "kind": "mask",
+      "function": "Máscara de corte de nitruro sobre polisilicio.",
+      "zMin": null,
+      "zMax": null,
+      "thickness": null,
+      "color": "#ebb861",
+      "order": 4,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Contorno XY didáctico apoyado en la superficie de referencia. Sin espesor asignado.",
+      "visible": false,
+      "plane": 0
+    },
+    {
+      "id": "poly",
+      "name": "Polisilicio",
+      "gds": [
+        "66/20"
+      ],
+      "kind": "conductor",
+      "function": "Polisilicio de puerta o interconexión.",
+      "zMin": 0.004,
+      "zMax": 0.184,
+      "thickness": 0.18,
+      "color": "#f47d96",
+      "order": 5,
+      "sources": [
+        "xs",
+        "skywater",
+        "gds"
+      ],
+      "assumption": "gox_thickness + poly_thickness. Se usa el óxido nominal de baja tensión en toda la huella."
+    },
+    {
+      "id": "licon",
+      "name": "LICON",
+      "gds": [
+        "66/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto de difusión, tap o polisilicio a LI.",
+      "zMin": 0,
+      "zMax": 0.94,
+      "thickness": 0.94,
+      "color": "#f2d6a0",
+      "order": 6,
+      "sources": [
+        "xs",
+        "d25",
+        "gds"
+      ],
+      "assumption": "El extremo inferior se elige por la huella XY. La cota superior es bpsg_thickness.",
+      "over": {
+        "layer": "poly",
+        "zMin": 0.184,
+        "thickness": 0.756
+      }
+    },
+    {
+      "id": "li",
+      "name": "LI",
+      "gds": [
+        "67/20"
+      ],
+      "kind": "conductor",
+      "function": "Interconexión local.",
+      "zMin": 0.94,
+      "zMax": 1.04,
+      "thickness": 0.1,
+      "color": "#4ed7c8",
+      "order": 7,
+      "sources": [
+        "xs",
+        "skywater",
+        "gds"
+      ],
+      "assumption": "bpsg_thickness y li_thickness."
+    },
+    {
+      "id": "mcon",
+      "name": "MCON",
+      "gds": [
+        "67/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto entre LI y Metal 1.",
+      "zMin": 1.04,
+      "zMax": 1.37,
+      "thickness": 0.33,
+      "color": "#e4e9f3",
+      "order": 8,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Espacio entre la cara superior de LI y m1_bottom."
+    },
+    {
+      "id": "met1",
+      "name": "Metal 1",
+      "gds": [
+        "68/20"
+      ],
+      "kind": "conductor",
+      "function": "Nivel metálico de interconexión.",
+      "zMin": 1.37,
+      "zMax": 1.73,
+      "thickness": 0.36,
+      "color": "#58b4ff",
+      "order": 9,
+      "sources": [
+        "xs",
+        "skywater",
+        "gds"
+      ],
+      "assumption": "m1_bottom y m1_thickness."
+    },
+    {
+      "id": "via1",
+      "name": "Vía 1",
+      "gds": [
+        "68/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto entre Metal 1 y Metal 2.",
+      "zMin": 1.73,
+      "zMax": 2,
+      "thickness": 0.27,
+      "color": "#a1caff",
+      "order": 10,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Espacio nominal entre niveles de Metal 1 y Metal 2."
+    },
+    {
+      "id": "met2",
+      "name": "Metal 2",
+      "gds": [
+        "69/20"
+      ],
+      "kind": "conductor",
+      "function": "Nivel metálico de interconexión.",
+      "zMin": 2,
+      "zMax": 2.36,
+      "thickness": 0.36,
+      "color": "#b69afc",
+      "order": 11,
+      "sources": [
+        "xs",
+        "skywater",
+        "gds"
+      ],
+      "assumption": "m2_bottom y m2_thickness."
+    },
+    {
+      "id": "via2",
+      "name": "Vía 2",
+      "gds": [
+        "69/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto entre Metal 2 y Metal 3.",
+      "zMin": 2.36,
+      "zMax": 2.78,
+      "thickness": 0.42,
+      "color": "#d6c5ff",
+      "order": 12,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "Espacio nominal entre niveles de Metal 2 y Metal 3."
+    },
+    {
+      "id": "met3",
+      "name": "Metal 3",
+      "gds": [
+        "70/20"
+      ],
+      "kind": "conductor",
+      "function": "Nivel metálico de interconexión y placa inferior donde existe MIM.",
+      "zMin": 2.78,
+      "zMax": 3.625,
+      "thickness": 0.845,
+      "color": "#f6b45b",
+      "order": 13,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "m3_bottom y m3_thickness."
+    },
+    {
+      "id": "mim3",
+      "name": "Placa MIM sobre M3",
+      "gds": [
+        "89/44"
+      ],
+      "kind": "conductor",
+      "function": "Placa superior de capacitor MIM sobre Metal 3.",
+      "zMin": 3.665,
+      "zMax": 3.725,
+      "thickness": 0.06,
+      "color": "#efec7d",
+      "order": 14,
+      "sources": [
+        "xs",
+        "mim",
+        "gds"
+      ],
+      "assumption": "Parte superior de M3 + capm_diel_thickness. Extrusión nominal de capm_thickness, sin modelar el dieléctrico."
+    },
+    {
+      "id": "via3",
+      "name": "Vía 3",
+      "gds": [
+        "70/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto de Metal 3 o placa MIM a Metal 4.",
+      "zMin": 3.625,
+      "zMax": 4.015,
+      "thickness": 0.39,
+      "color": "#f9dcae",
+      "order": 15,
+      "sources": [
+        "xs",
+        "mim",
+        "gds"
+      ],
+      "assumption": "La huella sobre CAPM usa su cara superior.",
+      "over": {
+        "layer": "mim3",
+        "zMin": 3.725,
+        "thickness": 0.29
+      }
+    },
+    {
+      "id": "met4",
+      "name": "Metal 4",
+      "gds": [
+        "71/20"
+      ],
+      "kind": "conductor",
+      "function": "Nivel metálico de interconexión y placa inferior donde existe MIM sobre M4.",
+      "zMin": 4.015,
+      "zMax": 4.86,
+      "thickness": 0.845,
+      "color": "#e7a574",
+      "order": 16,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "m4_bottom y m4_thickness."
+    },
+    {
+      "id": "mim4",
+      "name": "Placa MIM sobre M4",
+      "gds": [
+        "97/44"
+      ],
+      "kind": "conductor",
+      "function": "Placa superior de capacitor MIM sobre Metal 4.",
+      "zMin": 4.9,
+      "zMax": 4.96,
+      "thickness": 0.06,
+      "color": "#fbef95",
+      "order": 17,
+      "sources": [
+        "xs",
+        "mim",
+        "gds"
+      ],
+      "assumption": "Parte superior de M4 + cap2m_diel_thickness, con extrusión cap2m_thickness."
+    },
+    {
+      "id": "via4",
+      "name": "Vía 4",
+      "gds": [
+        "71/44"
+      ],
+      "kind": "contact",
+      "function": "Contacto de Metal 4 o placa MIM a Metal 5.",
+      "zMin": 4.86,
+      "zMax": 5.365,
+      "thickness": 0.505,
+      "color": "#f8dbc2",
+      "order": 18,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "La huella sobre CAP2M usa su cara superior.",
+      "over": {
+        "layer": "mim4",
+        "zMin": 4.96,
+        "thickness": 0.405
+      }
+    },
+    {
+      "id": "met5",
+      "name": "Metal 5",
+      "gds": [
+        "72/20"
+      ],
+      "kind": "conductor",
+      "function": "Nivel metálico superior.",
+      "zMin": 5.365,
+      "zMax": 6.625,
+      "thickness": 1.26,
+      "color": "#f48179",
+      "order": 19,
+      "sources": [
+        "xs",
+        "gds"
+      ],
+      "assumption": "m5_bottom y m5_thickness."
+    }
+  ],
+  "annotations": [
+    {
+      "layer": 66,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "poly"
+    },
+    {
+      "layer": 67,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "li"
+    },
+    {
+      "layer": 68,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "met1"
+    },
+    {
+      "layer": 69,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "met2"
+    },
+    {
+      "layer": 70,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "met3"
+    },
+    {
+      "layer": 71,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "met4"
+    },
+    {
+      "layer": 72,
+      "pinDatatype": 16,
+      "labelDatatype": 5,
+      "surface": "met5"
+    }
+  ],
+  "annotationPolicy": "Las geometrías pin (datatype 16) y label (datatype 5) son anotaciones planas sobre la capa asociada. Los textos solo se muestran cuando el cotejo Magic/GDSII acredita el terminal."
+}

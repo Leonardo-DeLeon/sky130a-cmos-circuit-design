@@ -52,7 +52,8 @@
       </div>
 
       <div id="tabs" class="tabs" role="tablist" aria-label="Vistas de la actividad">
-        <button id="tab-layout" role="tab" aria-controls="panel-layout" aria-selected="true" type="button" data-tab="layout"><svg><use href="#layout-icon"/></svg>Layout</button>
+        <button id="tab-layout" role="tab" aria-controls="panel-layout" aria-selected="true" type="button" data-tab="layout"><svg><use href="#layout-icon"/></svg>Layout 2D</button>
+        <button id="tab-layout3d" role="tab" aria-controls="panel-layout3d" aria-selected="false" tabindex="-1" type="button" data-tab="layout3d"><svg><use href="#layout-icon"/></svg>Layout 3D</button>
         <button id="tab-esquema" role="tab" aria-controls="panel-esquema" aria-selected="false" tabindex="-1" type="button" data-tab="esquema"><svg><use href="#scheme-icon"/></svg>Esquemático</button>
         <button id="tab-resultados" role="tab" aria-controls="panel-resultados" aria-selected="false" tabindex="-1" type="button" data-tab="resultados"><svg><use href="#chart-icon"/></svg>Resultados</button>
         <button id="tab-procedencia" role="tab" aria-controls="panel-procedencia" aria-selected="false" tabindex="-1" type="button" data-tab="procedencia"><svg><use href="#file-icon"/></svg>Procedencia</button>
@@ -99,6 +100,71 @@
           </section>
           <p id="shared-layout" class="shared-layout" hidden></p>
         </section>
+        <section id="panel-layout3d" role="tabpanel" aria-labelledby="tab-layout3d" hidden>
+          <div id="message3d" class="notice" hidden>
+            <p id="status3d" role="status"></p>
+            <button id="back2d" type="button">Abrir Layout 2D</button>
+          </div>
+          <div id="content3d" hidden>
+            <div class="layout-grid layout-grid-3d">
+              <div class="visual">
+                <div class="visual-header">
+                  <div class="visual-title"><span class="status-dot"></span><strong id="top3d"></strong><span class="mini-tag">GDSII</span></div>
+                  <select id="layout-select3d" aria-label="Seleccionar celda GDSII en 3D" hidden></select>
+                </div>
+                <div class="view-tools3d" aria-label="Cámara 3D">
+                  <select id="view3d" aria-label="Orientación">
+                    <option value="iso">Isométrica</option><option value="top">Superior</option>
+                    <option value="front">Frontal</option><option value="side">Lateral</option>
+                    <option value="custom" hidden>Libre</option>
+                  </select>
+                  <select id="projection3d" aria-label="Proyección">
+                    <option value="ortho">Ortográfica</option><option value="perspective">Perspectiva</option>
+                  </select>
+                  <button id="zoom3d-in" class="icon-button" aria-label="Acercar en 3D" title="Acercar (+)" type="button"><svg><use href="#plus-icon"/></svg></button>
+                  <button id="zoom3d-out" class="icon-button" aria-label="Alejar en 3D" title="Alejar (−)" type="button"><svg><use href="#minus-icon"/></svg></button>
+                  <button id="fit3d" class="icon-button" aria-label="Ajustar 3D a pantalla" title="Ajustar (F)" type="button"><svg><use href="#fit-icon"/></svg></button>
+                  <button id="reset3d" class="icon-button" aria-label="Restablecer Layout 3D" title="Restablecer (0)" type="button"><svg><use href="#reset-icon"/></svg></button>
+                </div>
+                <div id="frame3d" class="canvas-frame">
+                  <canvas id="canvas3d" tabindex="0" aria-label="Layout 3D interactivo. Usa las flechas para girar, Mayús y flechas para desplazar, más y menos para zoom."></canvas>
+                  <canvas id="axes3d" aria-hidden="true"></canvas>
+                  <div id="pins3d"></div>
+                  <button id="selected3d" type="button" aria-controls="inspection-title3d" hidden></button>
+                  <span id="mode3d" class="mode3d"></span>
+                </div>
+                <div class="controls3d">
+                  <label for="explode3d">Separación de capas <output id="amount3d" for="explode3d"></output></label>
+                  <div class="explode3d"><input id="explode3d" type="range" min="0" max="100" value="0"><button id="zero3d" type="button">Volver a nominal</button></div>
+                  <div class="view-tools3d settings3d">
+                    <label>Escala Z<select id="factor3d"><option value="1">×1</option><option value="1.5">×1.5</option><option value="2">×2</option><option value="3">×3</option><option value="4">×4</option></select></label>
+                    <label>Plano de corte<select id="clip3d"><option value="">Sin corte</option><option value="0">Eje X</option><option value="1">Eje Y</option><option value="2">Eje Z</option></select></label>
+                    <label id="cut-control3d" hidden><span id="cut-label3d">Posición del corte</span><input id="cut3d" aria-labelledby="cut-label3d" type="range" min="0" max="100" value="50"></label>
+                    <button id="flip3d" aria-pressed="false" type="button" hidden>Invertir corte</button>
+                  </div>
+                </div>
+                <div class="visual-footer"><span>Arrastra para girar · Mayús o dos dedos para desplazar · Pulsa una región para inspeccionarla</span></div>
+              </div>
+              <section class="layer-panel layer-panel-3d" aria-labelledby="layer-title3d">
+                <div class="layer-head"><h2 id="layer-title3d"><svg><use href="#layers-icon"/></svg>Capas SKY130A</h2><span id="layer-count3d" class="count"></span></div>
+                <div class="layer-actions"><button id="all3d" type="button">Mostrar todas</button><button id="none3d" type="button">Ocultar todas</button></div>
+                <div id="layers3d" class="layers"></div>
+                <label class="terminal-control"><input id="terminals3d" type="checkbox" checked><span>Terminales verificados</span><span id="pin-count3d" class="count"></span></label>
+                <label class="terminal-control"><input id="grid3d" type="checkbox" checked><span>Rejilla de referencia XY</span></label>
+              </section>
+            </div>
+            <section class="technical technical3d" aria-label="Información técnica 3D">
+              <div><span>Huella del GDSII · X × Y</span><strong id="dimensions3d"></strong></div>
+              <div><span>Celdas / rejilla GDSII</span><strong id="hierarchy3d"></strong></div>
+              <div><span>Referencias de la pila</span><a href="datos/pila-sky130a.json" target="_blank" rel="noopener">Abrir pila SKY130A</a></div>
+            </section>
+            <section class="document-panel inspection3d" aria-labelledby="inspection-title3d">
+              <h2 id="inspection-title3d" tabindex="-1">Inspección de geometría</h2>
+              <p id="inspection3d" aria-live="polite">Selecciona una región o un terminal.</p>
+              <p id="details3d" hidden></p>
+            </section>
+          </div>
+        </section>
         <section id="panel-esquema" class="document-panel" role="tabpanel" aria-labelledby="tab-esquema" hidden></section>
         <section id="panel-resultados" class="document-panel" role="tabpanel" aria-labelledby="tab-resultados" hidden></section>
         <section id="panel-procedencia" class="document-panel" role="tabpanel" aria-labelledby="tab-procedencia" hidden></section>
@@ -113,6 +179,7 @@
       <div><dt>Desplazar y ampliar</dt><dd>Arrastra el plano y usa la rueda para ampliar en el puntero. Con el plano enfocado usa las flechas, <kbd>+</kbd> y <kbd>−</kbd>.</dd></div>
       <div><dt>Ajustar y restablecer</dt><dd><kbd>F</kbd> ajusta el plano a la ventana. <kbd>0</kbd> restablece la vista, las capas y las etiquetas.</dd></div>
       <div><dt>Medir</dt><dd>Pulsa <kbd>M</kbd> o el botón de la regla y marca dos puntos. La distancia y sus componentes se muestran en µm. Pulsa <kbd>Esc</kbd> para salir.</dd></div>
+      <div><dt>Explorar en 3D</dt><dd>Arrastra para orbitar, usa Mayús al arrastrar para desplazar y pulsa una región para inspeccionarla. En móvil, arrastra con un dedo para orbitar y usa dos para desplazar o ampliar.</dd></div>
       <div><dt>Consultar evidencias</dt><dd>Las pestañas incluyen vistas Xschem, gráficas históricas y los archivos que acreditan cada verificación.</dd></div>
     </dl>
     <p><a href="creditos.html">Créditos y licencias</a></p>
