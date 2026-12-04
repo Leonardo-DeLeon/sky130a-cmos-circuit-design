@@ -176,8 +176,15 @@ def source_hashes_ok(provenance, historic):
 
 
 def all_source_files_match(root):
-    assert subprocess.check_output(['git', 'rev-parse', 'refs/heads/main'], cwd=root, text=True).strip() == BASE
-    result = subprocess.run(['git', 'diff', '--no-ext-diff', '--exit-code', BASE, '--'], cwd=root)
+    ancestor = subprocess.run(['git', 'merge-base', '--is-ancestor', BASE, 'HEAD'], cwd=root)
+    if ancestor.returncode != 0:
+        return False
+    result = subprocess.run(
+        ['git', 'diff', '--no-ext-diff', '--exit-code', BASE, '--', '.',
+         ':(exclude)visor_web', ':(exclude)README.md',
+         ':(exclude)05_Manifiestos/SHA256SUMS_ETAPA_30D.txt'],
+        cwd=root,
+    )
     return result.returncode == 0
 
 

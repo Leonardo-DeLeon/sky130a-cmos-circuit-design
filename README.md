@@ -1,5 +1,9 @@
 # SKY130A CMOS Circuit Design
 
+**[Visor interactivo de circuitos SKY130A](https://leonardo-deleon.github.io/sky130a-cmos-circuit-design/)**
+
+Elige una actividad y su variante en el catálogo. Puedes ampliar y desplazar el layout, mostrar u ocultar capas y medir distancias en µm. Las pestañas de esquemático, resultados y procedencia reúnen las gráficas históricas y sus evidencias. El visor funciona en el navegador sin instalar herramientas EDA. [Manual del visor](visor_web/MANUAL.md)
+
 Colección académica de **27 circuitos integrados CMOS** diseñados a nivel transistor con el PDK abierto **SkyWater SKY130A de 130 nm**. La entrega R2 reúne compuertas lógicas, bloques combinacionales y secuenciales, y circuitos analógicos. Incluye diseños, bancos de prueba y evidencias para seguir cada revisión desde el esquemático hasta la inspección del GDSII.
 
 El objetivo es practicar diseño jerárquico, dimensionamiento y polarización, verificar el comportamiento eléctrico e identificar cómo cambian las medidas al incorporar parásitos del layout. Las 27 actividades constan como completas en el cierre académico. R2 integra 177 copias corregidas de 41 símbolos y 38 bancos Xschem con 88 paneles de gráficas. [Estado y revisiones](04_Documentacion/ESTADO_PROYECTO.md) · [Matriz de cumplimiento](04_Documentacion/MATRIZ_CUMPLIMIENTO_FINAL.csv)
@@ -77,8 +81,6 @@ Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de l
 
 ## Descarga desde GitHub
 
-Inicia sesión en GitHub con una cuenta que tenga acceso al repositorio privado.
-
 - Para trabajar con el historial, clona la rama `main`.
 
   ~~~bash
@@ -86,9 +88,9 @@ Inicia sesión en GitHub con una cuenta que tenga acceso al repositorio privado.
   cd sky130a-cmos-circuit-design
   ~~~
 
-- Para obtener una copia de `v1.0.0` cuando esté publicada, abre su página en **Releases** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
+- Para obtener una copia de `v1.0.0`, abre su página en **Releases** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
 
-En ambos casos, verifica los archivos desde la raíz con el comando `sha256sum` de la sección siguiente. El manifiesto corresponde a los archivos extraídos de la copia navegable R2. [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
+Para verificar la copia académica de `v1.0.0`, ejecuta `sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt` desde su raíz. En `main`, los comandos de la sección siguiente cotejan los archivos académicos y verifican el README y el visor con el manifiesto de la etapa 30D. [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
 
 ## Instalación y visor
 
@@ -97,7 +99,9 @@ Trabaja en Linux o WSL2 desde el sistema de archivos de Linux. Instala Python 3.
 ~~~bash
 export PDK_ROOT=/usr/local/share/pdk
 export PDK=sky130A
-sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt
+awk '$2 != "README.md"' 05_Manifiestos/SHA256SUMS_PUBLICACION.txt | sha256sum --strict --quiet -c -
+sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_30D.txt
+sha256sum --strict --quiet -c visor_web/SHA256SUMS.txt
 ./circuitos --comprobar
 ./circuitos --inventario
 ./circuitos
