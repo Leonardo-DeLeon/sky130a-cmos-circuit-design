@@ -2,7 +2,21 @@
 
 **[Visor interactivo de circuitos SKY130A](https://leonardo-deleon.github.io/sky130a-cmos-circuit-design/)**
 
-Elige una actividad y su variante en el catálogo. Puedes ampliar y desplazar el layout, mostrar u ocultar capas y medir distancias en µm. Las pestañas de esquemático, resultados y procedencia reúnen las gráficas históricas y sus evidencias. El visor funciona en el navegador sin instalar herramientas EDA. [Manual del visor](visor_web/MANUAL.md)
+La **Release `v1.0.0` es la versión académica de referencia**. El visor web permite explorar sus 27 actividades, 31 variantes y 30 GDSII únicos desde el navegador. [Entrega académica `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
+
+## Visor web 2D y 3D
+
+- **Layout 2D** muestra las huellas GDSII y los terminales verificados. Permite ampliar, desplazar, cambiar las capas visibles y medir distancias en µm.
+- **Layout 3D** permite girar, ampliar y desplazar la escena. Ajusta la transparencia o aísla una capa, separa los niveles en la **vista explosionada** y usa el **plano de corte** para explorar el interior. Selecciona una geometría para consultar su capa, instancia, caja XY y cotas Z nominales.
+- La vista 3D requiere **WebGL 2**. Si el navegador no puede iniciarlo, usa **Abrir Layout 2D** en la misma ficha. Las pestañas de esquemático, resultados y procedencia dan acceso a las gráficas históricas y las descargas.
+
+El modelo vertical XSection proporciona alturas nominales para extruir huellas GDSII con fines didácticos. Sus simplificaciones dejan fuera la topografía real de fabricación, la difusión lateral, el dieléctrico completo y las tolerancias del proceso. [Manual del visor](visor_web/MANUAL.md) · [Pila tecnológica](visor_web/etapa32abc/PILA_TECNOLOGICA.md) · [Inversor en Layout 3D](https://leonardo-deleon.github.io/sky130a-cmos-circuit-design/#01/0/0/layout3d)
+
+| Inversor CMOS en vista isométrica | Inversor CMOS en vista explosionada |
+| --- | --- |
+| ![Layout 3D del inversor en vista isométrica](visor_web/etapa32abc/capturas/01_INV_isometrica.png) | ![Layout 3D del inversor con los niveles separados en Z](visor_web/etapa32abc/capturas/02_INV_explosionada.png) |
+
+## Entrega académica R2
 
 Colección académica de **27 circuitos integrados CMOS** diseñados a nivel transistor con el PDK abierto **SkyWater SKY130A de 130 nm**. La entrega R2 reúne compuertas lógicas, bloques combinacionales y secuenciales, y circuitos analógicos. Incluye diseños, bancos de prueba y evidencias para seguir cada revisión desde el esquemático hasta la inspección del GDSII.
 
@@ -90,7 +104,7 @@ Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de l
   cd sky130a-cmos-circuit-design
   ~~~
 
-- Para obtener una copia de `v1.0.0`, abre su página en **Releases** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
+- Para obtener la versión académica de referencia, abre la **Release `v1.0.0`** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
 
 Para verificar la copia académica de `v1.0.0`, ejecuta `sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt` desde su raíz. El manifiesto de la Etapa 30D corresponde al commit [`3b30f64`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/commit/3b30f648916dded37419662b024d2d160b45be1c). [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
 
