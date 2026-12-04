@@ -19,6 +19,8 @@ let activity;
 let currentRequest;
 let layoutRequest;
 let tabController;
+let layout3dRequest;
+let viewer3d;
 let selected = {id: 1, variant: null, layout: 0, tab: "layout"};
 let activitySelection = 0;
 let renderedTab = "";
@@ -119,7 +121,9 @@ function setTabs() {
 
 function cancelTab() {
   tabController?.abort();
-  for (const name of tabNames.slice(1)) $(`panel-${name}`).replaceChildren();
+  layout3dRequest?.abort();
+  viewer3d?.clear();
+  for (const name of ["esquema", "resultados", "procedencia"]) $(`panel-${name}`).replaceChildren();
   renderedTab = "";
 }
 
@@ -159,6 +163,7 @@ async function apply(next) {
     currentRequest?.abort();
     currentRequest = new AbortController();
     resetLayoutLoading();
+    if (selected.tab === "layout3d") status3d("Cargando geometría 3D…", true);
     $("variant-control").hidden = true;
     $("panels").setAttribute("aria-busy", "true");
     try {
@@ -198,6 +203,9 @@ function showVariant(changed) {
   const select = $("layout-select");
   select.hidden = variant.layouts.length < 2;
   setSelect(select, variant.layouts.map(({top}) => top), selected.layout);
+  const select3d = $("layout-select3d");
+  select3d.hidden = select.hidden;
+  setSelect(select3d, variant.layouts.map(({top}) => top), selected.layout);
   if (changed) {
     layoutRequest?.abort();
     layoutRequest = undefined;
@@ -206,8 +214,49 @@ function showVariant(changed) {
   $("panels").setAttribute("aria-busy", "false");
   if (selected.tab === "layout") {
     if (changed || !layoutRequest) loadLayout(variant);
+  } else if (selected.tab === "layout3d") {
+    loadLayout3d(variant);
   } else {
     renderDocument(variant);
+  }
+}
+
+function status3d(message, loading = false) {
+  $("content3d").hidden = true;
+  $("message3d").hidden = false;
+  $("status3d").textContent = message;
+  $("back2d").hidden = loading;
+}
+
+async function loadLayout3d(variant) {
+  const item = variant.layouts[selected.layout];
+  if (!item) {
+    status3d("Esta variante cuenta con evidencia esquemática. Su layout 3D requiere un GDSII acreditado.");
+    return;
+  }
+  const controller = new AbortController();
+  layout3dRequest = controller;
+  status3d("Cargando geometría 3D…", true);
+  try {
+    const [{Layout3D}, data, stack] = await Promise.all([
+      import("./layout3d.js"),
+      request(item.geometry, controller.signal),
+      request("pila-sky130a.json", controller.signal),
+    ]);
+    if (controller.signal.aborted) return;
+    viewer3d ??= new Layout3D(status3d);
+    if (!viewer3d.available()) {
+      status3d("Este navegador requiere WebGL 2 disponible para abrir el layout tridimensional.");
+      return;
+    }
+    $("message3d").hidden = true;
+    $("content3d").hidden = false;
+    viewer3d.setData(data, stack);
+  } catch (error) {
+    if (!controller.signal.aborted) {
+      viewer3d?.clear();
+      status3d(`No se pudo abrir el Layout 3D. ${error.message}`);
+    }
   }
 }
 
@@ -420,6 +469,8 @@ function setup() {
   $("open-help").onclick = () => $("help-dialog").showModal();
   $("variants").onchange = (event) => navigate({...selected, variant: Number(event.target.value), layout: 0});
   $("layout-select").onchange = (event) => navigate({...selected, layout: Number(event.target.value)});
+  $("layout-select3d").onchange = $("layout-select").onchange;
+  $("back2d").onclick = () => $("tab-layout").click();
   for (const button of tabs) {
     button.onclick = () => {
       if (button.dataset.tab !== selected.tab) navigate({...selected, tab: button.dataset.tab});
