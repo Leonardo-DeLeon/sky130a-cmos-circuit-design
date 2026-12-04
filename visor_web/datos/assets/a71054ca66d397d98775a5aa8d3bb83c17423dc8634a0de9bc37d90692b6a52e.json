@@ -1,0 +1,14 @@
+{
+  "dc_error5_min_V": 0.305,
+  "dc_error1_range_V": [
+    0.65,
+    1.065
+  ],
+  "post_dc_max_difference_A": 1.0240000000045493e-10,
+  "settling_1pct_after_edge_ns": {
+    "pre_20u": 2.5300000000000002,
+    "post_20u": 2.5700000000000007
+  },
+  "rout_ohm": 1107072.142909729,
+  "lambda_effective_per_V": 0.04504026921937749
+}

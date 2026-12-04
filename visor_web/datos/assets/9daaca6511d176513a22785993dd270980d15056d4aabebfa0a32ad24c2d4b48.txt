@@ -1,0 +1,4 @@
+CS_AMP: PASS — netlists, DC regions, AC, transient, exported schematic
+CS_TRIODE_LOAD: PASS — netlists, DC regions, AC, transient, exported schematic
+OPAMP_1STAGE: PASS — netlists, DC regions, AC, transient, exported schematic
+CS_AMP interactive: PASS (plot commands executed without errors).

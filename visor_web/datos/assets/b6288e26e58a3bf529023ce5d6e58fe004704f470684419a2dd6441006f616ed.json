@@ -1,0 +1,25 @@
+{
+  "status": "VERIFICADO",
+  "nominal": {
+    "W_um": 4,
+    "L_um": 2,
+    "IREF_uA": 20,
+    "VOUT_V": 0.9,
+    "VDD_V": 1.8,
+    "corner": "tt",
+    "temperature_C": 27
+  },
+  "DRC_Magic": 0,
+  "LVS": "MATCH",
+  "DRC_GDS_reimportado": 0,
+  "LVS_GDS": "MATCH",
+  "KLayout": "GDS leido; dos canales de 4 x 2 um",
+  "OP_cases": 12,
+  "testbench_Xschem_matches_automated_DC": true,
+  "limitations": [
+    "Sin imagenes del profesor adjuntas",
+    "PEX capacitiva, sin red distribuida R",
+    "Layout fisico solamente 1:1",
+    "Sin Monte Carlo, barrido termico ni signoff de chip completo"
+  ]
+}

@@ -1,0 +1,38 @@
+Microsoft Edge 158 en modo headless.
+Carga inicial: un archivo de actividad, un layout y cero imágenes o registros históricos.
+Zoom / rueda / arrastre / teclado / ajuste / capas / terminales / restablecer / medición: conforme (1.077902 µm · Δx 0.948 µm · Δy 0.513 µm).
+Búsqueda por nombre alternativo, selección por teclado y ayuda: conformes.
+01 INV corregido · layout, esquema, resultados y procedencia: conforme.
+02 NAND2 · layout, esquema, resultados y procedencia: conforme.
+03 NOR2 compacta · layout, esquema, resultados y procedencia: conforme.
+04 AND2 compacta 2026-10-19 · layout, esquema, resultados y procedencia: conforme.
+05 OR2 · layout, esquema, resultados y procedencia: conforme.
+06 XOR2 CMOS · layout, esquema, resultados y procedencia: conforme.
+06 XOR2 con NAND · layout, esquema, resultados y procedencia: conforme.
+07 XNOR2 · layout, esquema, resultados y procedencia: conforme.
+08 NAND4 · layout, esquema, resultados y procedencia: conforme.
+09 NOR4 · layout, esquema, resultados y procedencia: conforme.
+10 MUX4:1 jerárquico · layout, esquema, resultados y procedencia: conforme.
+11 Decodificador 3 a 8 · layout, esquema, resultados y procedencia: conforme.
+11 PREDEC_AB · subcelda del decodificador · layout, esquema, resultados y procedencia: conforme.
+12 Medio sumador · layout, esquema, resultados y procedencia: conforme.
+13 Sumador completo · layout, esquema, resultados y procedencia: conforme.
+14 RCA4 · layout, esquema, resultados y procedencia: conforme.
+15 CMP2 · layout, esquema, resultados y procedencia: conforme.
+16 CMP4 · layout, esquema, resultados y procedencia: conforme.
+17 Latch SR CMOS · layout, esquema, resultados y procedencia: conforme.
+18 Flip-Flop D maestro-esclavo · layout, esquema, resultados y procedencia: conforme.
+19 Flip-Flop JK · layout, esquema, resultados y procedencia: conforme.
+20 CONTADOR4 · layout, esquema, resultados y procedencia: conforme.
+27 INV como amplificador · layout, esquema, resultados y procedencia: conforme.
+28 CS_AMP · Núcleo NMOS con 20 kΩ externos · layout, esquema, resultados y procedencia: conforme.
+28 CS_TRIODE_LOAD · NMOS y carga PMOS integrada · layout, esquema, resultados y procedencia: conforme.
+29 Seguidor NMOS con sumidero NMOS · layout, esquema, resultados y procedencia: conforme.
+30 Espejo NMOS 1:1 · layout, esquema, resultados y procedencia: conforme.
+31 Fuente PMOS programada por VBIAS · layout, esquema, resultados y procedencia: conforme.
+32 Operacional de una etapa · antecedente didáctico · layout, esquema, resultados y procedencia: conforme.
+32 Operacional CMOS de dos etapas · revisión definitiva · layout, esquema, resultados y procedencia: conforme.
+33 RING5 · cinco etapas y buffer integrado · layout, esquema, resultados y procedencia: conforme.
+Diseño móvil, enlace de GDSII compartido e historial: conformes.
+Solicitud del software de protección local interceptada antes de la red.
+Cero solicitudes externas del visor y cero errores HTTP o de JavaScript.

@@ -1,0 +1,631 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="700" version="1.1">
+<style type="text/css">
+.l0{
+  fill: #000000;
+  stroke: #000000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l1{
+  fill: #00ddff;
+  stroke: #00ddff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l2{
+  fill: #4f4f4f; fill-opacity: 0.2;
+  stroke: #4f4f4f;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l3{
+  fill: #cccccc; fill-opacity: 0.5;
+  stroke: #cccccc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l4{
+  fill: #88dd00;
+  stroke: #88dd00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l5{
+  fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l6{
+  fill: #00aaff; fill-opacity: 0.5;
+  stroke: #00aaff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l7{
+  fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l8{
+  fill: #ffff00; fill-opacity: 0.5;
+  stroke: #ffff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l9{
+  fill: #ffffff; fill-opacity: 0.5;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l10{
+  fill: #ff00ff;
+  stroke: #ff00ff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l11{
+  fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l12{
+  fill: #0044ff; fill-opacity: 0.5;
+  stroke: #0044ff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l13{
+  fill: #aaaa00; fill-opacity: 0.5;
+  stroke: #aaaa00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l14{
+  fill: #aaccaa; fill-opacity: 0.2;
+  stroke: #aaccaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l15{
+  fill: #ff7777; fill-opacity: 0.5;
+  stroke: #ff7777;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l16{
+  fill: #bfff81; fill-opacity: 0.5;
+  stroke: #bfff81;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l17{
+  fill: #00ffcc; fill-opacity: 0.2;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l18{
+  fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l19{
+  fill: #d2d46b; fill-opacity: 0.2;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l20{
+  fill: #ef6158; fill-opacity: 0.2;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+.l21{
+  fill: #fdb200; fill-opacity: 0.2;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.11792;
+}
+text {font-family: Sans-Serif;}
+</style>
+<rect class="l0" x="0" y="0" width="1000" height="700"/>
+<path class="l4" d="M95.3244 150.625L95.3244 187.889"/>
+<path class="l4" d="M105.675 144.415L105.675 154.766"/>
+<path class="l4" d="M105.675 183.749L105.675 194.1"/>
+<path class="l4" d="M91.184 156.836L91.184 181.678"/>
+<path class="l4" d="M95.3244 183.749L105.675 183.749"/>
+<path class="l4" d="M99.4648 154.766L105.675 154.766"/>
+<path class="l4" d="M72.552 169.257L82.9031 169.257"/>
+<path class="l4" d="M99.4648 152.695L95.3244 154.766L99.4648 156.836L99.4648 152.695"/>
+<circle class="l4" cx="87.0435" cy="169.257" r="4.14043" style="fill:none;" />
+<path class="l4" d="M368.593 150.625L368.593 187.889"/>
+<path class="l4" d="M345.821 169.257L364.453 169.257"/>
+<path class="l4" d="M378.944 144.415L378.944 154.766"/>
+<path class="l4" d="M378.944 183.749L378.944 194.1"/>
+<path class="l4" d="M364.453 156.836L364.453 181.678"/>
+<path class="l4" d="M368.593 154.766L378.944 154.766"/>
+<path class="l4" d="M368.593 183.749L374.804 183.749"/>
+<path class="l4" d="M374.804 181.678L378.944 183.749L374.804 185.819L374.804 181.678"/>
+<path class="l4" d="M641.862 150.625L641.862 187.889"/>
+<path class="l4" d="M652.213 144.415L652.213 154.766"/>
+<path class="l4" d="M652.213 183.749L652.213 194.1"/>
+<path class="l4" d="M637.721 156.836L637.721 181.678"/>
+<path class="l4" d="M641.862 183.749L652.213 183.749"/>
+<path class="l4" d="M646.002 154.766L652.213 154.766"/>
+<path class="l4" d="M619.089 169.257L629.44 169.257"/>
+<path class="l4" d="M646.002 152.695L641.862 154.766L646.002 156.836L646.002 152.695"/>
+<circle class="l4" cx="633.581" cy="169.257" r="4.14043" style="fill:none;" />
+<path class="l4" d="M915.13 150.625L915.13 187.889"/>
+<path class="l4" d="M892.358 169.257L910.99 169.257"/>
+<path class="l4" d="M925.481 144.415L925.481 154.766"/>
+<path class="l4" d="M925.481 183.749L925.481 194.1"/>
+<path class="l4" d="M910.99 156.836L910.99 181.678"/>
+<path class="l4" d="M915.13 154.766L925.481 154.766"/>
+<path class="l4" d="M915.13 183.749L921.341 183.749"/>
+<path class="l4" d="M921.341 181.678L925.481 183.749L921.341 185.819L921.341 181.678"/>
+<path class="l4" d="M95.3244 365.928L95.3244 403.192"/>
+<path class="l4" d="M105.675 359.717L105.675 370.068"/>
+<path class="l4" d="M105.675 399.051L105.675 409.402"/>
+<path class="l4" d="M91.184 372.138L91.184 396.981"/>
+<path class="l4" d="M95.3244 399.051L105.675 399.051"/>
+<path class="l4" d="M99.4648 370.068L105.675 370.068"/>
+<path class="l4" d="M72.552 384.56L82.9031 384.56"/>
+<path class="l4" d="M99.4648 367.998L95.3244 370.068L99.4648 372.138L99.4648 367.998"/>
+<circle class="l4" cx="87.0435" cy="384.56" r="4.14043" style="fill:none;" />
+<path class="l4" d="M368.593 365.928L368.593 403.192"/>
+<path class="l4" d="M378.944 359.717L378.944 370.068"/>
+<path class="l4" d="M378.944 399.051L378.944 409.402"/>
+<path class="l4" d="M364.453 372.138L364.453 396.981"/>
+<path class="l4" d="M368.593 399.051L378.944 399.051"/>
+<path class="l4" d="M372.733 370.068L378.944 370.068"/>
+<path class="l4" d="M345.821 384.56L356.172 384.56"/>
+<path class="l4" d="M372.733 367.998L368.593 370.068L372.733 372.138L372.733 367.998"/>
+<circle class="l4" cx="360.312" cy="384.56" r="4.14043" style="fill:none;" />
+<path class="l4" d="M641.862 365.928L641.862 403.192"/>
+<path class="l4" d="M652.213 359.717L652.213 370.068"/>
+<path class="l4" d="M652.213 399.051L652.213 409.402"/>
+<path class="l4" d="M637.721 372.138L637.721 396.981"/>
+<path class="l4" d="M641.862 399.051L652.213 399.051"/>
+<path class="l4" d="M646.002 370.068L652.213 370.068"/>
+<path class="l4" d="M619.089 384.56L629.44 384.56"/>
+<path class="l4" d="M646.002 367.998L641.862 370.068L646.002 372.138L646.002 367.998"/>
+<circle class="l4" cx="633.581" cy="384.56" r="4.14043" style="fill:none;" />
+<path class="l4" d="M915.13 365.928L915.13 403.192"/>
+<path class="l4" d="M925.481 359.717L925.481 370.068"/>
+<path class="l4" d="M925.481 399.051L925.481 409.402"/>
+<path class="l4" d="M910.99 372.138L910.99 396.981"/>
+<path class="l4" d="M915.13 399.051L925.481 399.051"/>
+<path class="l4" d="M919.271 370.068L925.481 370.068"/>
+<path class="l4" d="M892.358 384.56L902.709 384.56"/>
+<path class="l4" d="M919.271 367.998L915.13 370.068L919.271 372.138L919.271 367.998"/>
+<circle class="l4" cx="906.849" cy="384.56" r="4.14043" style="fill:none;" />
+<path class="l4" d="M95.3244 581.23L95.3244 618.494"/>
+<path class="l4" d="M72.552 599.862L91.184 599.862"/>
+<path class="l4" d="M105.675 575.02L105.675 585.371"/>
+<path class="l4" d="M105.675 614.354L105.675 624.705"/>
+<path class="l4" d="M91.184 587.441L91.184 612.284"/>
+<path class="l4" d="M95.3244 585.371L105.675 585.371"/>
+<path class="l4" d="M95.3244 614.354L101.535 614.354"/>
+<path class="l4" d="M101.535 612.284L105.675 614.354L101.535 616.424L101.535 612.284"/>
+<path class="l4" d="M368.593 581.23L368.593 618.494"/>
+<path class="l4" d="M345.821 599.862L364.453 599.862"/>
+<path class="l4" d="M378.944 575.02L378.944 585.371"/>
+<path class="l4" d="M378.944 614.354L378.944 624.705"/>
+<path class="l4" d="M364.453 587.441L364.453 612.284"/>
+<path class="l4" d="M368.593 585.371L378.944 585.371"/>
+<path class="l4" d="M368.593 614.354L374.804 614.354"/>
+<path class="l4" d="M374.804 612.284L378.944 614.354L374.804 616.424L374.804 612.284"/>
+<path class="l4" d="M641.862 581.23L641.862 618.494"/>
+<path class="l4" d="M619.089 599.862L637.721 599.862"/>
+<path class="l4" d="M652.213 575.02L652.213 585.371"/>
+<path class="l4" d="M652.213 614.354L652.213 624.705"/>
+<path class="l4" d="M637.721 587.441L637.721 612.284"/>
+<path class="l4" d="M641.862 585.371L652.213 585.371"/>
+<path class="l4" d="M641.862 614.354L648.072 614.354"/>
+<path class="l4" d="M648.072 612.284L652.213 614.354L648.072 616.424L648.072 612.284"/>
+<path class="l4" d="M915.13 581.23L915.13 618.494"/>
+<path class="l4" d="M892.358 599.862L910.99 599.862"/>
+<path class="l4" d="M925.481 575.02L925.481 585.371"/>
+<path class="l4" d="M925.481 614.354L925.481 624.705"/>
+<path class="l4" d="M910.99 587.441L910.99 612.284"/>
+<path class="l4" d="M915.13 585.371L925.481 585.371"/>
+<path class="l4" d="M915.13 614.354L921.341 614.354"/>
+<path class="l4" d="M921.341 612.284L925.481 614.354L921.341 616.424L921.341 612.284"/>
+<path class="l5" d="M101.535 36.7633L105.675 36.7633"/>
+<path class="l5" d="M101.535 36.7633L98.4297 32.6229L91.184 32.6229L94.2893 36.7633L91.184 40.9037L98.4297 40.9037L101.535 36.7633"/>
+<path class="l5" d="M104.64 35.7282L106.711 35.7282L106.711 37.7984L104.64 37.7984L104.64 35.7282z"/>
+<path class="l5" d="M200.905 36.7633L205.046 36.7633"/>
+<path class="l5" d="M200.905 36.7633L197.8 32.6229L190.554 32.6229L193.66 36.7633L190.554 40.9037L197.8 40.9037L200.905 36.7633"/>
+<path class="l5" d="M204.011 35.7282L206.081 35.7282L206.081 37.7984L204.011 37.7984L204.011 35.7282z"/>
+<path class="l5" d="M304.416 36.7633L307.004 36.7633"/>
+<path class="l5" d="M315.802 40.9037L318.908 36.7633L315.802 32.6229L310.109 32.6229L307.004 36.7633L310.109 40.9037L315.802 40.9037"/>
+<path class="l5" d="M303.381 35.7282L305.451 35.7282L305.451 37.7984L303.381 37.7984L303.381 35.7282z"/>
+<path class="l5" d="M403.787 36.7633L406.374 36.7633"/>
+<path class="l5" d="M415.173 40.9037L418.278 36.7633L415.173 32.6229L409.48 32.6229L406.374 36.7633L409.48 40.9037L415.173 40.9037"/>
+<path class="l5" d="M402.752 35.7282L404.822 35.7282L404.822 37.7984L402.752 37.7984L402.752 35.7282z"/>
+<path class="l5" d="M503.157 36.7633L510.403 36.7633"/>
+<path class="l5" d="M517.649 36.7633L514.543 32.6229L507.298 32.6229L510.403 36.7633L507.298 40.9037L514.543 40.9037L517.649 36.7633"/>
+<path class="l5" d="M502.122 35.7282L504.192 35.7282L504.192 37.7984L502.122 37.7984L502.122 35.7282z"/>
+<path class="l5" d="M101.535 167.187L105.675 169.257L101.535 171.327L101.535 167.187"/>
+<path class="l5" d="M103.605 192.03L107.746 192.03L107.746 196.17L103.605 196.17L103.605 192.03z"/>
+<path class="l5" d="M70.4818 167.187L74.6222 167.187L74.6222 171.327L70.4818 171.327L70.4818 167.187z"/>
+<path class="l5" d="M103.605 142.344L107.746 142.344L107.746 146.485L103.605 146.485L103.605 142.344z"/>
+<path class="l5" d="M105.611 169.192L105.74 169.192L105.74 169.322L105.611 169.322L105.611 169.192z"/>
+<path class="l5" d="M104.64 110.256L106.711 110.256L106.711 112.326L104.64 112.326L104.64 110.256z"/>
+<path class="l5" d="M104.64 226.188L106.711 226.188L106.711 228.258L104.64 228.258L104.64 226.188z"/>
+<path class="l5" d="M30.1126 168.222L32.1828 168.222L32.1828 170.292L30.1126 170.292L30.1126 168.222z"/>
+<path class="l5" d="M162.606 168.222L164.677 168.222L164.677 170.292L162.606 170.292L162.606 168.222z"/>
+<path class="l5" d="M378.944 167.187L374.804 169.257L378.944 171.327L378.944 167.187"/>
+<path class="l5" d="M376.874 142.344L381.014 142.344L381.014 146.485L376.874 146.485L376.874 142.344z"/>
+<path class="l5" d="M343.75 167.187L347.891 167.187L347.891 171.327L343.75 171.327L343.75 167.187z"/>
+<path class="l5" d="M376.874 192.03L381.014 192.03L381.014 196.17L376.874 196.17L376.874 192.03z"/>
+<path class="l5" d="M378.879 169.192L379.009 169.192L379.009 169.322L378.879 169.322L378.879 169.192z"/>
+<path class="l5" d="M377.909 110.256L379.979 110.256L379.979 112.326L377.909 112.326L377.909 110.256z"/>
+<path class="l5" d="M377.909 226.188L379.979 226.188L379.979 228.258L377.909 228.258L377.909 226.188z"/>
+<path class="l5" d="M303.381 168.222L305.451 168.222L305.451 170.292L303.381 170.292L303.381 168.222z"/>
+<path class="l5" d="M435.875 168.222L437.945 168.222L437.945 170.292L435.875 170.292L435.875 168.222z"/>
+<path class="l5" d="M648.072 167.187L652.213 169.257L648.072 171.327L648.072 167.187"/>
+<path class="l5" d="M650.142 192.03L654.283 192.03L654.283 196.17L650.142 196.17L650.142 192.03z"/>
+<path class="l5" d="M617.019 167.187L621.159 167.187L621.159 171.327L617.019 171.327L617.019 167.187z"/>
+<path class="l5" d="M650.142 142.344L654.283 142.344L654.283 146.485L650.142 146.485L650.142 142.344z"/>
+<path class="l5" d="M652.148 169.192L652.277 169.192L652.277 169.322L652.148 169.322L652.148 169.192z"/>
+<path class="l5" d="M651.178 110.256L653.248 110.256L653.248 112.326L651.178 112.326L651.178 110.256z"/>
+<path class="l5" d="M651.178 226.188L653.248 226.188L653.248 228.258L651.178 228.258L651.178 226.188z"/>
+<path class="l5" d="M576.65 168.222L578.72 168.222L578.72 170.292L576.65 170.292L576.65 168.222z"/>
+<path class="l5" d="M709.144 168.222L711.214 168.222L711.214 170.292L709.144 170.292L709.144 168.222z"/>
+<path class="l5" d="M925.481 167.187L921.341 169.257L925.481 171.327L925.481 167.187"/>
+<path class="l5" d="M923.411 142.344L927.551 142.344L927.551 146.485L923.411 146.485L923.411 142.344z"/>
+<path class="l5" d="M890.288 167.187L894.428 167.187L894.428 171.327L890.288 171.327L890.288 167.187z"/>
+<path class="l5" d="M923.411 192.03L927.551 192.03L927.551 196.17L923.411 196.17L923.411 192.03z"/>
+<path class="l5" d="M925.417 169.192L925.546 169.192L925.546 169.322L925.417 169.322L925.417 169.192z"/>
+<path class="l5" d="M924.446 110.256L926.516 110.256L926.516 112.326L924.446 112.326L924.446 110.256z"/>
+<path class="l5" d="M924.446 226.188L926.516 226.188L926.516 228.258L924.446 228.258L924.446 226.188z"/>
+<path class="l5" d="M849.918 168.222L851.989 168.222L851.989 170.292L849.918 170.292L849.918 168.222z"/>
+<path class="l5" d="M982.412 168.222L984.482 168.222L984.482 170.292L982.412 170.292L982.412 168.222z"/>
+<path class="l5" d="M101.535 382.489L105.675 384.56L101.535 386.63L101.535 382.489"/>
+<path class="l5" d="M103.605 407.332L107.746 407.332L107.746 411.472L103.605 411.472L103.605 407.332z"/>
+<path class="l5" d="M70.4818 382.489L74.6222 382.489L74.6222 386.63L70.4818 386.63L70.4818 382.489z"/>
+<path class="l5" d="M103.605 357.647L107.746 357.647L107.746 361.787L103.605 361.787L103.605 357.647z"/>
+<path class="l5" d="M105.611 384.495L105.74 384.495L105.74 384.624L105.611 384.624L105.611 384.495z"/>
+<path class="l5" d="M104.64 325.559L106.711 325.559L106.711 327.629L104.64 327.629L104.64 325.559z"/>
+<path class="l5" d="M104.64 441.491L106.711 441.491L106.711 443.561L104.64 443.561L104.64 441.491z"/>
+<path class="l5" d="M30.1126 383.525L32.1828 383.525L32.1828 385.595L30.1126 385.595L30.1126 383.525z"/>
+<path class="l5" d="M162.606 383.525L164.677 383.525L164.677 385.595L162.606 385.595L162.606 383.525z"/>
+<path class="l5" d="M374.804 382.489L378.944 384.56L374.804 386.63L374.804 382.489"/>
+<path class="l5" d="M376.874 407.332L381.014 407.332L381.014 411.472L376.874 411.472L376.874 407.332z"/>
+<path class="l5" d="M343.75 382.489L347.891 382.489L347.891 386.63L343.75 386.63L343.75 382.489z"/>
+<path class="l5" d="M376.874 357.647L381.014 357.647L381.014 361.787L376.874 361.787L376.874 357.647z"/>
+<path class="l5" d="M378.879 384.495L379.009 384.495L379.009 384.624L378.879 384.624L378.879 384.495z"/>
+<path class="l5" d="M377.909 325.559L379.979 325.559L379.979 327.629L377.909 327.629L377.909 325.559z"/>
+<path class="l5" d="M377.909 441.491L379.979 441.491L379.979 443.561L377.909 443.561L377.909 441.491z"/>
+<path class="l5" d="M303.381 383.525L305.451 383.525L305.451 385.595L303.381 385.595L303.381 383.525z"/>
+<path class="l5" d="M435.875 383.525L437.945 383.525L437.945 385.595L435.875 385.595L435.875 383.525z"/>
+<path class="l5" d="M648.072 382.489L652.213 384.56L648.072 386.63L648.072 382.489"/>
+<path class="l5" d="M650.142 407.332L654.283 407.332L654.283 411.472L650.142 411.472L650.142 407.332z"/>
+<path class="l5" d="M617.019 382.489L621.159 382.489L621.159 386.63L617.019 386.63L617.019 382.489z"/>
+<path class="l5" d="M650.142 357.647L654.283 357.647L654.283 361.787L650.142 361.787L650.142 357.647z"/>
+<path class="l5" d="M652.148 384.495L652.277 384.495L652.277 384.624L652.148 384.624L652.148 384.495z"/>
+<path class="l5" d="M651.178 325.559L653.248 325.559L653.248 327.629L651.178 327.629L651.178 325.559z"/>
+<path class="l5" d="M651.178 441.491L653.248 441.491L653.248 443.561L651.178 443.561L651.178 441.491z"/>
+<path class="l5" d="M576.65 383.525L578.72 383.525L578.72 385.595L576.65 385.595L576.65 383.525z"/>
+<path class="l5" d="M709.144 383.525L711.214 383.525L711.214 385.595L709.144 385.595L709.144 383.525z"/>
+<path class="l5" d="M921.341 382.489L925.481 384.56L921.341 386.63L921.341 382.489"/>
+<path class="l5" d="M923.411 407.332L927.551 407.332L927.551 411.472L923.411 411.472L923.411 407.332z"/>
+<path class="l5" d="M890.288 382.489L894.428 382.489L894.428 386.63L890.288 386.63L890.288 382.489z"/>
+<path class="l5" d="M923.411 357.647L927.551 357.647L927.551 361.787L923.411 361.787L923.411 357.647z"/>
+<path class="l5" d="M925.417 384.495L925.546 384.495L925.546 384.624L925.417 384.624L925.417 384.495z"/>
+<path class="l5" d="M924.446 325.559L926.516 325.559L926.516 327.629L924.446 327.629L924.446 325.559z"/>
+<path class="l5" d="M924.446 441.491L926.516 441.491L926.516 443.561L924.446 443.561L924.446 441.491z"/>
+<path class="l5" d="M849.918 383.525L851.989 383.525L851.989 385.595L849.918 385.595L849.918 383.525z"/>
+<path class="l5" d="M982.412 383.525L984.482 383.525L984.482 385.595L982.412 385.595L982.412 383.525z"/>
+<path class="l5" d="M105.675 597.792L101.535 599.862L105.675 601.932L105.675 597.792"/>
+<path class="l5" d="M103.605 572.949L107.746 572.949L107.746 577.09L103.605 577.09L103.605 572.949z"/>
+<path class="l5" d="M70.4818 597.792L74.6222 597.792L74.6222 601.932L70.4818 601.932L70.4818 597.792z"/>
+<path class="l5" d="M103.605 622.635L107.746 622.635L107.746 626.775L103.605 626.775L103.605 622.635z"/>
+<path class="l5" d="M105.611 599.798L105.74 599.798L105.74 599.927L105.611 599.927L105.611 599.798z"/>
+<path class="l5" d="M104.64 540.861L106.711 540.861L106.711 542.931L104.64 542.931L104.64 540.861z"/>
+<path class="l5" d="M104.64 656.793L106.711 656.793L106.711 658.863L104.64 658.863L104.64 656.793z"/>
+<path class="l5" d="M30.1126 598.827L32.1828 598.827L32.1828 600.897L30.1126 600.897L30.1126 598.827z"/>
+<path class="l5" d="M162.606 598.827L164.677 598.827L164.677 600.897L162.606 600.897L162.606 598.827z"/>
+<path class="l5" d="M378.944 597.792L374.804 599.862L378.944 601.932L378.944 597.792"/>
+<path class="l5" d="M376.874 572.949L381.014 572.949L381.014 577.09L376.874 577.09L376.874 572.949z"/>
+<path class="l5" d="M343.75 597.792L347.891 597.792L347.891 601.932L343.75 601.932L343.75 597.792z"/>
+<path class="l5" d="M376.874 622.635L381.014 622.635L381.014 626.775L376.874 626.775L376.874 622.635z"/>
+<path class="l5" d="M378.879 599.798L379.009 599.798L379.009 599.927L378.879 599.927L378.879 599.798z"/>
+<path class="l5" d="M377.909 540.861L379.979 540.861L379.979 542.931L377.909 542.931L377.909 540.861z"/>
+<path class="l5" d="M377.909 656.793L379.979 656.793L379.979 658.863L377.909 658.863L377.909 656.793z"/>
+<path class="l5" d="M303.381 598.827L305.451 598.827L305.451 600.897L303.381 600.897L303.381 598.827z"/>
+<path class="l5" d="M435.875 598.827L437.945 598.827L437.945 600.897L435.875 600.897L435.875 598.827z"/>
+<path class="l5" d="M652.213 597.792L648.072 599.862L652.213 601.932L652.213 597.792"/>
+<path class="l5" d="M650.142 572.949L654.283 572.949L654.283 577.09L650.142 577.09L650.142 572.949z"/>
+<path class="l5" d="M617.019 597.792L621.159 597.792L621.159 601.932L617.019 601.932L617.019 597.792z"/>
+<path class="l5" d="M650.142 622.635L654.283 622.635L654.283 626.775L650.142 626.775L650.142 622.635z"/>
+<path class="l5" d="M652.148 599.798L652.277 599.798L652.277 599.927L652.148 599.927L652.148 599.798z"/>
+<path class="l5" d="M651.178 540.861L653.248 540.861L653.248 542.931L651.178 542.931L651.178 540.861z"/>
+<path class="l5" d="M651.178 656.793L653.248 656.793L653.248 658.863L651.178 658.863L651.178 656.793z"/>
+<path class="l5" d="M576.65 598.827L578.72 598.827L578.72 600.897L576.65 600.897L576.65 598.827z"/>
+<path class="l5" d="M709.144 598.827L711.214 598.827L711.214 600.897L709.144 600.897L709.144 598.827z"/>
+<path class="l5" d="M925.481 597.792L921.341 599.862L925.481 601.932L925.481 597.792"/>
+<path class="l5" d="M923.411 572.949L927.551 572.949L927.551 577.09L923.411 577.09L923.411 572.949z"/>
+<path class="l5" d="M890.288 597.792L894.428 597.792L894.428 601.932L890.288 601.932L890.288 597.792z"/>
+<path class="l5" d="M923.411 622.635L927.551 622.635L927.551 626.775L923.411 626.775L923.411 622.635z"/>
+<path class="l5" d="M925.417 599.798L925.546 599.798L925.546 599.927L925.417 599.927L925.417 599.798z"/>
+<path class="l5" d="M924.446 540.861L926.516 540.861L926.516 542.931L924.446 542.931L924.446 540.861z"/>
+<path class="l5" d="M924.446 656.793L926.516 656.793L926.516 658.863L924.446 658.863L924.446 656.793z"/>
+<path class="l5" d="M849.918 598.827L851.989 598.827L851.989 600.897L849.918 600.897L849.918 598.827z"/>
+<path class="l5" d="M982.412 598.827L984.482 598.827L984.482 600.897L982.412 600.897L982.412 598.827z"/>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(80.1489, 42.4202)" >A</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(179.519, 42.4202)" >B</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(320.849, 41.9026)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(420.219, 41.9026)" >GND</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(519.719, 42.4202)" >Y</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(81.2542, 152.234)" >M1</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 189.614)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 153.222)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(105.675, 166.841)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(75.8329, 166.841)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(113.956, 159.953)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 188.463)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 178.112)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 150.279)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 166.841)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 186.486)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 189.943)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(67.4648, 117.466)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(78.4648, 233.398)" >AN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(14.937, 175.432)" >A</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(125.431, 175.432)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(354.523, 152.234)" >M2</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 189.614)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 153.222)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(378.944, 166.841)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(349.101, 166.841)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(387.225, 159.953)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 188.463)" >1 x 1 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 178.112)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 150.279)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 166.841)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 186.486)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 189.943)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(351.733, 117.466)" >AN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(339.733, 233.398)" >GND</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(288.206, 175.432)" >A</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(397.699, 175.432)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(627.791, 152.234)" >M3</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 189.614)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 153.222)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(652.213, 166.841)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(622.37, 166.841)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(660.494, 159.953)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 188.463)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 178.112)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 150.279)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 166.841)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 186.486)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 189.943)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(614.002, 117.466)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(625.002, 233.398)" >BN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(561.474, 175.432)" >B</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(671.968, 175.432)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(901.06, 152.234)" >M4</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 189.614)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 153.222)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(925.481, 166.841)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(895.639, 166.841)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(933.762, 159.953)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 188.463)" >1 x 1 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 178.112)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 150.279)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 166.841)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 186.486)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 189.943)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(898.271, 117.466)" >BN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(886.271, 233.398)" >GND</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(834.743, 175.432)" >B</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(944.237, 175.432)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(81.2542, 367.537)" >M5</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 404.916)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 368.524)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(105.675, 382.144)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(75.8329, 382.144)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(113.956, 375.256)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 403.766)" >1 x 4 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 393.415)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 365.582)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 382.144)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 401.788)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 405.245)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(67.4648, 332.768)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(90.4648, 448.7)" >P</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(14.937, 390.734)" >A</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(125.431, 390.734)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(354.523, 367.537)" >M6</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 404.916)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 368.524)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(378.944, 382.144)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(349.101, 382.144)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(387.225, 375.256)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 403.766)" >1 x 4 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 393.415)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 365.582)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 382.144)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 401.788)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 405.245)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(340.733, 332.768)" >VDD</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(363.733, 448.7)" >P</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(288.206, 390.734)" >B</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(398.699, 390.734)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(627.791, 367.537)" >M7</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 404.916)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 368.524)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(652.213, 382.144)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(622.37, 382.144)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(660.494, 375.256)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 403.766)" >1 x 4 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 393.415)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 365.582)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 382.144)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 401.788)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 405.245)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(637.002, 332.768)" >P</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(636.002, 448.7)" >Y</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(550.474, 390.734)" >AN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(671.968, 390.734)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(901.06, 367.537)" >M8</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 404.916)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 368.524)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(925.481, 382.144)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(895.639, 382.144)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(933.762, 375.256)" >pfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 403.766)" >1 x 4 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 393.415)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 365.582)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 382.144)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 401.788)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 405.245)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(910.271, 332.768)" >P</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(909.271, 448.7)" >Y</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(823.743, 390.734)" >BN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(945.237, 390.734)" >VDD</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(81.2542, 582.839)" >M9</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 620.219)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(107.746, 583.827)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(105.675, 597.446)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(75.8329, 597.446)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(113.956, 590.558)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 619.068)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(114.991, 608.717)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 580.884)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(113.956, 597.446)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 617.091)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(80.2542, 620.548)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(89.4648, 548.071)" >Y</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(88.4648, 664.003)" >N</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(14.937, 606.037)" >A</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(124.431, 606.037)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(349.523, 582.839)" >M10</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 620.219)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(381.014, 583.827)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(378.944, 597.446)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(349.101, 597.446)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(387.225, 590.558)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 619.068)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(388.26, 608.717)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 580.884)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(387.225, 597.446)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 617.091)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(353.523, 620.548)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(361.733, 548.071)" >N</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(339.733, 664.003)" >GND</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(288.206, 606.037)" >B</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(397.699, 606.037)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(622.791, 582.839)" >M11</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 620.219)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(654.283, 583.827)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(652.213, 597.446)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(622.37, 597.446)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(660.494, 590.558)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 619.068)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(661.529, 608.717)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 580.884)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(660.494, 597.446)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 617.091)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(626.791, 620.548)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(636.002, 548.071)" >Y</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(634.002, 664.003)" >M</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(550.474, 606.037)" >AN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(670.968, 606.037)" >GND</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(896.06, 582.839)" >M12</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 620.219)" >S</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(927.551, 583.827)" >D</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(925.481, 597.446)" >B</text>
+<text fill="#ff0000"  xml:space="preserve" font-size="6.45908" transform="translate(895.639, 597.446)" >G</text>
+<text fill="#cccccc"  xml:space="preserve" font-size="8.6121" transform="translate(933.762, 590.558)" >nfet_01v8</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 619.068)" >1 x 2 / 0.3</text>
+<text fill="#aaaa00"  xml:space="preserve" font-size="8.6121" transform="translate(934.797, 608.717)" >nf=1</text>
+<text fill="#00ffcc"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 580.884)" >id=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="6.45908" transform="translate(933.762, 597.446)" >gm=-</text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 617.091)" >vgs= -  </text>
+<text fill="#ff7777"  xml:space="preserve" font-size="3.01424" transform="translate(900.06, 620.548)" >vds= -  </text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(907.271, 548.071)" >M</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(886.271, 664.003)" >GND</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(823.743, 606.037)" >BN</text>
+<text fill="#00ddff"  xml:space="preserve" font-size="14.21" transform="translate(944.237, 606.037)" >GND</text>
+<path class="l1" d="M105.675 111.291L105.675 144.415"/>
+<path class="l1" d="M105.675 194.1L105.675 227.223"/>
+<path class="l1" d="M31.1477 169.257L72.552 169.257"/>
+<path class="l1" d="M105.675 169.257L163.642 169.257"/>
+<path class="l1" d="M378.944 111.291L378.944 144.415"/>
+<path class="l1" d="M378.944 194.1L378.944 227.223"/>
+<path class="l1" d="M304.416 169.257L345.821 169.257"/>
+<path class="l1" d="M378.944 169.257L436.91 169.257"/>
+<path class="l1" d="M652.213 111.291L652.213 144.415"/>
+<path class="l1" d="M652.213 194.1L652.213 227.223"/>
+<path class="l1" d="M577.685 169.257L619.089 169.257"/>
+<path class="l1" d="M652.213 169.257L710.179 169.257"/>
+<path class="l1" d="M925.481 111.291L925.481 144.415"/>
+<path class="l1" d="M925.481 194.1L925.481 227.223"/>
+<path class="l1" d="M850.953 169.257L892.358 169.257"/>
+<path class="l1" d="M925.481 169.257L983.447 169.257"/>
+<path class="l1" d="M105.675 326.594L105.675 359.717"/>
+<path class="l1" d="M105.675 409.402L105.675 442.526"/>
+<path class="l1" d="M31.1477 384.56L72.552 384.56"/>
+<path class="l1" d="M105.675 384.56L163.642 384.56"/>
+<path class="l1" d="M378.944 326.594L378.944 359.717"/>
+<path class="l1" d="M378.944 409.402L378.944 442.526"/>
+<path class="l1" d="M304.416 384.56L345.821 384.56"/>
+<path class="l1" d="M378.944 384.56L436.91 384.56"/>
+<path class="l1" d="M652.213 326.594L652.213 359.717"/>
+<path class="l1" d="M652.213 409.402L652.213 442.526"/>
+<path class="l1" d="M577.685 384.56L619.089 384.56"/>
+<path class="l1" d="M652.213 384.56L710.179 384.56"/>
+<path class="l1" d="M925.481 326.594L925.481 359.717"/>
+<path class="l1" d="M925.481 409.402L925.481 442.526"/>
+<path class="l1" d="M850.953 384.56L892.358 384.56"/>
+<path class="l1" d="M925.481 384.56L983.447 384.56"/>
+<path class="l1" d="M105.675 541.896L105.675 575.02"/>
+<path class="l1" d="M105.675 624.705L105.675 657.828"/>
+<path class="l1" d="M31.1477 599.862L72.552 599.862"/>
+<path class="l1" d="M105.675 599.862L163.642 599.862"/>
+<path class="l1" d="M378.944 541.896L378.944 575.02"/>
+<path class="l1" d="M378.944 624.705L378.944 657.828"/>
+<path class="l1" d="M304.416 599.862L345.821 599.862"/>
+<path class="l1" d="M378.944 599.862L436.91 599.862"/>
+<path class="l1" d="M652.213 541.896L652.213 575.02"/>
+<path class="l1" d="M652.213 624.705L652.213 657.828"/>
+<path class="l1" d="M577.685 599.862L619.089 599.862"/>
+<path class="l1" d="M652.213 599.862L710.179 599.862"/>
+<path class="l1" d="M925.481 541.896L925.481 575.02"/>
+<path class="l1" d="M925.481 624.705L925.481 657.828"/>
+<path class="l1" d="M850.953 599.862L892.358 599.862"/>
+<path class="l1" d="M925.481 599.862L983.447 599.862"/>
+<text fill="#cccccc"  xml:space="preserve" font-size="12.9182" transform="translate(105.675, 7.08863)" >PDN = A B + AN BN; PUN = (A paralelo B) serie (AN paralelo BN). Etiquetas iguales = nodo comun.</text>
+</svg>

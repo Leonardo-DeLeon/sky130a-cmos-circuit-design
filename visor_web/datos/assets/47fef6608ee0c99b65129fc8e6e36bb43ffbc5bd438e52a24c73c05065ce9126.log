@@ -1,0 +1,38 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "verificar.tcl" from command line.
+Cell OR2 read from current working directory
+"OR2" has a zero timestamp; it should be written out
+    to establish a correct timestamp.
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   4.650 x 2.995   (-0.740, -0.745), ( 3.910,  2.250)  13.927    
+lambda:   465.00 x 299.50  (-74.00, -74.50), ( 391.00,  225.00)  139267.50 
+internal:    930 x 599     (  -148, -149  ), (   782,  450  )  557070    
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT=0
+No errors found.
+DRC_DETAILS=
+Extracting OR2 into OR2.ext:
+Processing OR2
+exttospice finished.
+exttospice finished.
+   Generating output for cell OR2

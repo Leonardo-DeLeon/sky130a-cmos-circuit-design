@@ -1,0 +1,173 @@
+{
+  "pre": {
+    "dc_correctos": 8,
+    "niveles_correctos": 16,
+    "tran_correctos": 88,
+    "retardos": 36,
+    "filas_onda": 212486,
+    "glitch_por_salida": {
+      "S": 12,
+      "Cout": 10
+    },
+    "glitch_internos": {
+      "C2": 6,
+      "S1": 4,
+      "C1": 4
+    },
+    "pulso_mas_ancho": {
+      "caso": 8,
+      "origen": "001",
+      "destino": "010",
+      "modo": "alineado",
+      "salida": "S",
+      "tipo": "nivel_constante",
+      "nivel_espurio": 0,
+      "inicio_ps": 276.79878296583774,
+      "fin_ps": 687.3675461985695,
+      "ancho_ps": 410.5687632327317,
+      "extremo_V": -0.0357166816065
+    },
+    "salidas": {
+      "S": {
+        "VOL_max_V": 1.035803097332e-08,
+        "VOH_min_V": 1.799999980624,
+        "tPLH_max_ps": 649.7095767770588,
+        "tPHL_max_ps": 488.8010440717626,
+        "asentamiento_max_ps": 794.3790115404918
+      },
+      "Cout": {
+        "VOL_max_V": 3.056088778764e-08,
+        "VOH_min_V": 1.799999986168,
+        "tPLH_max_ps": 595.9720751226414,
+        "tPHL_max_ps": 484.01943208184093,
+        "asentamiento_max_ps": 751.0937089917716
+      }
+    },
+    "cin_cout": [
+      {
+        "caso": 16,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "subida",
+        "tpd_ps": 241.39282028115122,
+        "transicion_20_80_ps": 181.01672132441308,
+        "AB": "01"
+      },
+      {
+        "caso": 23,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "bajada",
+        "tpd_ps": 239.22615222109016,
+        "transicion_20_80_ps": 79.88984523143154,
+        "AB": "01"
+      },
+      {
+        "caso": 32,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "subida",
+        "tpd_ps": 241.4082247253973,
+        "transicion_20_80_ps": 181.0173105043359,
+        "AB": "10"
+      },
+      {
+        "caso": 39,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "bajada",
+        "tpd_ps": 239.22705727862194,
+        "transicion_20_80_ps": 79.88954132760409,
+        "AB": "10"
+      }
+    ]
+  },
+  "post": {
+    "dc_correctos": 8,
+    "niveles_correctos": 16,
+    "tran_correctos": 88,
+    "retardos": 36,
+    "filas_onda": 212486,
+    "glitch_por_salida": {
+      "S": 18,
+      "Cout": 10
+    },
+    "glitch_internos": {
+      "C2": 7
+    },
+    "pulso_mas_ancho": {
+      "caso": 53,
+      "origen": "111",
+      "destino": "100",
+      "modo": "alineado",
+      "salida": "S",
+      "tipo": "nivel_constante",
+      "nivel_espurio": 0,
+      "inicio_ps": 560.1265253971796,
+      "fin_ps": 3122.9251095731743,
+      "ancho_ps": 2562.7985841759946,
+      "extremo_V": -0.01814654030623
+    },
+    "salidas": {
+      "S": {
+        "VOL_max_V": 2.006191404509e-08,
+        "VOH_min_V": 1.799999955326,
+        "tPLH_max_ps": 2919.8879286244046,
+        "tPHL_max_ps": 2493.1508662763517,
+        "asentamiento_max_ps": 3605.69952145312
+      },
+      "Cout": {
+        "VOL_max_V": 3.940362728853e-08,
+        "VOH_min_V": 1.799999982871,
+        "tPLH_max_ps": 2347.320319403603,
+        "tPHL_max_ps": 1327.9906850866973,
+        "asentamiento_max_ps": 2809.5850239398424
+      }
+    },
+    "cin_cout": [
+      {
+        "caso": 16,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "subida",
+        "tpd_ps": 785.8562324369559,
+        "transicion_20_80_ps": 249.91328471066663,
+        "AB": "01"
+      },
+      {
+        "caso": 23,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "bajada",
+        "tpd_ps": 513.7044420212042,
+        "transicion_20_80_ps": 106.45440771465655,
+        "AB": "01"
+      },
+      {
+        "caso": 32,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "subida",
+        "tpd_ps": 785.9038741498953,
+        "transicion_20_80_ps": 249.91323254536837,
+        "AB": "10"
+      },
+      {
+        "caso": 39,
+        "salida": "Cout",
+        "entrada": "Cin",
+        "flanco": "bajada",
+        "tpd_ps": 513.1841415861854,
+        "transicion_20_80_ps": 106.42188923805952,
+        "AB": "10"
+      }
+    ]
+  },
+  "banco_xschem": {
+    "filas": 212486,
+    "delta_t_s": 0.0,
+    "delta_max_nodos_V": 1.0403993712182e-06,
+    "tolerancia_cotejo_V": 1e-05,
+    "transiciones_correctas": 88
+  }
+}

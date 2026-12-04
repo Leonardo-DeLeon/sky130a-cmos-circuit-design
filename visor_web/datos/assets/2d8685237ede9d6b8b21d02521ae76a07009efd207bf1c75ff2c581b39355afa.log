@@ -1,0 +1,37 @@
+
+Magic 8.3 revision 681 - Compiled on Thu Aug 27 00:12:55 MDT 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=1048576]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "@PROYECTO_HISTORICO@/01_Disenos/Trabajo/Etapa19_20261127T005238Z_Act28_CS/scripts/reimportar.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: CS_AMP
+Reading "CS_AMP".
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   3.135 x 11.075  (-1.505, -0.750), ( 1.630,  10.325)  34.720    
+lambda:   313.50 x 1107.50  (-150.50, -75.00), ( 163.00,  1032.50)  347201.25 
+internal:    627 x 2215    (  -301, -150  ), (   326,  2065 )  1388805   
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+DRC_COUNT GDS_CS_AMP 0
+No errors found.
+DRC_DETAILS GDS_CS_AMP 
+Extracting CS_AMP into CS_AMP.ext:
+Processing CS_AMP
+exttospice finished.

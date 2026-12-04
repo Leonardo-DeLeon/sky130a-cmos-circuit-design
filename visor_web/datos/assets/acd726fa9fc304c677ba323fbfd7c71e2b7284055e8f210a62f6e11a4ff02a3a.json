@@ -1,0 +1,58 @@
+{
+  "MUX2": {
+    "pre": {
+      "dc": 8,
+      "dc_ok": 8,
+      "tran": 17,
+      "tran_ok": 17,
+      "retardos": 10,
+      "retardos_ok": 10,
+      "VOL_max_V": 2.908933519197e-09,
+      "VOH_min_V": 1.799999986017,
+      "tpd_max_ps": 295.764316177781,
+      "transicion_max_ps": 164.99710776841425,
+      "I_VDD_max_A": 2.968372769807e-11
+    },
+    "post": {
+      "dc": 8,
+      "dc_ok": 8,
+      "tran": 17,
+      "tran_ok": 17,
+      "retardos": 10,
+      "retardos_ok": 10,
+      "VOL_max_V": 5.332598086998e-09,
+      "VOH_min_V": 1.799999978619,
+      "tpd_max_ps": 539.2886638619814,
+      "transicion_max_ps": 354.7218226462121,
+      "I_VDD_max_A": 2.967526224751e-11
+    }
+  },
+  "MUX4": {
+    "pre": {
+      "dc": 64,
+      "dc_ok": 64,
+      "tran": 81,
+      "tran_ok": 81,
+      "retardos": 28,
+      "retardos_ok": 28,
+      "VOL_max_V": 2.908933555892e-09,
+      "VOH_min_V": 1.799999986018,
+      "tpd_max_ps": 664.2775162748649,
+      "transicion_max_ps": 166.2806269832231,
+      "I_VDD_max_A": 8.928228295568e-11
+    },
+    "post": {
+      "dc": 64,
+      "dc_ok": 64,
+      "tran": 81,
+      "tran_ok": 81,
+      "retardos": 28,
+      "retardos_ok": 28,
+      "VOL_max_V": 6.324666175907e-09,
+      "VOH_min_V": 1.799999977518,
+      "tpd_max_ps": 1640.6183176666218,
+      "transicion_max_ps": 509.2959524673688,
+      "I_VDD_max_A": 8.902351078532e-11
+    }
+  }
+}

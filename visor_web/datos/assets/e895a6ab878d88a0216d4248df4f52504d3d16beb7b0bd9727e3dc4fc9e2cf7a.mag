@@ -1,0 +1,74 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1795500000
+<< metal1 >>
+rect 46 -177 100 -31
+rect 135 -92 203 -24
+rect 111 109 179 177
+rect -77 180 -9 248
+rect -5 8 63 76
+rect 846 -177 900 -31
+rect 935 -92 1003 -24
+rect 911 109 979 177
+rect 723 180 791 248
+rect 795 8 863 76
+<< m2contact >>
+rect 143 -84 195 -32
+rect 119 117 171 169
+rect -69 188 -17 240
+rect 3 16 55 68
+rect 943 -84 995 -32
+rect 919 117 971 169
+rect 731 188 783 240
+rect 803 16 855 68
+<< viali >>
+rect 128 126 162 160
+rect -60 197 -26 231
+rect 928 126 962 160
+rect 740 197 774 231
+<< metal2 >>
+rect 107 105 183 181
+rect 907 105 983 181
+rect -3 10 861 74
+rect -75 182 -11 312
+rect -75 248 789 312
+rect 725 182 789 312
+rect 137 -192 201 -26
+rect 937 -90 1152 -26
+rect 131 -198 207 -122
+rect 1082 -96 1158 -20
+<< m3contact >>
+rect 117 115 173 171
+rect 917 115 973 171
+rect 141 -188 197 -132
+rect 1092 -86 1148 -30
+<< metal3 >>
+rect 109 107 181 456
+rect 109 384 1156 456
+rect 1084 -94 1156 456
+rect 909 -286 981 179
+rect 133 -286 981 -214
+rect 133 -286 205 -124
+use NOR2_COMPACT nor_q
+timestamp 1790800640
+transform 1 0 0 0 1 0
+box -148 -91 278 320
+use NOR2_COMPACT nor_qbar
+timestamp 1790800640
+transform 1 0 800 0 1 0
+box -148 -91 278 320
+<< labels >>
+rlabel metal1 853 -170 893 -130 0 S
+port 1 nsew signal input
+rlabel metal1 53 -170 93 -130 0 R
+port 2 nsew signal input
+rlabel metal3 580 400 620 440 0 Q
+port 3 nsew signal output
+rlabel metal3 580 -270 620 -230 0 Qbar
+port 4 nsew signal output
+rlabel metal2 330 260 370 300 0 VDD
+port 5 nsew power bidirectional
+rlabel metal2 330 22 370 62 0 GND
+port 6 nsew ground bidirectional
+<< end >>
