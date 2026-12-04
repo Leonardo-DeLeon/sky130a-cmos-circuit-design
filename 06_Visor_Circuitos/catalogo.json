@@ -7,6 +7,11 @@
   "actividades": [
     {
       "numero": 1,
+      "fichas": [
+        "01_Disenos/01_INV_CMOS.md",
+        "02_Simulaciones/01_INV_CMOS.md",
+        "03_Verificaciones/01_INV_CMOS.md"
+      ],
       "variantes": [
         {
           "nombre": "INV corregido",
@@ -186,6 +191,11 @@
     },
     {
       "numero": 2,
+      "fichas": [
+        "01_Disenos/02_NAND2.md",
+        "02_Simulaciones/02_NAND2.md",
+        "03_Verificaciones/02_NAND2.md"
+      ],
       "variantes": [
         {
           "nombre": "NAND2",
@@ -415,6 +425,11 @@
     },
     {
       "numero": 3,
+      "fichas": [
+        "01_Disenos/03_NOR2.md",
+        "02_Simulaciones/03_NOR2.md",
+        "03_Verificaciones/03_NOR2.md"
+      ],
       "variantes": [
         {
           "nombre": "NOR2 compacta",
@@ -757,6 +772,11 @@
     },
     {
       "numero": 4,
+      "fichas": [
+        "01_Disenos/04_AND2.md",
+        "02_Simulaciones/04_AND2.md",
+        "03_Verificaciones/04_AND2.md"
+      ],
       "variantes": [
         {
           "nombre": "AND2 compacta 2026-10-19",
@@ -1098,6 +1118,11 @@
     },
     {
       "numero": 5,
+      "fichas": [
+        "01_Disenos/05_OR2.md",
+        "02_Simulaciones/05_OR2.md",
+        "03_Verificaciones/05_OR2.md"
+      ],
       "variantes": [
         {
           "nombre": "OR2",
@@ -1402,6 +1427,11 @@
     },
     {
       "numero": 6,
+      "fichas": [
+        "01_Disenos/06_XOR2.md",
+        "02_Simulaciones/06_XOR2.md",
+        "03_Verificaciones/06_XOR2.md"
+      ],
       "variantes": [
         {
           "nombre": "XOR2 CMOS",
@@ -1917,6 +1947,11 @@
     },
     {
       "numero": 7,
+      "fichas": [
+        "01_Disenos/07_XNOR2.md",
+        "02_Simulaciones/07_XNOR2.md",
+        "03_Verificaciones/07_XNOR2.md"
+      ],
       "variantes": [
         {
           "nombre": "XNOR2",
@@ -2311,6 +2346,11 @@
     },
     {
       "numero": 8,
+      "fichas": [
+        "01_Disenos/08_NAND4.md",
+        "02_Simulaciones/08_NAND4.md",
+        "03_Verificaciones/08_NAND4.md"
+      ],
       "variantes": [
         {
           "nombre": "NAND4",
@@ -2660,6 +2700,11 @@
     },
     {
       "numero": 9,
+      "fichas": [
+        "01_Disenos/09_NOR4.md",
+        "02_Simulaciones/09_NOR4.md",
+        "03_Verificaciones/09_NOR4.md"
+      ],
       "variantes": [
         {
           "nombre": "NOR4",
@@ -3024,6 +3069,11 @@
     },
     {
       "numero": 10,
+      "fichas": [
+        "01_Disenos/10_MUX4.md",
+        "02_Simulaciones/10_MUX4.md",
+        "03_Verificaciones/10_MUX4.md"
+      ],
       "variantes": [
         {
           "nombre": "MUX4:1 jerárquico",
@@ -3478,6 +3528,11 @@
     },
     {
       "numero": 11,
+      "fichas": [
+        "01_Disenos/11_DECODER_3_8.md",
+        "02_Simulaciones/11_DECODER_3_8.md",
+        "03_Verificaciones/11_DECODER_3_8.md"
+      ],
       "variantes": [
         {
           "nombre": "Decodificador 3 a 8",
@@ -3944,6 +3999,11 @@
     },
     {
       "numero": 12,
+      "fichas": [
+        "01_Disenos/12_HALF_ADDER.md",
+        "02_Simulaciones/12_HALF_ADDER.md",
+        "03_Verificaciones/12_HALF_ADDER.md"
+      ],
       "variantes": [
         {
           "nombre": "Medio sumador",
@@ -4209,6 +4269,11 @@
     },
     {
       "numero": 13,
+      "fichas": [
+        "01_Disenos/13_FULL_ADDER.md",
+        "02_Simulaciones/13_FULL_ADDER.md",
+        "03_Verificaciones/13_FULL_ADDER.md"
+      ],
       "variantes": [
         {
           "nombre": "Sumador completo",
@@ -4498,6 +4563,11 @@
     },
     {
       "numero": 14,
+      "fichas": [
+        "01_Disenos/14_RCA4.md",
+        "02_Simulaciones/14_RCA4.md",
+        "03_Verificaciones/14_RCA4.md"
+      ],
       "variantes": [
         {
           "nombre": "RCA4",
@@ -4852,6 +4922,11 @@
     },
     {
       "numero": 15,
+      "fichas": [
+        "01_Disenos/15_CMP2.md",
+        "02_Simulaciones/15_CMP2.md",
+        "03_Verificaciones/15_CMP2.md"
+      ],
       "variantes": [
         {
           "nombre": "CMP2",
@@ -5241,6 +5316,11 @@
     },
     {
       "numero": 16,
+      "fichas": [
+        "01_Disenos/16_CMP4.md",
+        "02_Simulaciones/16_CMP4.md",
+        "03_Verificaciones/16_CMP4.md"
+      ],
       "variantes": [
         {
           "nombre": "CMP4",
@@ -5736,6 +5816,11 @@
     },
     {
       "numero": 17,
+      "fichas": [
+        "01_Disenos/17_LATCH_SR.md",
+        "02_Simulaciones/17_LATCH_SR.md",
+        "03_Verificaciones/17_LATCH_SR.md"
+      ],
       "variantes": [
         {
           "nombre": "Latch SR CMOS",
@@ -5981,6 +6066,11 @@
     },
     {
       "numero": 18,
+      "fichas": [
+        "01_Disenos/18_FLIP_FLOP_D.md",
+        "02_Simulaciones/18_FLIP_FLOP_D.md",
+        "03_Verificaciones/18_FLIP_FLOP_D.md"
+      ],
       "variantes": [
         {
           "nombre": "Flip-Flop D maestro-esclavo",
@@ -6263,6 +6353,11 @@
     },
     {
       "numero": 19,
+      "fichas": [
+        "01_Disenos/19_FLIP_FLOP_JK.md",
+        "02_Simulaciones/19_FLIP_FLOP_JK.md",
+        "03_Verificaciones/19_FLIP_FLOP_JK.md"
+      ],
       "variantes": [
         {
           "nombre": "Flip-Flop JK",
@@ -6655,6 +6750,11 @@
     },
     {
       "numero": 20,
+      "fichas": [
+        "01_Disenos/20_CONTADOR4.md",
+        "02_Simulaciones/20_CONTADOR4.md",
+        "03_Verificaciones/20_CONTADOR4.md"
+      ],
       "variantes": [
         {
           "nombre": "CONTADOR4",
@@ -7000,6 +7100,11 @@
     },
     {
       "numero": 27,
+      "fichas": [
+        "01_Disenos/27_INV_AMP.md",
+        "02_Simulaciones/27_INV_AMP.md",
+        "03_Verificaciones/27_INV_AMP.md"
+      ],
       "variantes": [
         {
           "nombre": "INV como amplificador",
@@ -7371,6 +7476,11 @@
     },
     {
       "numero": 28,
+      "fichas": [
+        "01_Disenos/28_CS_TRIODE_LOAD.md",
+        "02_Simulaciones/28_CS_TRIODE_LOAD.md",
+        "03_Verificaciones/28_CS_TRIODE_LOAD.md"
+      ],
       "variantes": [
         {
           "nombre": "CS_AMP · Núcleo NMOS con 20 kΩ externos",
@@ -8163,6 +8273,11 @@
     },
     {
       "numero": 29,
+      "fichas": [
+        "01_Disenos/29_SOURCE_FOLLOWER.md",
+        "02_Simulaciones/29_SOURCE_FOLLOWER.md",
+        "03_Verificaciones/29_SOURCE_FOLLOWER.md"
+      ],
       "variantes": [
         {
           "nombre": "Seguidor NMOS con sumidero NMOS",
@@ -8764,6 +8879,11 @@
     },
     {
       "numero": 30,
+      "fichas": [
+        "01_Disenos/30_CURRENT_MIRROR.md",
+        "02_Simulaciones/30_CURRENT_MIRROR.md",
+        "03_Verificaciones/30_CURRENT_MIRROR.md"
+      ],
       "variantes": [
         {
           "nombre": "Espejo NMOS 1:1",
@@ -9094,6 +9214,11 @@
     },
     {
       "numero": 31,
+      "fichas": [
+        "01_Disenos/31_CURRENT_SOURCE.md",
+        "02_Simulaciones/31_CURRENT_SOURCE.md",
+        "03_Verificaciones/31_CURRENT_SOURCE.md"
+      ],
       "variantes": [
         {
           "nombre": "Fuente PMOS programada por VBIAS",
@@ -9599,6 +9724,11 @@
     },
     {
       "numero": 32,
+      "fichas": [
+        "01_Disenos/32_OPAMP_2STAGE.md",
+        "02_Simulaciones/32_OPAMP_2STAGE.md",
+        "03_Verificaciones/32_OPAMP_2STAGE.md"
+      ],
       "variantes": [
         {
           "nombre": "Operacional de una etapa · antecedente didáctico",
@@ -10454,6 +10584,11 @@
     },
     {
       "numero": 33,
+      "fichas": [
+        "01_Disenos/33_RING5.md",
+        "02_Simulaciones/33_RING5.md",
+        "03_Verificaciones/33_RING5.md"
+      ],
       "variantes": [
         {
           "nombre": "RING5 · cinco etapas y buffer integrado",

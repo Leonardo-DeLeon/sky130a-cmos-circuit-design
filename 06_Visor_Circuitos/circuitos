@@ -485,7 +485,7 @@ def check(catalog):
                         if v["rol"] == "definitiva" for item in items(v, "banco")}
     broken.extend(f"Banco interactivo sin correspondencia · {rel}"
                   for rel in sorted(definitive_banks ^ interactive_paths))
-    paths.update(ROOT/"01_Disenos"/f"{a['numero']:02d}.md" for a in catalog["actividades"])
+    paths.update(Path(ficha) for activity in catalog["actividades"] for ficha in activity["fichas"])
     paths.update(Path(t["ruta"]) for v in variants for t in v.get("reproducir",[]))
     broken.extend(str(p) for p in sorted(paths) if not check_file(p))
     for executable in ("xschem", "magic", "ngspice", "netgen"):

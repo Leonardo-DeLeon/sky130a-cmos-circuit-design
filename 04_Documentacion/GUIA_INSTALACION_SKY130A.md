@@ -3,8 +3,10 @@
 Trabaja desde la raíz de esta copia navegable en el sistema de archivos de Linux o WSL2. Comprueba el manifiesto antes de configurar la ejecución.
 
 ~~~bash
-sha256sum --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt
+sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_31.txt
 ~~~
+
+Para una copia descargada de `v1.0.0`, verifica `05_Manifiestos/SHA256SUMS_PUBLICACION.txt` desde la raíz de esa copia. [Notas de la versión](../09_Publicacion/NOTAS_RELEASE.md)
 
 La consulta de informes requiere herramientas para Markdown y CSV. El visor de terminal requiere Python 3.8 o posterior. Para capturar, netlistar, simular y consultar layout instala Xschem, Ngspice, Magic y Netgen. Usa una instalación SKY130A preparada con open_pdks 1.0.607, commit `1fa8856ba7699464219b3c76b5345153ae191149`, con tecnología METAL5, MIM y REDISTRIBUTION. Para cotejar una instalación, compara sus archivos con los manifiestos de `08_Scripts/Act*/SHA256_PDK_PORTABLE.txt`. El PDK y los binarios EDA se obtienen por separado.
 [open_pdks](https://github.com/RTimothyEdwards/open_pdks) · [Xschem](https://xschem.sourceforge.io/stefan/index.html) · [Ngspice](https://ngspice.sourceforge.io/download.html) · [Magic](https://github.com/RTimothyEdwards/magic) · [Netgen](https://github.com/RTimothyEdwards/netgen)

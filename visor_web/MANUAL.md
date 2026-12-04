@@ -23,17 +23,18 @@ La selección queda en la dirección del navegador. Por ejemplo, [actividad 33 e
 
 ## Regenerar y cotejar
 
-Estas operaciones son para mantenimiento. Usan Xschem solo para exportar vistas esquemáticas faltantes y la API de KLayout para leer el GDSII. Consulta la [guía de instalación](../04_Documentacion/GUIA_INSTALACION_SKY130A.md) para elegir intérprete y herramientas. El intérprete probado usa CPython 3.13 y KLayout 0.30.14.
+El exportador toma las fichas, el catálogo y los criterios de la revisión académica `78bb686c97c01d7411e6e124a90603aa95e89d85`. Ejecuta estos comandos en un clon que tenga ese commit. Se usa Xschem para exportar vistas esquemáticas faltantes y la API de KLayout para leer el GDSII. El intérprete comprobado usa CPython 3.13 y KLayout 0.30.14. [Guía de instalación](../04_Documentacion/GUIA_INSTALACION_SKY130A.md)
 
 ```bash
 export PDK=sky130A
 export PDK_ROOT=/usr/local/share/pdk
-"$SKY130_KLAYOUT_PYTHON" visor_web/scripts/exportar.py
-"$SKY130_KLAYOUT_PYTHON" visor_web/scripts/validar_apartado_fisico.py
-sha256sum --quiet -c visor_web/SHA256SUMS.txt
+salida="$(mktemp -d)"
+"$SKY130_KLAYOUT_PYTHON" visor_web/scripts/exportar.py --output "$salida/datos"
+"$SKY130_KLAYOUT_PYTHON" visor_web/scripts/validar_apartado_fisico.py --datos "$salida/datos" --csv "$salida/COTEJO_GDS.csv"
+sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_31.txt
 ```
 
-Selecciona el intérprete mediante `SKY130_KLAYOUT_PYTHON` conforme a la guía de instalación. Puedes pasar `--output` al exportador y `--datos` al validador para trabajar sobre una salida nueva. La regeneración puede producir SVG distintos por versión de Xschem. Vuelve a cotejar los recursos y a generar el manifiesto con `python3 visor_web/scripts/inventariar.py` tras aceptar cualquier actualización del visor.
+Selecciona el intérprete mediante `SKY130_KLAYOUT_PYTHON` conforme a la guía de instalación. La regeneración puede producir SVG distintos por versión de Xschem. El manifiesto histórico `visor_web/SHA256SUMS.txt` se verifica desde el commit de la Etapa 30D. [Informe de publicación](INFORME_PUBLICACION.md)
 
 `scripts/probar_navegador.mjs` automatiza las pruebas de pantalla sobre una pestaña en blanco en un Chromium con Chrome DevTools Protocol y un perfil de prueba. Usa Node.js con `WebSocket` integrado y acepta la URL del visor, el directorio de capturas y la URL del puerto de depuración como argumentos.
 

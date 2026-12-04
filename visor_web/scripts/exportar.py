@@ -3,6 +3,7 @@
 
 import argparse
 import csv
+from hashlib import sha256
 import io
 import json
 import os
@@ -30,6 +31,7 @@ CODES = dict(zip(
     'INV NAND2 NOR2 AND2 OR2 XOR2 XNOR2 NAND4 NOR4 MUX4 DEC38 HALF_ADDER FULL_ADDER '
     'RCA4 CMP2 CMP4 LATCH_SR DFF_MS JK_FF CONTADOR4 INV_AMP CS_TRIODE_LOAD '
     'SOURCE_FOLLOWER ESPEJO_NMOS CURRENT_SOURCE OPAMP_2STAGE RING5'.split(), strict=True))
+ACADEMIC_DOCUMENTS = {CATALOG, MATRIX, GUIDE, *(f'01_Disenos/{n:02}.md' for n in CODES)}
 NAMES = dict(zip(CODES, [
     'Inversor CMOS', 'NAND de dos entradas', 'NOR de dos entradas', 'AND de dos entradas',
     'OR de dos entradas', 'XOR de dos entradas', 'XNOR de dos entradas', 'NAND de cuatro entradas',
@@ -82,6 +84,16 @@ def dump(path, data):
 
 def read_manifest():
     return {line[66:]: line[:64] for line in (ROOT / MANIFEST).read_text().splitlines()}
+
+
+def academic_document(path):
+    return subprocess.check_output(['git', 'show', f'{BASE}:{path}'], cwd=ROOT)
+
+
+def source_digest(path):
+    if path in ACADEMIC_DOCUMENTS:
+        return sha256(academic_document(path)).hexdigest()
+    return digest(ROOT / path)
 
 
 def category(number):
@@ -139,7 +151,7 @@ set XSCHEM_LIBRARY_PATH "$env(SKY130_SYMBOLS):$XSCHEM_LIBRARY_PATH"
             p = Path(path)
             if p.is_absolute() or '..' in p.parts:
                 raise ValueError(f'Ruta no relativa en el catálogo: {path}')
-            check = digest(ROOT / p)
+            check = source_digest(path)
             if check != self.manifest.get(path):
                 raise ValueError(f'El SHA-256 del origen difiere del manifiesto validado: {path}')
             self.resource_hashes[path] = check
@@ -246,10 +258,10 @@ set XSCHEM_LIBRARY_PATH "$env(SKY130_SYMBOLS):$XSCHEM_LIBRARY_PATH"
     def build(self):
         for path in (CATALOG, MATRIX, GUIDE):
             self.source(path)
-        original = json.loads((ROOT / CATALOG).read_text())['actividades']
+        original = json.loads(academic_document(CATALOG))['actividades']
         summary = {int(row['actividad']): row['evidencia_y_resultado'].removeprefix(
             'Contenido e identidad de la revisión; ')
-            for row in csv.DictReader(io.StringIO((ROOT / MATRIX).read_text())) if row['criterio'] == '2'}
+            for row in csv.DictReader(io.StringIO(academic_document(MATRIX).decode('utf-8'))) if row['criterio'] == '2'}
         activities = []
         for activity in original:
             n = activity['numero']

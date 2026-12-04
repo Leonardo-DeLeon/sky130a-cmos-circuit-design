@@ -9,10 +9,10 @@ La entrega reúne las 27 actividades oficiales del PDF, numeradas del 1 al 20 y 
 
 ## Instalación y comprobación
 
-Trabaja en una carpeta nueva del sistema de archivos de Linux o WSL2. Desde la raíz de esta copia comprueba el manifiesto de publicación y consulta el visor.
+Trabaja en una carpeta nueva del sistema de archivos de Linux o WSL2. Desde la raíz de esta copia comprueba el manifiesto de la Etapa 31 y consulta el visor.
 
 ~~~bash
-sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt
+sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_31.txt
 export PDK_ROOT=/usr/local/share/pdk
 export PDK=sky130A
 ./circuitos --comprobar
@@ -20,7 +20,7 @@ export PDK=sky130A
 ./circuitos
 ~~~
 
-La guía describe cómo configurar Python, las herramientas EDA, el PDK externo y la interfaz gráfica. El archivo `.zip.sha256` comprueba el ZIP descargado. `05_Manifiestos/SHA256SUMS_PUBLICACION.txt` comprueba el contenido extraído. Los manifiestos de cada revisión técnica documentan su contexto histórico. [Instalación](04_Documentacion/GUIA_INSTALACION_SKY130A.md) · [Informes y matrices](04_Documentacion/INFORMES_Y_MATRICES.md)
+La guía describe cómo configurar Python, las herramientas EDA, el PDK externo y la interfaz gráfica. El archivo `.zip.sha256` comprueba el ZIP descargado. `05_Manifiestos/SHA256SUMS_PUBLICACION.txt` comprueba el contenido extraído de `v1.0.0`. Los manifiestos de cada revisión técnica documentan su contexto histórico. [Instalación](04_Documentacion/GUIA_INSTALACION_SKY130A.md) · [Informes y matrices](04_Documentacion/INFORMES_Y_MATRICES.md)
 
 Las evidencias corresponden a las condiciones académicas ensayadas. Consulta el alcance pre-layout y post-layout, la temporización digital, las condiciones analógicas y el hallazgo abierto de RING5 antes de reutilizar los diseños. [Validación académica](04_Documentacion/INFORME_VALIDACION_FINAL.md) · [Limitaciones técnicas](04_Documentacion/LIMITACIONES_TECNICAS.md)
 

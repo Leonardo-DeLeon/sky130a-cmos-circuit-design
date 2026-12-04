@@ -25,35 +25,37 @@ Las fichas enlazan las revisiones, datos guardados y variantes didácticas. La [
 
 Compuertas lógicas (01–07), combinacionales (08–16), secuenciales (17–20) y analógicas (27–33). La numeración sigue el [programa académico](04_Documentacion/REQUISITOS_PDF.md).
 
+[Diseños](01_Disenos/README.md) · [Simulaciones](02_Simulaciones/README.md) · [Verificaciones](03_Verificaciones/README.md)
+
 | N.º | Actividad | Modelo post-layout | Estado académico |
 |---:|---|:---:|---|
-| 01 | [INV corregido](01_Disenos/01.md) | C | Completa |
-| 02 | [NAND2](01_Disenos/02.md) | C | Completa |
-| 03 | [NOR2 compacta](01_Disenos/03.md) | C | Completa |
-| 04 | [AND2 compacta 2026-10-19](01_Disenos/04.md) | C | Completa |
-| 05 | [OR2](01_Disenos/05.md) | C | Completa |
-| 06 | [XOR2 CMOS](01_Disenos/06.md) | C | Completa |
-| 07 | [XNOR2](01_Disenos/07.md) | C | Completa |
-| 08 | [NAND4](01_Disenos/08.md) | C | Completa |
-| 09 | [NOR4](01_Disenos/09.md) | C | Completa |
-| 10 | [MUX4:1 jerárquico](01_Disenos/10.md) | RC | Completa |
-| 11 | [Decodificador 3 a 8](01_Disenos/11.md) | RC | Completa |
-| 12 | [Medio sumador](01_Disenos/12.md) | RC | Completa |
-| 13 | [Sumador completo](01_Disenos/13.md) | RC | Completa |
-| 14 | [RCA4](01_Disenos/14.md) | RC | Completa |
-| 15 | [CMP2](01_Disenos/15.md) | RC | Completa |
-| 16 | [CMP4](01_Disenos/16.md) | RC | Completa |
-| 17 | [Latch SR CMOS](01_Disenos/17.md) | RC | Completa |
-| 18 | [Flip-Flop D maestro-esclavo](01_Disenos/18.md) | RC | Completa |
-| 19 | [Flip-Flop JK](01_Disenos/19.md) | RC | Completa |
-| 20 | [CONTADOR4](01_Disenos/20.md) | RC | Completa |
-| 27 | [INV como amplificador](01_Disenos/27.md) | RC | Completa |
-| 28 | [CS_TRIODE_LOAD · NMOS y carga PMOS integrada](01_Disenos/28.md) | RC | Completa |
-| 29 | [Seguidor NMOS con sumidero NMOS](01_Disenos/29.md) | RC | Completa |
-| 30 | [Espejo NMOS 1:1](01_Disenos/30.md) | C | Completa |
-| 31 | [Fuente PMOS programada por VBIAS](01_Disenos/31.md) | RC | Completa |
-| 32 | [Operacional CMOS de dos etapas · revisión definitiva](01_Disenos/32.md) | RC | Completa |
-| 33 | [RING5 · cinco etapas y buffer integrado](01_Disenos/33.md) | RC | Completa |
+| 01 | [INV corregido](01_Disenos/01_INV_CMOS.md) | C | Completa |
+| 02 | [NAND2](01_Disenos/02_NAND2.md) | C | Completa |
+| 03 | [NOR2 compacta](01_Disenos/03_NOR2.md) | C | Completa |
+| 04 | [AND2 compacta 2026-10-19](01_Disenos/04_AND2.md) | C | Completa |
+| 05 | [OR2](01_Disenos/05_OR2.md) | C | Completa |
+| 06 | [XOR2 CMOS](01_Disenos/06_XOR2.md) | C | Completa |
+| 07 | [XNOR2](01_Disenos/07_XNOR2.md) | C | Completa |
+| 08 | [NAND4](01_Disenos/08_NAND4.md) | C | Completa |
+| 09 | [NOR4](01_Disenos/09_NOR4.md) | C | Completa |
+| 10 | [MUX4:1 jerárquico](01_Disenos/10_MUX4.md) | RC | Completa |
+| 11 | [Decodificador 3 a 8](01_Disenos/11_DECODER_3_8.md) | RC | Completa |
+| 12 | [Medio sumador](01_Disenos/12_HALF_ADDER.md) | RC | Completa |
+| 13 | [Sumador completo](01_Disenos/13_FULL_ADDER.md) | RC | Completa |
+| 14 | [RCA4](01_Disenos/14_RCA4.md) | RC | Completa |
+| 15 | [CMP2](01_Disenos/15_CMP2.md) | RC | Completa |
+| 16 | [CMP4](01_Disenos/16_CMP4.md) | RC | Completa |
+| 17 | [Latch SR CMOS](01_Disenos/17_LATCH_SR.md) | RC | Completa |
+| 18 | [Flip-Flop D maestro-esclavo](01_Disenos/18_FLIP_FLOP_D.md) | RC | Completa |
+| 19 | [Flip-Flop JK](01_Disenos/19_FLIP_FLOP_JK.md) | RC | Completa |
+| 20 | [CONTADOR4](01_Disenos/20_CONTADOR4.md) | RC | Completa |
+| 27 | [INV como amplificador](01_Disenos/27_INV_AMP.md) | RC | Completa |
+| 28 | [CS_TRIODE_LOAD · NMOS y carga PMOS integrada](01_Disenos/28_CS_TRIODE_LOAD.md) | RC | Completa |
+| 29 | [Seguidor NMOS con sumidero NMOS](01_Disenos/29_SOURCE_FOLLOWER.md) | RC | Completa |
+| 30 | [Espejo NMOS 1:1](01_Disenos/30_CURRENT_MIRROR.md) | C | Completa |
+| 31 | [Fuente PMOS programada por VBIAS](01_Disenos/31_CURRENT_SOURCE.md) | RC | Completa |
+| 32 | [Operacional CMOS de dos etapas · revisión definitiva](01_Disenos/32_OPAMP_2STAGE.md) | RC | Completa |
+| 33 | [RING5 · cinco etapas y buffer integrado](01_Disenos/33_RING5.md) | RC | Completa |
 
 ## Resultados digitales
 
@@ -75,7 +77,7 @@ El **operacional CMOS de dos etapas** obtuvo 79,879 dB de ganancia diferencial, 
 
 ![Diagrama de Bode del retorno de lazo pre-layout y post-layout RC](01_Disenos/Fuentes/Trabajo/Etapa22_20261127T030801Z_Act32_OPAMP_2STAGE/20261127T032118198076986Z_principal/bode_lazo.svg)
 
-Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de la [actividad 30](01_Disenos/30.md).
+Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de la [actividad 30](01_Disenos/30_CURRENT_MIRROR.md).
 
 ![Captura del esquemático del espejo de corriente NMOS](01_Disenos/Fuentes/Trabajo/Etapa25A_20261127T055308Z_Evidencias/Espejo/Espejo_Corriente_NMOS_1a1_historico/resultados/espejo_corriente.png)
 
@@ -90,7 +92,7 @@ Captura histórica de Xschem del espejo NMOS 1:1, conservada como evidencia de l
 
 - Para obtener una copia de `v1.0.0`, abre su página en **Releases** y elige **Source code (zip)** o **Source code (tar.gz)**. Extrae el archivo y entra en la carpeta generada. [Release `v1.0.0`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/releases/tag/v1.0.0)
 
-Para verificar la copia académica de `v1.0.0`, ejecuta `sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt` desde su raíz. En `main`, los comandos de la sección siguiente cotejan los archivos académicos y verifican el README y el visor con el manifiesto de la etapa 30D. [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
+Para verificar la copia académica de `v1.0.0`, ejecuta `sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_PUBLICACION.txt` desde su raíz. El manifiesto de la Etapa 30D corresponde al commit [`3b30f64`](https://github.com/Leonardo-DeLeon/sky130a-cmos-circuit-design/commit/3b30f648916dded37419662b024d2d160b45be1c). [Notas de la versión](09_Publicacion/NOTAS_RELEASE.md)
 
 ## Instalación y visor
 
@@ -99,13 +101,13 @@ Trabaja en Linux o WSL2 desde el sistema de archivos de Linux. Instala Python 3.
 ~~~bash
 export PDK_ROOT=/usr/local/share/pdk
 export PDK=sky130A
-awk '$2 != "README.md"' 05_Manifiestos/SHA256SUMS_PUBLICACION.txt | sha256sum --strict --quiet -c -
-sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_30D.txt
-sha256sum --strict --quiet -c visor_web/SHA256SUMS.txt
+sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_31.txt
 ./circuitos --comprobar
 ./circuitos --inventario
 ./circuitos
 ~~~
+
+El [manifiesto de la Etapa 31](05_Manifiestos/SHA256SUMS_ETAPA_31.txt) cubre las fichas, los índices y los archivos actualizados para la navegación.
 
 En el visor elige una familia y una actividad. La revisión definitiva ofrece esquemático, bancos, análisis guardados, layout, GDSII, extracciones, DRC y LVS. El menú de variantes permite consultar otras implementaciones. [Guía de uso](04_Documentacion/GUIA_USO_PORTABLE.md) · [Demostración de las 27 actividades](04_Documentacion/GUIA_DEMOSTRACION_27_ACTIVIDADES.md)
 

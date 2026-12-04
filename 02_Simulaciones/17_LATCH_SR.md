@@ -1,0 +1,20 @@
+# Actividad 17 · Latch SR CMOS
+
+[Simulaciones](README.md) · [Diseños](../01_Disenos/17_LATCH_SR.md) · [Verificaciones](../03_Verificaciones/17_LATCH_SR.md) · [Visor web](https://leonardo-deleon.github.io/sky130a-cmos-circuit-design/#17/-/0/resultados)
+
+- pre · [dc.tsv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/dc.tsv>)
+- pre · [ondas.tsv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/ondas.tsv>)
+- pre · [retardos.csv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/retardos.csv>)
+- pre · [ventanas.csv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/ventanas.csv>)
+- pre · [dc.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/dc.log>)
+- pre · [ngspice.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre/ngspice.log>)
+- pre · [pre_flujo.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/pre_flujo.log>)
+- post · [dc.tsv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/dc.tsv>)
+- post · [ondas.tsv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/ondas.tsv>)
+- post · [retardos.csv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/retardos.csv>)
+- post · [ventanas.csv](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/ventanas.csv>)
+- post · [dc.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/dc.log>)
+- post · [ngspice.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post/ngspice.log>)
+- post · [post_flujo.log](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/post_flujo.log>)
+- bancos_pre · [TB_LATCH_SR.spice](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/TB_LATCH_SR.spice>)
+- bancos_post · [TB_LATCH_SR_post.spice](<../01_Disenos/Fuentes/Magic/etapa14_20261124T065355Z_LATCH_SR/20261124T065918Z_principal/TB_LATCH_SR_post.spice>)

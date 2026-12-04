@@ -10,7 +10,7 @@ import subprocess
 
 import klayout.db as kdb
 
-from exportar import BASE, CATALOG, LAYER_MAP, ROOT, read_manifest
+from exportar import BASE, CATALOG, LAYER_MAP, ROOT, academic_document, read_manifest, source_digest
 from geometria import digest, technology
 
 
@@ -124,7 +124,7 @@ def main():
     styles = technology(ROOT / LAYER_MAP)
     provenance = load(args.datos / 'procedencia.json')
     historic = read_manifest()
-    base = load(ROOT / CATALOG)['actividades']
+    base = json.loads(academic_document(CATALOG))['actividades']
     catalog = load(args.datos / 'catalogo.json')
     assert [entry['numero'] for entry in base] == [entry['id'] for entry in catalog['activities']]
     expected = Counter((a['numero'], i, item['ruta']) for a in base
@@ -167,11 +167,11 @@ def main():
     print(f'KLayout {kdb.__version__}')
     print(f'{len(base)} actividades, {len(rows)} referencias, {len(provenance["layouts"])} GDSII únicos')
     print('DBU, límites, capas, jerarquía, coordenadas, textos y XOR conformes')
-    print(f'{count} recursos cotejados. Árbol histórico intacto frente a Git y SHA-256')
+    print(f'{count} recursos cotejados. Fuentes de diseño y evidencia intactas frente a Git y SHA-256')
 
 
 def source_hashes_ok(provenance, historic):
-    return all(digest(ROOT / name) == value == historic[name]
+    return all(source_digest(name) == value == historic[name]
                for name, value in provenance['sources'].items())
 
 
@@ -180,9 +180,9 @@ def all_source_files_match(root):
     if ancestor.returncode != 0:
         return False
     result = subprocess.run(
-        ['git', 'diff', '--no-ext-diff', '--exit-code', BASE, '--', '.',
-         ':(exclude)visor_web', ':(exclude)README.md',
-         ':(exclude)05_Manifiestos/SHA256SUMS_ETAPA_30D.txt'],
+        ['git', 'diff', '--no-ext-diff', '--exit-code', BASE, '--',
+         '01_Disenos/Fuentes', '04_Documentacion/Evidencias', '04_Documentacion/Evidencia_guia',
+         '07_Entorno', '08_Scripts'],
         cwd=root,
     )
     return result.returncode == 0

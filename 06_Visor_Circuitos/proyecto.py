@@ -97,7 +97,7 @@ def read_catalog():
                     item[key] = resolve(value)
                 elif key=="antecedentes":
                     continue
-                elif key=="fuentes":
+                elif key in ("fuentes", "fichas"):
                     item[key] = [resolve(p) for p in value]
                 else:
                     resolve_routes(value)
