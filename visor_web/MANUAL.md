@@ -35,7 +35,7 @@ La selección queda en la dirección del navegador. `/layout` abre la vista 2D y
 
 | Inversor CMOS en vista isométrica | Inversor CMOS en vista explosionada |
 | --- | --- |
-| ![Inversor en Layout 3D con la pila nominal](etapa32abc/capturas/01_INV_isometrica.png) | ![Inversor en Layout 3D con la separación de capas activada](etapa32abc/capturas/02_INV_explosionada.png) |
+| ![Inversor en Layout 3D con la pila nominal](validacion/etapa32d/3d/01_INV_isometrica.png) | ![Inversor en Layout 3D con la separación de capas activada](validacion/etapa32d/3d/02_INV_explosionada.png) |
 
 ### Alcance del perfil XSection
 
@@ -54,7 +54,7 @@ salida="$(mktemp -d)"
 sha256sum --strict --quiet -c 05_Manifiestos/SHA256SUMS_ETAPA_32D.txt
 ```
 
-Selecciona el intérprete mediante `SKY130_KLAYOUT_PYTHON` conforme a la guía de instalación. La regeneración puede producir SVG distintos por versión de Xschem. Ejecuta el cotejo SHA-256 desde la raíz del repositorio. El manifiesto histórico `visor_web/SHA256SUMS.txt` se verifica desde el commit de la Etapa 30D y el manifiesto de la Etapa 32A/B/C desde `b911da4`. [Publicación histórica](INFORME_PUBLICACION.md)
+Selecciona el intérprete mediante `SKY130_KLAYOUT_PYTHON` conforme a la guía de instalación. La regeneración puede producir SVG distintos por versión de Xschem. Ejecuta el cotejo SHA-256 desde la raíz del repositorio. El manifiesto histórico `visor_web/SHA256SUMS.txt` se verifica desde el commit de la Etapa 30D y el manifiesto de la Etapa 32A/B/C desde `b911da4`. [Publicación 3D](INFORME_PUBLICACION_ETAPA_32D.md) · [Publicación histórica](INFORME_PUBLICACION.md)
 
 `scripts/probar_navegador.mjs` automatiza las pruebas de pantalla sobre una pestaña en blanco en un Chromium con Chrome DevTools Protocol y un perfil de prueba. Usa Node.js con `WebSocket` integrado y acepta la URL del visor, el directorio de capturas y la URL del puerto de depuración como argumentos.
 

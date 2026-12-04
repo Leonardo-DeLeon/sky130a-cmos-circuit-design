@@ -1,0 +1,7 @@
+URL pública: https://leonardo-deleon.github.io/sky130a-cmos-circuit-design/
+Commit gh-pages: 9c6589a16ce00d80c672723d93da7d739febfadb
+Portada: HTTP 200 e idéntica a index.html.
+Recursos: 616 con HTTP 200 y bytes y SHA-256 idénticos a gh-pages, incluido el manifiesto del sitio.
+GDSII: 30 únicos cotejados.
+Tipos MIME correctos para HTML, CSS, JavaScript, JSON, PNG y SVG.
+.nojekyll cotejado en el árbol Git como marcador de despliegue.

@@ -14,7 +14,9 @@ El modelo vertical XSection proporciona alturas nominales para extruir huellas G
 
 | Inversor CMOS en vista isométrica | Inversor CMOS en vista explosionada |
 | --- | --- |
-| ![Layout 3D del inversor en vista isométrica](visor_web/etapa32abc/capturas/01_INV_isometrica.png) | ![Layout 3D del inversor con los niveles separados en Z](visor_web/etapa32abc/capturas/02_INV_explosionada.png) |
+| ![Layout 3D del inversor en vista isométrica](visor_web/validacion/etapa32d/3d/01_INV_isometrica.png) | ![Layout 3D del inversor con los niveles separados en Z](visor_web/validacion/etapa32d/3d/02_INV_explosionada.png) |
+
+[Informe de publicación y validación pública](visor_web/INFORME_PUBLICACION_ETAPA_32D.md)
 
 ## Entrega académica R2
 
